@@ -1,0 +1,149 @@
+{
+  "id": "ot_9",
+  "category_id": "ona_tili",
+  "title": "Majburiy fan: Ona tili (9-variant)",
+  "description": "O'zbekiston oliygohlariga kirish imtihonlari uchun majburiy ona tili blokidan 10 ta oson, o'rta va o'ta murakkab darajali testlar to'plami.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "ot_9_1",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda faqat jarangli undoshlardan tashkil topgan so'z berilgan?",
+      "options":[
+        "Bodom",
+        "Qalam",
+        "Daraxt",
+        "Kitob"
+      ],
+      "correct_index": 0,
+      "explanation": "Bodom so'zidagi barcha undoshlar (b, d, m) jarangli undoshlardir. Qalamda (q), daraxtda (t, x), kitobda (k, t) jarangsiz undoshlar qatnashgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_9_2",
+      "category_id": "ona_tili",
+      "question": "Omonim (shakldosh) so'zlar qatnashgan qatorni belgilang.",
+      "options":[
+        "Oy, yoz, yuz",
+        "Katta, ulkan, ulug'",
+        "Oq, qora, qizil",
+        "Yaxshi, yomon, chiroyli"
+      ],
+      "correct_index": 0,
+      "explanation": "Omonimlar aytilishi va yozilishi bir xil, lekin ma'nosi har xil so'zlar. Oy (samo jismi, vaqt o'lchovi), yoz (fasl, harakat), yuz (raqam, a'zo) omonimlardir.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_9_3",
+      "category_id": "ona_tili",
+      "question": "Qaysi gapda ko'plik qo'shimchasi o'z ma'nosidan ko'chib, hurmat ma'nosini ifodalagan?",
+      "options":[
+        "Dadamlar ishdan qaytdilar.",
+        "Bolalar hovlida o'ynashmoqda.",
+        "Men kitoblarni kutubxonaga topshirdim.",
+        "Qushlar janubga uchib ketishdi."
+      ],
+      "correct_index": 0,
+      "explanation": "'-lar' qo'shimchasi odatda ko'plikni bildiradi, lekin yoshi ulug' yoki hurmatli shaxslarga nisbatan bitta shaxs uchun ham ishlatilib, hurmat ma'nosini anglatadi (Dadamlar).",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_9_4",
+      "category_id": "ona_tili",
+      "question": "Qaysi gapda to'g'ridan-to'g'ri to'ldiruvchi ishtirok etgan?",
+      "options":[
+        "Men kecha qiziqarli kitobni o'qib tugatdim.",
+        "Bugun havo juda ham issiq bo'ldi.",
+        "Bahor kelishi bilan gullar ochildi.",
+        "Ukam ertaga erta saharda yo'lga chiqadi."
+      ],
+      "correct_index": 0,
+      "explanation": "Tushum kelishigidagi (-ni) so'zlar gapda to'g'ridan-to'g'ri to'ldiruvchi vazifasini bajaradi. Bu yerda 'kitobni' so'zi to'g'ri to'ldiruvchidir.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_9_5",
+      "category_id": "ona_tili",
+      "question": "\"Tepasochi tik bo'lmoq\" iborasining ma'nosi qaysi qatorda to'g'ri izohlangan?",
+      "options":[
+        "Qattiq g'azablanmoq, jahli chiqmoq",
+        "Juda xursand bo'lib ketmoq",
+        "Kutilmaganda qattiq qo'rqib ketmoq",
+        "Uyqusi kelib mudramoq"
+      ],
+      "correct_index": 0,
+      "explanation": "Bu ibora biror nohaqlik yoki yomon so'z eshitganda, qattiq asabiylashish va g'azablanish holatini ifodalaydi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_9_6",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda nisbiy sifat ishtirok etgan so'z birikmasi berilgan?",
+      "options":[
+        "Tarixiy obidalar",
+        "Chiroyli shahar",
+        "Baland bino",
+        "Shirin anor"
+      ],
+      "correct_index": 0,
+      "explanation": "Nisbiy sifatlar belgini boshqa so'zlar (joy, vaqt, material va hk) orqali ifodalaydi va darajalanmaydi. Tarixiy - tarixga oid (nisbiy sifat).",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_9_7",
+      "category_id": "ona_tili",
+      "question": "Ko'chirma gapli qo'shma gaplarda muallif gapi ko'chirma gapdan keyin kelsa, ular o'rtasida qanday tinish belgilari ishlatiladi?",
+      "options": [
+        "Vergul va tire ( , - )",
+        "Ikki nuqta ( : )",
+        "Nuqtali vergul va tire ( ; - )",
+        "Faqat tire ( - )"
+      ],
+      "correct_index": 0,
+      "explanation": "Agar ko'chirma gap oldin kelib, undan keyin muallif gapi kelsa, ko'chirma gap oxiriga vergul, so'ngra tire qo'yilib muallif gapi kichik harf bilan boshlanadi (Masalan: \"Ertaga kelaman\", - dedi u).",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_9_8",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatordagi fe'l orttirma nisbatda yasalgan? (Murakkab)",
+      "options":[
+        "O'qitdi",
+        "Kiyindi",
+        "Yozishdi",
+        "Ochildi"
+      ],
+      "correct_index": 0,
+      "explanation": "Orttirma nisbat ish-harakatni boshqa shaxs vositasida bajarishga majbur qilishni yoxud undashni bildiradi. U '-t', '-dir', '-ir' kabi qo'shimchalar bilan yasaladi (o'qi+t+di).",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_9_9",
+      "category_id": "ona_tili",
+      "question": "Ergashtiruvchi bog'lovchilar to'g'ri ko'rsatilgan qatorni toping. (Murakkab)",
+      "options":[
+        "-ki, chunki, shuning uchun, garchi",
+        "va, ham, bilan, shuningdek",
+        "lekin, biroq, ammo, hatto",
+        "goh, ba'zan, yo, yoxud"
+      ],
+      "correct_index": 0,
+      "explanation": "Ergashtiruvchi bog'lovchilar ergash gapni bosh gapga tobe qilib bog'lashga xizmat qiladi (sabab, shart, to'siqsiz kabi ma'nolarda). Qolganlari teng bog'lovchilardir.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_9_10",
+      "category_id": "ona_tili",
+      "question": "\"Ishonchsizlikdan\" so'zidagi qo'shimchalar turini va sonini aniqlang. (O'ta murakkab)",
+      "options":[
+        "3 ta so'z yasovchi, 1 ta shakl yasovchi",
+        "2 ta so'z yasovchi, 2 ta shakl yasovchi",
+        "4 ta so'z yasovchi, 1 ta shakl yasovchi",
+        "1 ta so'z yasovchi, 3 ta shakl yasovchi"
+      ],
+      "correct_index": 0,
+      "explanation": "Tahlil: Ishon (o'zak, fe'l) + ch (so'z yasovchi, ot yasaydi) = ishonch; ishonch + siz (so'z yasovchi, sifat yasaydi) = ishonchsiz; ishonchsiz + lik (so'z yasovchi, ot yasaydi) = ishonchsizlik; ishonchsizlik + dan (shakl yasovchi, chiqish kelishigi). Jami: 3 ta so'z yasovchi, 1 ta shakl yasovchi.",
+      "time_limit_sec": 45
+    }
+  ]
+}

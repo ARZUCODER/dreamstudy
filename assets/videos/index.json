@@ -1,0 +1,16 @@
+{
+  "categories": [
+    {
+      "key": "matematika",
+      "title": "Matematika"
+    },
+    {
+      "key": "tarix",
+      "title": "Tarix"
+    },
+    {
+      "key": "ona_tili",
+      "title": "Ona Tili"
+    }
+  ]
+}

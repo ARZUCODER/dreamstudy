@@ -1,0 +1,149 @@
+{
+  "id": "ot_6",
+  "category_id": "ona_tili",
+  "title": "Majburiy fan: Ona tili (6-variant)",
+  "description": "O'zbekiston oliygohlariga kirishda tushadigan majburiy ona tili savollari. Oson, o'rta va o'ta murakkab darajali 10 ta savol.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "ot_6_1",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda faqat ochiq bo'g'inli so'zlar berilgan?",
+      "options":[
+        "Ona, uka, dala",
+        "Maktab, daftar, qalam",
+        "Kitob, dars, qog'oz",
+        "Toshkent, shahar, vatan"
+      ],
+      "correct_index": 0,
+      "explanation": "Ochiq bo'g'in unli tovush bilan tugaydigan bo'g'indir. O-na, u-ka, da-la so'zlaridagi barcha bo'g'inlar unli bilan tugagan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_6_2",
+      "category_id": "ona_tili",
+      "question": "Paronim so'zlar qatorini toping.",
+      "options":[
+        "Xol - hol",
+        "Katta - kichik",
+        "Osmon - ko'k",
+        "Aka - uka"
+      ],
+      "correct_index": 0,
+      "explanation": "Paronimlar aytilishi yaqin, ammo ma'nosi va yozilishi farq qiladigan so'zlardir. Xol (yuzdagi belgi) va hol (ahvol) shunday so'zlarga kiradi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_6_3",
+      "category_id": "ona_tili",
+      "question": "Nuqta qaysi tinish belgisi vazifasiga ko'ra qanday turga kiradi?",
+      "options":[
+        "Tugatuvchi",
+        "Ajratuvchi",
+        "Zidlovchi",
+        "Ko'rsatuvchi"
+      ],
+      "correct_index": 0,
+      "explanation": "Tinish belgilari vazifasiga ko'ra ajratuvchi va tugatuvchiga bo'linadi. Nuqta, so'roq va undov belgilari gapning tugaganini bildirib, tugatuvchi belgilar sanaladi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_6_4",
+      "category_id": "ona_tili",
+      "question": "Gapning bosh bo'laklari qaysi qatorda to'g'ri ko'rsatilgan?",
+      "options":[
+        "Ega va kesim",
+        "Aniqlovchi va to'ldiruvchi",
+        "Kesim va hol",
+        "Hol va to'ldiruvchi"
+      ],
+      "correct_index": 0,
+      "explanation": "Ega va kesim gapning grammatik asosini tashkil qiluvchi bosh bo'laklardir. Qolganlari ikkinchi darajali bo'laklar hisoblanadi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_6_5",
+      "category_id": "ona_tili",
+      "question": "O'rin-payt kelishigi qo'shimchasini ko'rsating.",
+      "options":[
+        "-da",
+        "-dan",
+        "-ga",
+        "-ni"
+      ],
+      "correct_index": 0,
+      "explanation": "'-da' qo'shimchasi o'rin-payt kelishigi bo'lib, harakat bajarilgan o'rinni yoki paytni bildiradi (masalan: maktabda, yozda).",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_6_6",
+      "category_id": "ona_tili",
+      "question": "Fe'lning majbur qilish nisbati qatnashgan so'zni toping.",
+      "options":[
+        "Yozdirdi",
+        "Yuvindi",
+        "Kiyildi",
+        "Kelishdi"
+      ],
+      "correct_index": 0,
+      "explanation": "Majbur qilish nisbati ish-harakatning boshqa shaxs tomonidan bajarilishini yoki bajarishga undalishini bildiradi (-dir qo'shimchasi orqali yasalgan).",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_6_7",
+      "category_id": "ona_tili",
+      "question": "Qaysi gapda shart maylidagi fe'l qatnashgan?",
+      "options":[
+        "Agar sen yaxshi o'qisang, maqsadga yetasan.",
+        "Bugun albatta kinoga boraylik.",
+        "U darsni juda e'tibor bilan tingladi.",
+        "Ertaga muhim imtihon topshiramiz."
+      ],
+      "correct_index": 0,
+      "explanation": "Fe'lning shart mayli '-sa' qo'shimchasi orqali yasaladi va harakatning bajarilishi uchun shart bo'lgan holatni bildiradi (o'qi-sa-ng).",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_6_8",
+      "category_id": "ona_tili",
+      "question": "Qaysi javobda ergashgan qo'shma gap berilgan? (Murakkab)",
+      "options":[
+        "Kimki mehnat qilsa, rohat ko'radi.",
+        "Shamollar esdi, yaproqlar to'kildi.",
+        "Baland ovozda gapirma, chaqaloq uyg'onadi.",
+        "Men keldim, ammo uni topolmadim."
+      ],
+      "correct_index": 0,
+      "explanation": "'Kimki... rohat ko'radi' gapida ergash gap (kimki mehnat qilsa) bosh gapga (rohat ko'radi) tobe bo'lib bog'langan. Qolganlari bog'langan yoki bog'lovchisiz qo'shma gaplar.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_6_9",
+      "category_id": "ona_tili",
+      "question": "Qaysi gapda ibora butunligicha kesim vazifasini bajarmoqda? (Murakkab)",
+      "options":[
+        "Uning bu so'zlarni eshitib, tarvuzi qo'ltig'idan tushdi.",
+        "Og'zi qulog'iga yetgan yigit jilmayib xonaga kirdi.",
+        "Qo'y og'zidan cho'p olmagan bola o'zgarib qolibdi.",
+        "Biz bu masalada tezkor yechim topishimiz kerak."
+      ],
+      "correct_index": 0,
+      "explanation": "Birinchi gapda 'tarvuzi qo'ltig'idan tushdi' iborasi hafsalasi pir bo'ldi ma'nosida kelib, gapning kesimi vazifasini bajarmoqda.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_6_10",
+      "category_id": "ona_tili",
+      "question": "(O'ta murakkab) \"Yozuvchilardandir\" so'zidagi qo'shimchalar turini va sonini aniqlang.",
+      "options":[
+        "2 ta so'z yasovchi, 3 ta shakl yasovchi",
+        "1 ta so'z yasovchi, 4 ta shakl yasovchi",
+        "3 ta so'z yasovchi, 2 ta shakl yasovchi",
+        "2 ta so'z yasovchi, 2 ta shakl yasovchi"
+      ],
+      "correct_index": 0,
+      "explanation": "Morfemik tahlil: yoz (o'zak) + uv (so'z yasovchi) + chi (so'z yasovchi) + lar (ko'plik - shakl yasovchi) + dan (kelishik - shakl yasovchi) + dir (kesimlik belgisi - shakl yasovchi). Jami: 2 ta so'z yasovchi, 3 ta shakl yasovchi.",
+      "time_limit_sec": 45
+    }
+  ]
+}

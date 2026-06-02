@@ -1,0 +1,219 @@
+{
+  "id": "tar_majburiy_1",
+  "category_id": "tarix",
+  "title": "O'zbekiston Tarixi - Majburiy fanlar bloki",
+  "description": "Oliy o'quv yurtlariga kirish imtihonlari uchun maxsus (Oson, o'rtacha, qiyin va o'ta murakkab darajalar)",
+  "author": "Dreamstudy AI",
+  "tests":[
+    {
+      "id": "tm_1",
+      "category_id": "tarix",
+      "question": "O'zbekiston Respublikasining Davlat bayrog'i qachon qabul qilingan?",
+      "options":[
+        "1991-yil 31-avgust",
+        "1991-yil 18-noyabr",
+        "1992-yil 2-iyul",
+        "1992-yil 8-dekabr"
+      ],
+      "correct_index": 1,
+      "explanation": "O'zbekiston Respublikasining Davlat bayrog'i 1991-yil 18-noyabrda qabul qilingan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm_2",
+      "category_id": "tarix",
+      "question": "Qutayba ibn Muslim boshchiligidagi arab qo'shinlari Movarounnahrga nechanchi yilda yurish boshlagan?",
+      "options":[
+        "704-yil",
+        "712-yil",
+        "651-yil",
+        "751-yil"
+      ],
+      "correct_index": 0,
+      "explanation": "Arablar istilosining yangi bosqichi Xuroson noibi Qutayba ibn Muslim boshchiligida 704-yilda boshlangan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm_3",
+      "category_id": "tarix",
+      "question": "Jaloliddin Manguberdining otasi kim bo'lgan?",
+      "options":[
+        "Sulton Sanjar",
+        "Ilarslon",
+        "Takash",
+        "Muhammad Xorazmshoh"
+      ],
+      "correct_index": 3,
+      "explanation": "Jaloliddin Manguberdi Anushteginiylar sulolasining so'nggi vakili, Muhammad Xorazmshohning o'g'li hisoblanadi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm_4",
+      "category_id": "tarix",
+      "question": "Zardushtiylikning muqaddas kitobi 'Avesto'da qayd etilgan qadimgi dehqonchilik vohalarini aniqlang.",
+      "options":[
+        "Xorazm, So'g'diyona, Marg'iyona",
+        "Baqtriya, Parfiya, Midiya",
+        "Xorazm, Choch, Farg'ona",
+        "Baqtriya, Marg'iyona, Elam"
+      ],
+      "correct_index": 0,
+      "explanation": "Avesto kitobida qadimgi O'rta Osiyo hududidagi Xorazm, So'g'diyona va Marg'iyona vohalari tilga olingan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm_5",
+      "category_id": "tarix",
+      "question": "Alisher Navoiy qaysi asarini tilshunoslikka, xususan eski o'zbek tili va fors tilini qiyoslashga bag'ishlab yozgan?",
+      "options":[
+        "Xamsa",
+        "Lison ut-tayr",
+        "Muhokamat ul-lug'atayn",
+        "Majolis un-nafois"
+      ],
+      "correct_index": 2,
+      "explanation": "Muhokamat ul-lug'atayn (Ikki til muhokamasi) asarida turkiy tilning fors tilidan qolishmasligini ilmiy isbotlab bergan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm_6",
+      "category_id": "tarix",
+      "question": "Mahmud Qoshg'ariyning 'Devonu lug'otit turk' asari qachon yaratilgan?",
+      "options":[
+        "X asrda",
+        "XI asrda",
+        "XII asrda",
+        "IX asrda"
+      ],
+      "correct_index": 1,
+      "explanation": "Ushbu mashhur turkiy tillar lug'ati 1072-1074-yillarda, ya'ni XI asrda yozilgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm_7",
+      "category_id": "tarix",
+      "question": "Buxoro xonligi qaysi sulola hukmronligi davridan boshlab 'Buxoro amirligi' deb atala boshlangan?",
+      "options":[
+        "Shayboniylar",
+        "Ashtarxoniylar",
+        "Qoraxoniylar",
+        "Mang'itlar"
+      ],
+      "correct_index": 3,
+      "explanation": "1753-yilda Mang'itlar sulolasi vakili Muhammad Rahim o'zini 'amir' deb e'lon qilgach, davlat amirlik deb atala boshladi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm_8",
+      "category_id": "tarix",
+      "question": "Turkiston Muxtoriyati hukumatiga poytaxt etib qaysi shahar belgilangan?",
+      "options":[
+        "Toshkent",
+        "Qo'qon",
+        "Samarqand",
+        "Marg'ilon"
+      ],
+      "correct_index": 1,
+      "explanation": "1917-yil noyabrda e'lon qilingan Turkiston Muxtoriyatining poytaxti Qo'qon shahri bo'lgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm_9",
+      "category_id": "tarix",
+      "question": "Toshkent shahri qachon general M. Chernyayev boshchiligidagi Chor Rossiyasi qo'shinlari tomonidan bosib olindi?",
+      "options":[
+        "1865-yil",
+        "1868-yil",
+        "1873-yil",
+        "1853-yil"
+      ],
+      "correct_index": 0,
+      "explanation": "1865-yil iyun oyida qonli janglardan so'ng Toshkent Rossiya imperiyasi tomonidan bosib olindi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm_10",
+      "category_id": "tarix",
+      "question": "O'zbekiston SSR qachon tashkil topgan?",
+      "options":[
+        "1920-yil",
+        "1924-yil",
+        "1925-yil",
+        "1936-yil"
+      ],
+      "correct_index": 1,
+      "explanation": "1924-yilda O'rta Osiyoda milliy-hududiy chegaralanish o'tkazilishi natijasida O'zbekiston SSR tuzildi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm_11",
+      "category_id": "tarix",
+      "question": "Amir Temurning 'Uch yillik yurishi' qaysi yillarni o'z ichiga oladi?",
+      "options":[
+        "1386-1388-yillar",
+        "1392-1396-yillar",
+        "1399-1404-yillar",
+        "1389-1391-yillar"
+      ],
+      "correct_index": 0,
+      "explanation": "Sohibqiron Amir Temurning Eron, Kavkazorti va Iroqqa qilgan ilk yirik yurishi 1386-1388-yillarda bo'lib o'tgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm_12",
+      "category_id": "tarix",
+      "question": "XVI asrda yozilgan 'Tarixi Rashidiy' asarining muallifi kim?",
+      "options":[
+        "Hofiz Tanish Buxoriy",
+        "Abdurazzoq Samarqandiy",
+        "Mirzo Muhammad Haydar",
+        "Sharafiddin Ali Yazdiy"
+      ],
+      "correct_index": 2,
+      "explanation": "Chig'atoy xonlari va Movarounnahr tarixi bayon qilingan ushbu mashhur asar Mirzo Muhammad Haydar tomonidan yozilgan.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm_13",
+      "category_id": "tarix",
+      "question": "Xiva xonligini Rossiya imperiyasiga tobe qilgan Gandimyon shartnomasi qachon imzolangan?",
+      "options":[
+        "1868-yil 23-iyun",
+        "1873-yil 12-avgust",
+        "1876-yil 19-fevral",
+        "1881-yil 18-yanvar"
+      ],
+      "correct_index": 1,
+      "explanation": "1873-yil 12-avgustda Gandimyon qishlog'ida imzolangan shartnomaga ko'ra Xiva xonligi Chor Rossiyasi protektoratiga aylandi.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm_14",
+      "category_id": "tarix",
+      "question": "Miloddan avvalgi III asrda tashkil topgan Qadimgi Qang' davlatining poytaxti qaysi shahar bo'lgan?",
+      "options":[
+        "Marokanda",
+        "Baqtra",
+        "Erqurg'on",
+        "Bityan"
+      ],
+      "correct_index": 3,
+      "explanation": "Xitoy manbalarida qayd etilishicha, Qang' davlatining markazi Bityan (yoki Bityanchjen) shahri bo'lgan.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "tm_15",
+      "category_id": "tarix",
+      "question": "1916-yilgi mardikorlikka olishga qarshi ko'tarilgan Jizzax qo'zg'oloniga kimlar rahbarlik qilgan?",
+      "options":[
+        "Nazirxo'ja Eshon va Abdurahmon Jevachi",
+        "Dukchi Eshon",
+        "Ergash Shermuhammad o'g'li va Madaminbek",
+        "Mahmudxo'ja Behbudiy"
+      ],
+      "correct_index": 0,
+      "explanation": "1916-yildagi milliy ozodlik harakatining eng yirik o'choqlaridan biri bo'lgan Jizzax qo'zg'oloniga Nazirxo'ja Eshon va Abdurahmon Jevachilar boshchilik qilishgan.",
+      "time_limit_sec": 30
+    }
+  ]
+}

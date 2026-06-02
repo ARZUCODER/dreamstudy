@@ -1,0 +1,194 @@
+{
+  "lessons": [
+    {
+      "id": "eng_1",
+      "title": "Lesson 1: To be va Present Simple",
+      "description": "Asosiy fe'llar va kundalik odatlarni ifodalash.",
+      "theory": "### To be (Bo'lmoq)\nHolatni bildiradi: `I am, He/She/It is, You/We/They are`.\n\n### Present Simple\nDoimiy harakatlarni bildiradi. Ega 3-shaxs birlikda (he/she/it) bo'lsa, fe'lga `-s/es` qo'shiladi.\nMisol: *He works every day.*\n\nInkor shakli: `don't / doesn't` yordamida yasaladi.\nMisol: *They don't like apples.*",
+      "videoUrl": "V72s5mK0o1Y",
+      "quiz": [
+        { "id": "eng_1_q1", "text": "Qaysi biri Present Simple zamonining to'g'ri inkor shakli?", "options": ["She not work.", "She doesn't works.", "She doesn't work.", "She don't work."], "correctAnswerIndex": 2 },
+        { "id": "eng_1_q2", "text": "Bo'shliqni to'ldiring: 'I ___ a student and my brother ___ a doctor.'", "options": ["is / are", "am / is", "are / is", "am / are"], "correctAnswerIndex": 1 },
+        { "id": "eng_1_q3", "text": "He/She/It olmoshlari bilan Present Simple'da fe'lga qanday qo'shimcha qo'shiladi?", "options": ["-ing", "-ed", "-s / -es", "-ly"], "correctAnswerIndex": 2 },
+        { "id": "eng_1_q4", "text": "Qaysi gap grammatik jihatdan to'g'ri?", "options": ["He go to school.", "They goes to school.", "He goes to school.", "She go to school."], "correctAnswerIndex": 2 },
+        { "id": "eng_1_q5", "text": "Savol tuzish uchun qaysi yordamchi fe'llardan foydalanamiz (Present Simple'da)?", "options": ["am / is / are", "do / does", "have / has", "will / shall"], "correctAnswerIndex": 1 },
+        { "id": "eng_1_q6", "text": "Bo'shliqni to'ldiring: '___ you speak English?'", "options": ["Does", "Are", "Is", "Do"], "correctAnswerIndex": 3 },
+        { "id": "eng_1_q7", "text": "Bo'shliqni to'ldiring: 'My father ___ (not play) tennis.'", "options": ["don't play", "doesn't plays", "doesn't play", "not plays"], "correctAnswerIndex": 2 },
+        { "id": "eng_1_q8", "text": "Hozirgi oddiy zamon (Present Simple) asosan qanday holatlarni bildirish uchun ishlatiladi?", "options": ["Ayni vaqtda bo'layotgan ishlarni", "O'tmishdagi ishlarni", "Doimiy takrorlanadigan ishlar va faktlarni", "Kelajakdagi rejalarni"], "correctAnswerIndex": 2 },
+        { "id": "eng_1_q9", "text": "'To be' fe'lining ko'plik shakli qaysi?", "options": ["is", "am", "are", "be"], "correctAnswerIndex": 2 },
+        { "id": "eng_1_q10", "text": "Qaysi gapda 'to be' fe'li to'g'ri ishlatilgan?", "options": ["They is my friends.", "I are happy.", "She am a teacher.", "We are ready."], "correctAnswerIndex": 3 }
+      ]
+    },
+    {
+      "id": "eng_2",
+      "title": "Lesson 2: Present Continuous",
+      "description": "Ayni vaqtda sodir bo'layotgan harakatlar.",
+      "theory": "### Present Continuous (Hozirgi davomli zamon)\nAyni so'zlanayotgan vaqtda bajarilayotgan ish-harakatni bildiradi.\n\n**Qoida:** `Ega + am/is/are + Fe'l-ing`\nMisol: *I am reading a book right now.*\n\n**Belgilovchi so'zlar:** *now, at the moment, currently*.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "eng_2_q1", "text": "Hozirgi davomli zamonning formulasi qanday?", "options": ["Subject + Verb(s/es)", "Subject + am/is/are + Verb-ing", "Subject + have/has + Verb3", "Subject + will + Verb"], "correctAnswerIndex": 1 },
+        { "id": "eng_2_q2", "text": "Bo'shliqni to'ldiring: 'Look! The baby ___.'", "options": ["sleep", "sleeps", "is sleeping", "sleeping"], "correctAnswerIndex": 2 },
+        { "id": "eng_2_q3", "text": "Qaysi biri Present Continuous zamonini ko'rsatuvchi kalit so'z hisoblanadi?", "options": ["yesterday", "now", "always", "tomorrow"], "correctAnswerIndex": 1 },
+        { "id": "eng_2_q4", "text": "Bo'shliqni to'ldiring: 'We ___ studying for the exam right now.'", "options": ["am", "is", "are", "do"], "correctAnswerIndex": 2 },
+        { "id": "eng_2_q5", "text": "Inkor gap tuzish uchun to'g'ri variantni tanlang.", "options": ["She is not working.", "She do not working.", "She not is working.", "She does not working."], "correctAnswerIndex": 0 },
+        { "id": "eng_2_q6", "text": "Savol shakli to'g'ri berilgan gapni toping.", "options": ["Are they play football?", "Do they playing football?", "Are they playing football?", "Is they playing football?"], "correctAnswerIndex": 2 },
+        { "id": "eng_2_q7", "text": "Ba'zi fe'llar qoidaga ko'ra '-ing' qo'shimchasi bilan ishlatilmaydi (Stative verbs). Ulardan biri qaysi?", "options": ["run", "know", "eat", "watch"], "correctAnswerIndex": 1 },
+        { "id": "eng_2_q8", "text": "Bo'shliqni to'ldiring: 'I ___ (write) an email at the moment.'", "options": ["write", "writes", "am writing", "is writing"], "correctAnswerIndex": 2 },
+        { "id": "eng_2_q9", "text": "Present Continuous zamoni yana qanday holatda ishlatilishi mumkin?", "options": ["O'tmishdagi ishlar uchun", "Yaqin kelajakda aniq rejalashtirilgan ishlar uchun", "Haftada bir marta bo'ladigan ishlar uchun", "Faktlar uchun"], "correctAnswerIndex": 1 },
+        { "id": "eng_2_q10", "text": "'Ular hozir televizor ko'ryapti' gapining to'g'ri tarjimasini toping.", "options": ["They watch TV now.", "They are watching TV now.", "They watching TV now.", "They is watching TV now."], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "eng_3",
+      "title": "Lesson 3: Present Perfect",
+      "description": "O'tmishda boshlanib, hozirgacha ta'siri bor harakatlar.",
+      "theory": "### Present Perfect Tense\nHarakat o'tmishda tugagan, lekin uning natijasi hozirgi vaqtda ham ko'rinib turgan holatlarda ishlatiladi.\n\n**Qoida:** `Ega + have/has + V3 (yoki -ed)`\nMisol: *I have lost my keys.* (Men kalitlarimni yo'qotib qo'ydim - oqibatda hozir eshikni ocha olmayapman).\n\n**Belgilovchi so'zlar:** *just, already, yet, ever, never, since, for*.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "eng_3_q1", "text": "'I _____ my homework already.' Bo'shliqni to'ldiring.", "options": ["have finish", "finishing", "have finished", "has finished"], "correctAnswerIndex": 2 },
+        { "id": "eng_3_q2", "text": "Present Perfect formulasini ko'rsating.", "options": ["have/has + Verb-ing", "was/were + Verb(ed)", "have/has + V3(ed)", "do/does + Verb"], "correctAnswerIndex": 2 },
+        { "id": "eng_3_q3", "text": "Qaysi kalit so'z odatda Present Perfect'da so'roq va inkor gaplarda gap oxirida keladi?", "options": ["just", "already", "yet", "since"], "correctAnswerIndex": 2 },
+        { "id": "eng_3_q4", "text": "Bo'shliqni to'ldiring: 'She ___ never been to London.'", "options": ["have", "has", "is", "did"], "correctAnswerIndex": 1 },
+        { "id": "eng_3_q5", "text": "'Since' va 'For' o'rtasidagi farq nima?", "options": ["Farqi yo'q", "'Since' boshlanish nuqtasini (since 2010), 'For' davomiylikni (for 3 years) bildiradi", "Ikkisi ham faqat vaqt davomiyligini bildiradi", "'For' kelajak uchun ishlatiladi"], "correctAnswerIndex": 1 },
+        { "id": "eng_3_q6", "text": "Bo'shliqni to'ldiring: 'We have lived here ___ 5 years.'", "options": ["since", "for", "in", "at"], "correctAnswerIndex": 1 },
+        { "id": "eng_3_q7", "text": "'Have you ___ seen a penguin?' (Hayotingizda qachondir ko'rganmisiz ma'nosida)", "options": ["never", "ever", "yet", "just"], "correctAnswerIndex": 1 },
+        { "id": "eng_3_q8", "text": "Go fe'lining 3-shakli (V3) qaysi?", "options": ["went", "goes", "gone", "going"], "correctAnswerIndex": 2 },
+        { "id": "eng_3_q9", "text": "'He has just arrived' gapining ma'nosi nima?", "options": ["U hali yetib kelmadi", "U kecha yetib keldi", "U hozirgina (hozirgina) yetib keldi", "U ertaga keladi"], "correctAnswerIndex": 2 },
+        { "id": "eng_3_q10", "text": "Present Perfect qachon ishlatiladi?", "options": ["Faqat kelajakdagi ishlar uchun", "O'tmishda sodir bo'lgan va aniq vaqti ma'lum bo'lgan ishlar uchun", "O'tmishda tugagan, lekin natijasi hozirga ta'sir qilayotgan ishlar uchun", "Har kuni bo'ladigan ishlar uchun"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "eng_4",
+      "title": "Lesson 4: Past Simple va Past Continuous",
+      "description": "O'tgan zamondagi oddiy va davomli harakatlar.",
+      "theory": "### Past Simple\nO'tmishda aniq bir vaqtda sodir bo'lib tugagan harakat. Ega + V2/ed. (Misol: *I went to school yesterday.*)\n\n### Past Continuous\nO'tmishda ma'lum bir vaqt oralig'ida davom etib turgan harakat. Ega + was/were + V-ing. (Misol: *I was sleeping at 10 PM last night.*)",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "eng_4_q1", "text": "O'tgan zamonda davom etib turgan harakatni ifodalash uchun qaysi zamon ishlatiladi?", "options": ["Present Perfect", "Past Simple", "Past Continuous", "Future Simple"], "correctAnswerIndex": 2 },
+        { "id": "eng_4_q2", "text": "Past Simple inkor gapida qaysi yordamchi fe'l ishlatiladi?", "options": ["don't", "doesn't", "didn't", "wasn't"], "correctAnswerIndex": 2 },
+        { "id": "eng_4_q3", "text": "Bo'shliqni to'ldiring: 'I ___ my friend yesterday.'", "options": ["see", "saw", "seeing", "seen"], "correctAnswerIndex": 1 },
+        { "id": "eng_4_q4", "text": "Past Continuous formulasini toping.", "options": ["was/were + Verb-ing", "had + V3", "did + Verb", "am/is/are + Verb-ing"], "correctAnswerIndex": 0 },
+        { "id": "eng_4_q5", "text": "Qaysi bog'lovchilar asosan Past Continuous va Past Simple zamonlarini birga bog'lab keladi?", "options": ["but, so", "when, while", "because, although", "if, unless"], "correctAnswerIndex": 1 },
+        { "id": "eng_4_q6", "text": "Bo'shliqni to'ldiring: 'While I ___ TV, the phone rang.'", "options": ["watched", "was watching", "am watching", "watch"], "correctAnswerIndex": 1 },
+        { "id": "eng_4_q7", "text": "Bo'shliqni to'ldiring: 'They ___ (not/go) to the cinema last night.'", "options": ["weren't go", "didn't went", "didn't go", "don't go"], "correctAnswerIndex": 2 },
+        { "id": "eng_4_q8", "text": "'Buy' (sotib olmoq) fe'lining Past Simple (V2) shakli qanday?", "options": ["buyed", "bought", "bring", "brought"], "correctAnswerIndex": 1 },
+        { "id": "eng_4_q9", "text": "Savol gapni to'g'ri shaklda toping.", "options": ["Did you worked yesterday?", "Did you work yesterday?", "Were you work yesterday?", "Did you working yesterday?"], "correctAnswerIndex": 1 },
+        { "id": "eng_4_q10", "text": "'It was raining when we went out' gapida qaysi zamonlar qo'llanilgan?", "options": ["Ikkisi ham Past Continuous", "Ikkisi ham Past Simple", "Past Continuous va Past Simple", "Present Continuous va Past Simple"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "eng_5",
+      "title": "Lesson 5: Future Tenses (Will vs Going to)",
+      "description": "Kelasi zamonni ifodalashning ikki xil usuli.",
+      "theory": "### Will\nOdatda gapirilayotgan paytda to'satdan qabul qilingan qarorlar yoki kelajak haqidagi taxminlar uchun ishlatiladi.\n*Misol:* I will help you.\n\n### Be going to\nOldindan rejalashtirilgan ishlar yoki aniq dalillarga asoslangan kelajak voqealari uchun.\n*Misol:* Look at the clouds! It is going to rain.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "eng_5_q1", "text": "Oldindan rejalashtirilgan harakatlar uchun qaysi biridan foydalanamiz?", "options": ["Will", "Be going to", "Present Simple", "Past Simple"], "correctAnswerIndex": 1 },
+        { "id": "eng_5_q2", "text": "Gapirilayotgan paytda to'satdan qabul qilingan qarorlar uchun qaysi so'z ishlatiladi?", "options": ["Will", "Going to", "Am", "Do"], "correctAnswerIndex": 0 },
+        { "id": "eng_5_q3", "text": "Bo'shliqni to'ldiring: 'Oh, it's very cold here. I ___ close the window.'", "options": ["am going to", "will", "close", "am closing"], "correctAnswerIndex": 1 },
+        { "id": "eng_5_q4", "text": "Bo'shliqni to'ldiring: 'Look at those dark clouds! It ___ rain.'", "options": ["will", "is going to", "rains", "raining"], "correctAnswerIndex": 1 },
+        { "id": "eng_5_q5", "text": "'Will' fe'lining qisqartirilgan inkor shakli nima?", "options": ["willn't", "don't will", "won't", "want"], "correctAnswerIndex": 2 },
+        { "id": "eng_5_q6", "text": "Bo'shliqni to'ldiring: 'Next year, we ___ travel to Paris. We bought the tickets.'", "options": ["will", "are going to", "do", "shall"], "correctAnswerIndex": 1 },
+        { "id": "eng_5_q7", "text": "Kelajakdagi faktlarni aytishda qaysi biri ishlatiladi (masalan: 'Men ertaga 20 yoshga to'laman')?", "options": ["Going to", "Am", "Will", "Was"], "correctAnswerIndex": 2 },
+        { "id": "eng_5_q8", "text": "Va'da berganda odatda qaysi biri qo'llaniladi?", "options": ["Will (I promise I will...)", "Going to", "Present Continuous", "Present Simple"], "correctAnswerIndex": 0 },
+        { "id": "eng_5_q9", "text": "Bo'shliqni to'ldiring: 'I think our team ___ win the match.'", "options": ["is going to", "will", "winning", "won"], "correctAnswerIndex": 1 },
+        { "id": "eng_5_q10", "text": "Future Simple zamonining formulasi qanday?", "options": ["Subject + am/is/are + going to + V1", "Subject + will + V1", "Subject + will + V-ing", "Subject + have + V3"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "eng_6",
+      "title": "Lesson 6: Modal Verbs (Modal Fe'llar)",
+      "description": "Can, Could, Should va Must fe'llarining farqlari.",
+      "theory": "### Modal Fe'llar\nUlar yordamchi fe'llar bo'lib, imkoniyat, ruxsat, majburiyat yoki maslahatni bildiradi.\n\n- **Can / Could:** Qobiliyat va imkoniyat (Men qila olaman).\n- **Should:** Maslahat (Sen shunday qilishing kerak).\n- **Must:** Kuchli majburiyat yoki qoida (Sen buni qilishing shart!).\n\n*Eslatma:* Modal fe'llardan keyin to'g'ridan-to'g'ri fe'lning 1-shakli (V1) to'siz keladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "eng_6_q1", "text": "Maslahat berish uchun qaysi modal fe'l ishlatiladi?", "options": ["Must", "Can", "Should", "Will"], "correctAnswerIndex": 2 },
+        { "id": "eng_6_q2", "text": "Kuchli majburiyat yoki qoidalarni ifodalash uchun qaysi modal fe'l kerak?", "options": ["Can", "May", "Should", "Must"], "correctAnswerIndex": 3 },
+        { "id": "eng_6_q3", "text": "Bo'shliqni to'ldiring: 'She is very talented. She ___ speak 4 languages.'", "options": ["must", "can", "should", "may"], "correctAnswerIndex": 1 },
+        { "id": "eng_6_q4", "text": "'Can' modal fe'lining o'tgan zamon shakli nima?", "options": ["Caned", "Should", "Could", "Would"], "correctAnswerIndex": 2 },
+        { "id": "eng_6_q5", "text": "Modal fe'llardan keyin qanday shakldagi fe'l keladi?", "options": ["to + Verb (to go)", "Verb + ing (going)", "Verb 1 (go)", "Verb 3 (gone)"], "correctAnswerIndex": 2 },
+        { "id": "eng_6_q6", "text": "Bo'shliqni to'ldiring: 'You are sick. You ___ see a doctor.'", "options": ["must", "should", "can", "could"], "correctAnswerIndex": 1 },
+        { "id": "eng_6_q7", "text": "'You mustn't smoke here.' gapining ma'nosi nima?", "options": ["Bu yerda chekmasligingiz maslahat beriladi", "Bu yerda chekishingiz mumkin emas (qonunan taqiqlangan)", "Siz chekishingiz mumkin", "Men chekaman"], "correctAnswerIndex": 1 },
+        { "id": "eng_6_q8", "text": "Birovdan xushmuomalalik bilan ruxsat so'rash uchun qaysi biri ishlatiladi?", "options": ["Must I?", "Should I?", "Could/May I?", "Will I?"], "correctAnswerIndex": 2 },
+        { "id": "eng_6_q9", "text": "Bo'shliqni to'ldiring: 'When I was young, I ___ run very fast.'", "options": ["can", "should", "must", "could"], "correctAnswerIndex": 3 },
+        { "id": "eng_6_q10", "text": "'Have to' (majbur bo'lmoq) modal iborasi asosan qaysi so'zga ma'nodosh?", "options": ["Can", "Should", "Must", "May"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "eng_7",
+      "title": "Lesson 7: Passive Voice (Majhul Nisbat)",
+      "description": "Ishni bajaruvchisi emas, balki qilingan ish muhimroq bo'lganda.",
+      "theory": "### Passive Voice\nGapda ish-harakatni bajargan shaxs emas, balki ob'yekt (narsa) muhimroq bo'lganda ishlatiladi.\n\n**Qoida:** `Object + to be (zamoniga mos) + V3/ed`\n- *Active:* Shakespeare wrote Hamlet. (Shekspir Hamletni yozgan)\n- *Passive:* Hamlet was written by Shakespeare. (Hamlet Shekspir tomonidan yozilgan)",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "eng_7_q1", "text": "Qaysi gap Majhul Nisbatda (Passive Voice) yozilgan?", "options": ["She paints a picture.", "The letter was delivered yesterday.", "He is eating an apple.", "We will call you later."], "correctAnswerIndex": 1 },
+        { "id": "eng_7_q2", "text": "Passive Voice formulasini toping.", "options": ["to be + V-ing", "to be + V3", "have + V3", "do + V1"], "correctAnswerIndex": 1 },
+        { "id": "eng_7_q3", "text": "'Someone cleans the room every day.' Ushbu gapning Passive shaklini toping.", "options": ["The room is cleaned every day.", "The room cleans every day.", "The room was cleaned every day.", "The room is cleaning every day."], "correctAnswerIndex": 0 },
+        { "id": "eng_7_q4", "text": "Passive Voice asosan qachon ishlatiladi?", "options": ["Har doim", "Ishni bajargan shaxs muhimroq bo'lganda", "Ish-harakat (narsa) bajargan shaxsdan muhimroq bo'lganda yoki shaxs noma'lum bo'lganda", "Kelajakni ifodalash uchun"], "correctAnswerIndex": 2 },
+        { "id": "eng_7_q5", "text": "'My car ___ stolen last night.' Bo'shliqni to'ldiring.", "options": ["is", "was", "were", "has"], "correctAnswerIndex": 1 },
+        { "id": "eng_7_q6", "text": "Passive Voice'da harakat bajaruvchisini ko'rsatish uchun qaysi predlogdan foydalaniladi? (Masalan: kitob Ali ___ yozilgan)", "options": ["for", "with", "from", "by"], "correctAnswerIndex": 3 },
+        { "id": "eng_7_q7", "text": "'They will build a new hospital.' Passive shakliga o'giring.", "options": ["A new hospital will build.", "A new hospital will be built.", "A new hospital built.", "A new hospital is built."], "correctAnswerIndex": 1 },
+        { "id": "eng_7_q8", "text": "Qaysi gap Aktiv (Active Voice) nisbatda?", "options": ["The window was broken.", "English is spoken all over the world.", "The dog bit the postman.", "The book was written by him."], "correctAnswerIndex": 2 },
+        { "id": "eng_7_q9", "text": "'Mona Lisa ___ by Leonardo da Vinci.' Bo'shliqni to'ldiring.", "options": ["painted", "was painted", "is painted", "has painted"], "correctAnswerIndex": 1 },
+        { "id": "eng_7_q10", "text": "Present Perfect zamonining Passive Voice formulasi qanday?", "options": ["have/has + been + V3", "have/has + be + V3", "am/is/are + V3", "was/were + V3"], "correctAnswerIndex": 0 }
+      ]
+    },
+    {
+      "id": "eng_8",
+      "title": "Lesson 8: Conditionals (Shart gaplar)",
+      "description": "If (Agar) bilan boshlanuvchi shart gaplar turlari.",
+      "theory": "### Conditionals\n**Zero Conditional (Faktlar):** If + Present Simple, Present Simple. *If you heat ice, it melts.*\n**First Conditional (Haqiqiy ehtimol):** If + Present Simple, Will + V. *If it rains, we will stay home.*\n**Second Conditional (Haqiqatga to'g'ri kelmaydigan orzu):** If + Past Simple, Would + V. *If I had a million dollars, I would buy an island.*",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "eng_8_q1", "text": "'If I won the lottery, I would travel the world.' Bu qaysi turdagi shart gap?", "options": ["Zero Conditional", "First Conditional", "Second Conditional", "Third Conditional"], "correctAnswerIndex": 2 },
+        { "id": "eng_8_q2", "text": "Zero Conditional asosan nimalarni ifodalash uchun ishlatiladi?", "options": ["Kelajakdagi umidlarni", "Ilmiy faktlar va doimiy haqiqatlarni", "O'tmishdagi afsuslarni", "Maslahatlarni"], "correctAnswerIndex": 1 },
+        { "id": "eng_8_q3", "text": "Bo'shliqni to'ldiring: 'If you boil water to 100 degrees, it ___.' (Zero conditional)", "options": ["will boil", "would boil", "boils", "boiled"], "correctAnswerIndex": 2 },
+        { "id": "eng_8_q4", "text": "First Conditional (1-tur shart gap) formulasini toping.", "options": ["If + Past Simple, would + V", "If + Present Simple, will + V", "If + Present Simple, Present Simple", "If + Past Perfect, would have + V3"], "correctAnswerIndex": 1 },
+        { "id": "eng_8_q5", "text": "Bo'shliqni to'ldiring: 'If it ___, we will stay at home.'", "options": ["rain", "rained", "rains", "will rain"], "correctAnswerIndex": 2 },
+        { "id": "eng_8_q6", "text": "Second Conditional qanday holatlar uchun ishlatiladi?", "options": ["Haqiqiy bo'lish ehtimoli yuqori voqealar", "Hozirgi vaqtda amalga oshishi qiyin bo'lgan yoki faraziy (orzu) holatlar", "Ilmiy qonuniyatlar", "O'tmishdagi xatolar"], "correctAnswerIndex": 1 },
+        { "id": "eng_8_q7", "text": "Bo'shliqni to'ldiring: 'If I ___ you, I would study harder.' (Second conditional)", "options": ["am", "will be", "were", "have been"], "correctAnswerIndex": 2 },
+        { "id": "eng_8_q8", "text": "'Unless' so'zining ma'nosi nima?", "options": ["Chunki", "Shuning uchun", "Agar ... bo'lmasa (if not)", "Har doim"], "correctAnswerIndex": 2 },
+        { "id": "eng_8_q9", "text": "Bo'shliqni to'ldiring: 'If she ___ earlier, she would have caught the train.' (Third Conditional - O'tmishdagi afsus)", "options": ["wakes up", "woke up", "had woken up", "would wake up"], "correctAnswerIndex": 2 },
+        { "id": "eng_8_q10", "text": "Qaysi gap First Conditional'ga misol?", "options": ["If I have time, I will call you.", "If I had time, I would call you.", "If I had had time, I would have called you.", "If you freeze water, it becomes ice."], "correctAnswerIndex": 0 }
+      ]
+    },
+    {
+      "id": "eng_9",
+      "title": "Lesson 9: IELTS Reading Strategies",
+      "description": "Skimming, Scanning va vaqtni tejash usullari.",
+      "theory": "### IELTS Reading\nIELTS o'qish qismida vaqt juda chegaralangan (60 minut, 3 ta matn). Shuning uchun matnni har bir so'zini tushunishga urinmaslik kerak.\n\n- **Skimming:** Matnning asosiy g'oyasini tushunish uchun tez ko'z yugurtirish.\n- **Scanning:** Aniq bir ma'lumotni (ism, sana, raqam) topish uchun qidirib o'qish.\nBarcha savollarning kalit so'zlarini (keywords) topish orqali javoblarni matndan tezroq topish mumkin.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "eng_9_q1", "text": "Matn ichidan aynan bir raqam yoki sanani tez qidirib topish usuli qanday ataladi?", "options": ["Skimming", "Scanning", "Paraphrasing", "Guessing"], "correctAnswerIndex": 1 },
+        { "id": "eng_9_q2", "text": "IELTS Reading qismida jami qancha vaqt beriladi va nechta matn bo'ladi?", "options": ["40 daqiqa, 2 ta matn", "60 daqiqa, 3 ta matn", "90 daqiqa, 4 ta matn", "60 daqiqa, 2 ta matn"], "correctAnswerIndex": 1 },
+        { "id": "eng_9_q3", "text": "Matnning asosiy g'oyasini (main idea) tushunish uchun unga tez ko'z yugurtirib chiqish nima deyiladi?", "options": ["Scanning", "Translating", "Skimming", "Proofreading"], "correctAnswerIndex": 2 },
+        { "id": "eng_9_q4", "text": "Keywords (Kalit so'zlar) nima uchun kerak?", "options": ["Savol mazmunini ajratib, matndan javobni tezroq topish uchun", "Ularni yodlash uchun", "Lug'at yozish uchun", "Gaplarni chiroyli qilish uchun"], "correctAnswerIndex": 0 },
+        { "id": "eng_9_q5", "text": "Paraphrasing (Qayta ifodalash) tushunchasi nimani anglatadi?", "options": ["Savolni javobsiz qoldirish", "Bir xil ma'noni beruvchi boshqa sinonim so'zlardan foydalanish", "Matnni to'liq tarjima qilish", "Kitobni yopish"], "correctAnswerIndex": 1 },
+        { "id": "eng_9_q6", "text": "True/False/Not Given savollarida 'Not Given' qachon belgilanadi?", "options": ["Savoldagi ma'lumot matnda qisman bo'lsa", "Savoldagi ma'lumot matnga mutlaqo zid bo'lsa", "Savoldagi ma'lumot matnda umuman tilga olinmagan bo'lsa", "Savolga tushunmasangiz"], "correctAnswerIndex": 2 },
+        { "id": "eng_9_q7", "text": "Reading'da bitta savol ustida ko'p o'ylanib qolsangiz, nima qilish tavsiya etiladi?", "options": ["Javob topilmaguncha o'ylash", "Kutib turish", "Tashlab ketib, keyingi savolga o'tish va oxirida qaytish", "Testni topshirib yuborish"], "correctAnswerIndex": 2 },
+        { "id": "eng_9_q8", "text": "Heading (Sarlavha) topish savollarida eng yaxshi usul qaysi?", "options": ["Faqat birinchi gapni o'qish", "Abzasning asosiy g'oyasini (topic sentence) tushunishga harakat qilish", "Eng uzun sarlavhani tanlash", "Tavakkal qilish"], "correctAnswerIndex": 1 },
+        { "id": "eng_9_q9", "text": "Matndagi hamma so'zlarni tarjima qilib chiqish IELTS Reading'da nega xato?", "options": ["Chunki matnlar qisqa", "Chunki hamma so'zlarni bilasiz", "Chunki vaqt kam va barcha so'zlarni bilish shart emas", "Chunki lug'at ruxsat etilgan"], "correctAnswerIndex": 2 },
+        { "id": "eng_9_q10", "text": "IELTS Reading testida javoblarni varaqqa ko'chirish uchun qo'shimcha vaqt beriladimi?", "options": ["Ha, 10 daqiqa beriladi", "Yo'q, berilgan 60 daqiqa ichida ko'chirib ulgurish kerak", "Ha, 5 daqiqa beriladi", "Test oxirida xohlagancha vaqt beriladi"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "eng_10",
+      "title": "Lesson 10: IELTS Writing Task 2",
+      "description": "Essay yozish strukturasi va muhim qoidalar.",
+      "theory": "### Writing Task 2 (Essay)\nIELTS insho (essay) yozish asosan 4 qismdan iborat bo'ladi:\n1. **Introduction (Kirish):** Mavzuni qayta yozish (Paraphrasing) va o'z fikringizni berish (Thesis statement).\n2. **Body Paragraph 1:** Birinchi asosiy g'oya va unga misol.\n3. **Body Paragraph 2:** Ikkinchi asosiy g'oya va misol.\n4. **Conclusion (Xulosa):** Yozilgan matnning qisqacha xulosasi (Yangi fikr qo'shilmaydi).\nMinimal so'zlar soni: 250 ta.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "eng_10_q1", "text": "IELTS Writing Task 2 da inshoning Xulosa (Conclusion) qismida nima qilish mumkin emas?", "options": ["Avvalgi fikrlarni qisqacha takrorlash", "O'z fikrini qayta bildirish", "Umuman yangi g'oyalarni qo'shish", "Mavzuni xulosalash"], "correctAnswerIndex": 2 },
+        { "id": "eng_10_q2", "text": "Writing Task 2 da yozilishi kerak bo'lgan so'zlarning minimal miqdori qancha?", "options": ["150 ta", "200 ta", "250 ta", "300 ta"], "correctAnswerIndex": 2 },
+        { "id": "eng_10_q3", "text": "Introduction (Kirish) qismidagi 'Paraphrasing' nimani anglatadi?", "options": ["Mavzuni ko'chirib yozish", "Berilgan mavzu savolini boshqa so'zlar bilan (sinonimlar orqali) qayta yozish", "Xulosa chiqarish", "Misollar keltirish"], "correctAnswerIndex": 1 },
+        { "id": "eng_10_q4", "text": "Thesis statement nima?", "options": ["Inshoning eng oxirgi gapi", "Kirish qismida beriladigan sizning asosiy fikringiz yoki insho yo'nalishi haqida qisqacha jumla", "Yangi abzats boshlash", "Grammatik xato"], "correctAnswerIndex": 1 },
+        { "id": "eng_10_q5", "text": "Body Paragraphs (Asosiy qismlar) qanday tuzilishi kerak?", "options": ["Faqat bitta uzun gapdan", "G'oya, tushuntirish va konkret misol (Example)", "Faqat misollardan", "Mavzuga aloqasiz voqealardan"], "correctAnswerIndex": 1 },
+        { "id": "eng_10_q6", "text": "Writing Task 2 uchun qancha vaqt ajratish tavsiya etiladi?", "options": ["20 daqiqa", "30 daqiqa", "40 daqiqa", "60 daqiqa"], "correctAnswerIndex": 2 },
+        { "id": "eng_10_q7", "text": "Coherence and Cohesion baholash mezoni nimani anglatadi?", "options": ["Faqat grammatika", "Lug'at boyligi", "Fikrlarning mantiqan bog'liqligi va bog'lovchi so'zlardan to'g'ri foydalanish", "So'zlar sonini ko'paytirish"], "correctAnswerIndex": 2 },
+        { "id": "eng_10_q8", "text": "Lexical Resource baholash mezonida yuqori ball olish uchun nima qilish kerak?", "options": ["Bitta so'zni qayta-qayta ishlatish", "Oddiy va hamma biladigan so'zlarni yozish", "Mavzuga mos va rang-barang murakkab so'zlarni to'g'ri ishlatish", "Faqat fe'llarni ishlatish"], "correctAnswerIndex": 2 },
+        { "id": "eng_10_q9", "text": "Agar insho 250 so'zdan kam bo'lsa nima bo'ladi?", "options": ["Ball olinmaydi, jazo (penalty) qo'llaniladi", "Hech narsa qilmaydi", "Yuqori ball beriladi", "Qayta yozishga ruxsat beriladi"], "correctAnswerIndex": 0 },
+        { "id": "eng_10_q10", "text": "Essay yozishda shaxsiy misollar keltirish mumkinmi?", "options": ["Yo'q, mutlaqo taqiqlangan", "Ha, agar ular sizning bilimlaringizga asoslangan va mavzuni yoritib bersa", "Faqat birinchi abzasda", "Faqat xulosada"], "correctAnswerIndex": 1 }
+      ]
+    }
+  ]
+}

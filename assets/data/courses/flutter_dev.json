@@ -1,0 +1,194 @@
+{
+  "lessons": [
+    {
+      "id": "fl_1",
+      "title": "1-dars: Flutter va Dart asoslari",
+      "description": "Flutter nima va u qanday ishlaydi? Dart tiliga kirish.",
+      "theory": "### Flutter nima?\nFlutter – Google tomonidan yaratilgan ochiq kodli UI (foydalanuvchi interfeysi) freymvorki. U yordamida bitta kod bazasi orqali Android, iOS, Web, Windows, va macOS uchun dasturlar yaratish mumkin.\n\n### Dart tili\nFlutter dasturlari Dart dasturlash tilida yoziladi. Dart ob'ektga yo'naltirilgan (OOP) til bo'lib, C++ va Java tillariga o'xshash sintaksisga ega.\n\n**Asosiy tushunchalar:**\n- `main()` funksiyasi dastur kirish nuqtasi hisoblanadi.\n- O'zgaruvchilar: `int`, `double`, `String`, `bool`, va `var`.",
+      "videoUrl": "I9ceqw5Ny-4",
+      "quiz": [
+        { "id": "fl_1_q1", "text": "Flutter qaysi kompaniya tomonidan ishlab chiqilgan?", "options": ["Apple", "Microsoft", "Facebook", "Google"], "correctAnswerIndex": 3 },
+        { "id": "fl_1_q2", "text": "Flutter dasturlari qaysi dasturlash tilida yoziladi?", "options": ["Java", "Kotlin", "Dart", "Swift"], "correctAnswerIndex": 2 },
+        { "id": "fl_1_q3", "text": "Dart qanday turdagi dasturlash tili hisoblanadi?", "options": ["Faqat funksional", "Ob'ektga yo'naltirilgan (OOP)", "Mantiqiy", "Belgilash tili"], "correctAnswerIndex": 1 },
+        { "id": "fl_1_q4", "text": "Dart dasturining kirish nuqtasi (boshlanish joyi) qaysi funksiya?", "options": ["start()", "init()", "main()", "run()"], "correctAnswerIndex": 2 },
+        { "id": "fl_1_q5", "text": "Butun sonlarni ifodalash uchun Dartda qaysi o'zgaruvchi turidan foydalaniladi?", "options": ["double", "String", "int", "bool"], "correctAnswerIndex": 2 },
+        { "id": "fl_1_q6", "text": "Matnli ma'lumotlarni saqlash uchun qaysi tip ishlatiladi?", "options": ["String", "char", "Text", "word"], "correctAnswerIndex": 0 },
+        { "id": "fl_1_q7", "text": "Mantiqiy (rost yoki yolg'on) qiymatni saqlash uchun qaysi o'zgaruvchi kerak?", "options": ["var", "bool", "int", "true_false"], "correctAnswerIndex": 1 },
+        { "id": "fl_1_q8", "text": "Kasr sonlarni qabul qiluvchi o'zgaruvchi turini toping.", "options": ["int", "double", "float", "number"], "correctAnswerIndex": 1 },
+        { "id": "fl_1_q9", "text": "Dart tilining sintaksisi qaysi tillarga o'xshash?", "options": ["Python va Ruby", "C++ va Java", "PHP va HTML", "Swift va Objective-C"], "correctAnswerIndex": 1 },
+        { "id": "fl_1_q10", "text": "Flutter orqali bitta kod orqali qaysi platformalarga dastur tuzish mumkin?", "options": ["Faqat Android", "Faqat iOS", "Faqat Web", "Android, iOS, Web, Windows, macOS"], "correctAnswerIndex": 3 }
+      ]
+    },
+    {
+      "id": "fl_2",
+      "title": "2-dars: Stateless va Stateful Vidjetlar",
+      "description": "Ekranni shakllantiruvchi vidjetlar arxitekturasi va ularning turlari.",
+      "theory": "### Vidjet (Widget) nima?\nFlutterda ekrandagi har bir element vidjet hisoblanadi (tugma, matn, rasm va hk). \"Hamma narsa vidjet\" bu Flutterning asosiy falsafasi.\n\n**Vidjetlar 2 turga bo'linadi:**\n1. **StatelessWidget:** Holati (state) o'zgarmaydigan vidjetlar. Masalan, oddiy matn yoki ikonka. Ular bir marta chiziladi va o'zgarmaydi.\n2. **StatefulWidget:** Holati o'zgarishi mumkin bo'lgan vidjetlar. Masalan, bosilganda soni oshadigan tugma yoki animatsiya. Ular `setState()` chaqirilganda qayta chiziladi.",
+      "videoUrl": "1ukSR1GRtMU",
+      "quiz": [
+        { "id": "fl_2_q1", "text": "Flutterning asosiy falsafasiga ko'ra ekrandagi har bir element nima deb ataladi?", "options": ["Komponent", "Blok", "Vidjet", "Obyekt"], "correctAnswerIndex": 2 },
+        { "id": "fl_2_q2", "text": "Holati o'zgarmaydigan, statik vidjet qanday ataladi?", "options": ["StatefulWidget", "StatelessWidget", "InheritedWidget", "DynamicWidget"], "correctAnswerIndex": 1 },
+        { "id": "fl_2_q3", "text": "StatefulWidget holatini yangilash va ekranni qayta chizish uchun qaysi metod chaqiriladi?", "options": ["build()", "initState()", "setState()", "update()"], "correctAnswerIndex": 2 },
+        { "id": "fl_2_q4", "text": "Bosilganda soni oshib boruvchi tugma (Counter) qaysi vidjet turiga misol bo'la oladi?", "options": ["StatelessWidget", "StatefulWidget", "StaticWidget", "FixedWidget"], "correctAnswerIndex": 1 },
+        { "id": "fl_2_q5", "text": "Oddiy o'zgarmas matn (Text) asosan qaysi vidjet ichida ishlatiladi?", "options": ["StatefulWidget", "StatelessWidget", "AnimatableWidget", "StreamWidget"], "correctAnswerIndex": 1 },
+        { "id": "fl_2_q6", "text": "Flutterda qaysi turdagi vidjetlar faqat bir marta chiziladi?", "options": ["StatefulWidget", "StatelessWidget", "FutureBuilder", "ListView"], "correctAnswerIndex": 1 },
+        { "id": "fl_2_q7", "text": "Animatsiyalar qaysi vidjet turi orqali amalga oshiriladi?", "options": ["StatefulWidget", "StatelessWidget", "TextWidget", "ImageWidget"], "correctAnswerIndex": 0 },
+        { "id": "fl_2_q8", "text": "Vidjetlarni ekranga chizib beruvchi asosiy funksiya qanday ataladi?", "options": ["draw()", "paint()", "build()", "create()"], "correctAnswerIndex": 2 },
+        { "id": "fl_2_q9", "text": "State nima?", "options": ["Ranglar to'plami", "Ilovaning joriy holati/ma'lumotlari", "Faqat animatsiya tezlgi", "Dasturlash tili"], "correctAnswerIndex": 1 },
+        { "id": "fl_2_q10", "text": "Flutterda rasm, matn, sarlavha kabi narsalar umumiy qilib nima deyiladi?", "options": ["Functions", "Widgets", "Classes", "Methods"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "fl_3",
+      "title": "3-dars: Scafold va MaterialApp",
+      "description": "Ilova qobig'i (App Shell) va material dizayn vidjetlari.",
+      "theory": "### MaterialApp\nBu ilovaning eng yuqori darajasidagi vidjet bo'lib, routing, mavzu (theme) va boshqa muhim material dizayn sozlamalarini qamrab oladi.\n\n### Scaffold\nScaffold – bu ekranning asosi (qobig'i). U o'z ichiga Appbar (yuqori panel), Body (asosiy qism), FloatingActionButton (suzuvchi tugma) va BottomNavigationBar kabi qismlarni oladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fl_3_q1", "text": "Appbar, FloatingActionButton kabi elementlarni birlashtirib, ekran asosini yaratadigan vidjet qaysi?", "options": ["Container", "MaterialApp", "Scaffold", "Column"], "correctAnswerIndex": 2 },
+        { "id": "fl_3_q2", "text": "Ilovaning eng yuqori darajasidagi (ildiz) vidjet asosan qaysi bo'ladi?", "options": ["Scaffold", "MaterialApp", "Text", "Center"], "correctAnswerIndex": 1 },
+        { "id": "fl_3_q3", "text": "Ekranning yuqori qismidagi sarlavha paneli qanday nomlanadi?", "options": ["HeaderBar", "TopPanel", "AppBar", "TitleBar"], "correctAnswerIndex": 2 },
+        { "id": "fl_3_q4", "text": "Ekranning o'ng pastki qismida joylashadigan yumaloq suzuvchi tugma qanday ataladi?", "options": ["FloatingActionButton", "ElevatedButton", "IconButton", "BottomButton"], "correctAnswerIndex": 0 },
+        { "id": "fl_3_q5", "text": "Scaffold vidjetining asosiy o'rta qismi qaysi parametrga beriladi?", "options": ["content", "main", "body", "child"], "correctAnswerIndex": 2 },
+        { "id": "fl_3_q6", "text": "Material dizayn qoidalariga asoslangan ilova yaratish uchun qaysi vidjet kerak?", "options": ["CupertinoApp", "MaterialApp", "WidgetsApp", "Scaffold"], "correctAnswerIndex": 1 },
+        { "id": "fl_3_q7", "text": "Ekranning eng pastida joylashuvchi navigatsiya menyusi qanday ataladi?", "options": ["BottomNavigationBar", "Footer", "DownMenu", "TabBar"], "correctAnswerIndex": 0 },
+        { "id": "fl_3_q8", "text": "Ilovaning umumiy mavzusini (Theme) qayerda belgilaymiz?", "options": ["Scaffold", "Container", "MaterialApp", "AppBar"], "correctAnswerIndex": 2 },
+        { "id": "fl_3_q9", "text": "Scaffold nima vazifani bajaradi?", "options": ["Xotirani tozalaydi", "Ekranning vizual qobig'i (skeleti)ni yaratadi", "Internetga ulanadi", "Ma'lumotlar bazasini ochadi"], "correctAnswerIndex": 1 },
+        { "id": "fl_3_q10", "text": "Ilovada bitta ekranda nechta Scaffold bo'lishi odatiy holat?", "options": ["Cheksiz", "0 ta", "1 ta", "10 ta"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "fl_4",
+      "title": "4-dars: Column va Row (Layout)",
+      "description": "Vidjetlarni ekranda ustun va qator ko'rinishida joylashtirish.",
+      "theory": "### Layout (Joylashuv) vidjetlari\nFlutterda vidjetlarni ekranga to'g'ri joylashtirish uchun layout vidjetlaridan foydalaniladi.\n\n- **Column (Ustun):** Vidjetlarni tepadan pastga qarab, ustun shaklida joylashtiradi.\n- **Row (Qator):** Vidjetlarni chapdan o'ngga qarab, qator shaklida joylashtiradi.\n\nUshbu vidjetlar `mainAxisAlignment` va `crossAxisAlignment` xususiyatlari orqali boshqariladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fl_4_q1", "text": "Vidjetlarni ekranda tepadan pastga qarab joylashtirish uchun qaysi vidjetdan foydalaniladi?", "options": ["Row", "Container", "Stack", "Column"], "correctAnswerIndex": 3 },
+        { "id": "fl_4_q2", "text": "Vidjetlarni ekranda chapdan o'ngga qarab joylashtirish uchun qaysi vidjet kerak?", "options": ["Column", "Row", "List", "Align"], "correctAnswerIndex": 1 },
+        { "id": "fl_4_q3", "text": "Column va Row ichida bir nechta vidjetlarni qabul qiluvchi parametr qanday ataladi?", "options": ["child", "children", "items", "widgets"], "correctAnswerIndex": 1 },
+        { "id": "fl_4_q4", "text": "Column vidjetida `mainAxisAlignment` elementlarni qaysi o'q bo'ylab siljitadi?", "options": ["Vertikal (Tepadan pastga)", "Gorizontal (Chapdan o'ngga)", "Diagonali", "Aylana bo'ylab"], "correctAnswerIndex": 0 },
+        { "id": "fl_4_q5", "text": "Row vidjetida `mainAxisAlignment` elementlarni qaysi o'q bo'ylab siljitadi?", "options": ["Vertikal", "Gorizontal (Chapdan o'ngga)", "Z-o'qi", "Faqat o'rtada"], "correctAnswerIndex": 1 },
+        { "id": "fl_4_q6", "text": "Elementlarni o'q bo'ylab markazga joylashtirish xususiyati qanday yoziladi?", "options": ["MainAxisAlignment.start", "MainAxisAlignment.end", "MainAxisAlignment.center", "MainAxisAlignment.spaceAround"], "correctAnswerIndex": 2 },
+        { "id": "fl_4_q7", "text": "Column vidjetida `crossAxisAlignment` nima vazifani bajaradi?", "options": ["Tepadan pastga siljitadi", "Chapdan o'ngga siljitadi (kesishuvchi o'q)", "Xotirani tozalaydi", "Animatsiya qo'shadi"], "correctAnswerIndex": 1 },
+        { "id": "fl_4_q8", "text": "Bir nechta matn (Text) yonma-yon turishi uchun qaysi layout ishlatiladi?", "options": ["Column", "Scaffold", "Stack", "Row"], "correctAnswerIndex": 3 },
+        { "id": "fl_4_q9", "text": "Layout vidjetlari deganda nima tushuniladi?", "options": ["Rang beruvchilar", "Joylashuvni boshqaruvchilar", "Internetga ulovchilar", "Faqat rasm ko'rsatuvchilar"], "correctAnswerIndex": 1 },
+        { "id": "fl_4_q10", "text": "Qator oxirigacha bo'sh joyni teng taqsimlash uchun MainAxisAlignment ning qaysi qiymati ishlatiladi?", "options": ["center", "spaceBetween", "start", "end"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "fl_5",
+      "title": "5-dars: Container va Padding",
+      "description": "Elementlarga chegaralar, fon va ichki bo'shliqlar (margin/padding) berish.",
+      "theory": "### Container\nBu eng ko'p ishlatiladigan universal vidjet. Unga balandlik, kenglik, fon rangi, chegara (border) va soya (boxShadow) berish mumkin.\n\n### Padding\nIchidagi elementga har tarafdan bo'shliq beradi. Misol: `Padding(padding: EdgeInsets.all(16.0), child: Text('Salom'))`.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fl_5_q1", "text": "Elementga faqat ichki bo'shliq berish uchun qaysi vidjet eng mos keladi?", "options": ["Align", "SizedBox", "Padding", "Center"], "correctAnswerIndex": 2 },
+        { "id": "fl_5_q2", "text": "Kenglik, balandlik, fon rangi va chegaraga ega bo'la oladigan universal vidjet qaysi?", "options": ["Text", "Container", "Padding", "Row"], "correctAnswerIndex": 1 },
+        { "id": "fl_5_q3", "text": "Containerga rang berish qanday amalga oshiriladi?", "options": ["color: Colors.red", "background: red", "fillColor: Colors.red", "style: Colors.red"], "correctAnswerIndex": 0 },
+        { "id": "fl_5_q4", "text": "Padding vidjetida har tarafdan bir xil 16 piksel bo'shliq qoldirish uchun nima yoziladi?", "options": ["EdgeInsets.only(16)", "EdgeInsets.all(16.0)", "EdgeInsets.symmetric(16)", "padding: 16"], "correctAnswerIndex": 1 },
+        { "id": "fl_5_q5", "text": "Container chetlarini yumaloqlash uchun qaysi xususiyat ishlatiladi?", "options": ["borderRadius", "roundCorners", "circleRadius", "clipEdge"], "correctAnswerIndex": 0 },
+        { "id": "fl_5_q6", "text": "Tashqi bo'shliq (boshqa elementlardan qochish) Containerning qaysi parametri bilan beriladi?", "options": ["padding", "margin", "spacing", "gap"], "correctAnswerIndex": 1 },
+        { "id": "fl_5_q7", "text": "Container ichidagi elementni markazga joylash uchun uning qaysi parametri ishlatiladi?", "options": ["align", "alignment", "centerChild", "position"], "correctAnswerIndex": 1 },
+        { "id": "fl_5_q8", "text": "EdgeInsets.symmetric(horizontal: 10) nima qiladi?", "options": ["Tepa va pastga 10 px", "Chap va o'ngga 10 px bo'shliq beradi", "Faqat chapga 10 px", "Hamma tarafga 10 px"], "correctAnswerIndex": 1 },
+        { "id": "fl_5_q9", "text": "Containerga soya (boxShadow) qo'shish uchun u qaysi ob'ekt bilan bezatiladi?", "options": ["DecorationBox", "ShadowBox", "BoxDecoration", "StyleBox"], "correctAnswerIndex": 2 },
+        { "id": "fl_5_q10", "text": "Faqat bitta tomondan (masalan, faqat tepadan) bo'shliq qoldirish uchun qaysi EdgeInsets turi ishlatiladi?", "options": ["EdgeInsets.all", "EdgeInsets.symmetric", "EdgeInsets.only", "EdgeInsets.top"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "fl_6",
+      "title": "6-dars: ListView va Scroll",
+      "description": "Ko'p miqdordagi ma'lumotlarni o'tkaziladigan (scrollable) ro'yxat qilib chiqarish.",
+      "theory": "### ListView\nAgar elementlar ekranga sig'may qolsa (Overflow xatosi chiqsa), ularni skroll qilinadigan ro'yxatga aylantirish uchun `ListView` ishlatiladi.\n\n### ListView.builder()\nJuda ko'p ma'lumotlarni ekranga chiqarishda xotirani tejash maqsadida `ListView.builder` ishlatiladi. U faqat ekranda ko'rinib turgan elementlarnigina xotiraga yuklaydi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fl_6_q1", "text": "Xotirani tejagan holatda, 1000 ta elementni skroll bo'ladigan ro'yxat qilib chiqarish uchun eng yaxshi usul qaysi?", "options": ["SingleChildScrollView", "Column", "ListView", "ListView.builder"], "correctAnswerIndex": 3 },
+        { "id": "fl_6_q2", "text": "Elementlar ekranga sig'may qolganda ekranda qanday xatolik chizig'i paydo bo'ladi?", "options": ["NullPointer", "Overflow", "OutOfMemory", "SyntaxError"], "correctAnswerIndex": 1 },
+        { "id": "fl_6_q3", "text": "ListView vidjeti sukut bo'yicha qaysi yo'nalishda skroll bo'ladi?", "options": ["Gorizontal", "Vertikal", "Ikki taraflama", "Diagonali"], "correctAnswerIndex": 1 },
+        { "id": "fl_6_q4", "text": "ListView.builder() ichida elementlarni yasab beruvchi funksiya qanday ataladi?", "options": ["itemCreator", "itemBuilder", "widgetBuilder", "childBuilder"], "correctAnswerIndex": 1 },
+        { "id": "fl_6_q5", "text": "ListView.builder() da elementlar sonini qaysi parametr orqali belgilaymiz?", "options": ["length", "count", "itemCount", "size"], "correctAnswerIndex": 2 },
+        { "id": "fl_6_q6", "text": "Oddiy ListView asosan qachon ishlatiladi?", "options": ["Millionlab ma'lumotlar kelganda", "Elementlar soni kam va aniq bo'lganda", "Faqat rasm qo'yganda", "Faqat matn yozganda"], "correctAnswerIndex": 1 },
+        { "id": "fl_6_q7", "text": "Gorizontal skroll (yonma-yon o'tkazish) uchun ListView da qaysi parametr o'zgartiriladi?", "options": ["scrollDirection", "direction", "orientation", "axis"], "correctAnswerIndex": 0 },
+        { "id": "fl_6_q8", "text": "ListView qaysi layout vidjetiga o'xshaydi, lekin unda skroll bor?", "options": ["Row", "Container", "Stack", "Column"], "correctAnswerIndex": 3 },
+        { "id": "fl_6_q9", "text": "Ro'yxat elementlari orasiga chiziq (ajratgich) qo'shib chizadigan ListView turi qaysi?", "options": ["ListView.separated", "ListView.custom", "ListView.builder", "ListView.divider"], "correctAnswerIndex": 0 },
+        { "id": "fl_6_q10", "text": "ListView ichida 'children' xususiyati qabul qiladigan ma'lumot turi qanday?", "options": ["String", "List<Widget>", "int", "bool"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "fl_7",
+      "title": "7-dars: HTTP va API bilan ishlash",
+      "description": "Internetdan JSON ma'lumotlarni tortib olish va o'qish (Dio / HTTP).",
+      "theory": "### API bilan ishlash\nFlutter ilovalari internetdagi serverlar bilan bog'lanishi uchun `http` yoki `dio` kutubxonalaridan foydalanadi.\n\nServerdan olingan ma'lumot ko'pincha JSON formatida bo'ladi. U `json.decode()` orqali Dart obyektiga o'giriladi (parsing). Vaqt talab qiluvchi bu amallar `Future` va `async/await` kalit so'zlari yordamida fonda bajariladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fl_7_q1", "text": "Internetdan keladigan ma'lumotlarni kutish va ilova qotib qolmasligini ta'minlash uchun qaysi kalit so'zlar ishlatiladi?", "options": ["var / let", "sync / yield", "async / await", "class / object"], "correctAnswerIndex": 2 },
+        { "id": "fl_7_q2", "text": "Flutterda server bilan bog'lanish uchun eng ko'p ishlatiladigan paketlar qaysi?", "options": ["math / logic", "http / dio", "server / client", "json / xml"], "correctAnswerIndex": 1 },
+        { "id": "fl_7_q3", "text": "Serverdan ma'lumot asosan qaysi formatda keladi?", "options": ["HTML", "JSON", "PDF", "MP3"], "correctAnswerIndex": 1 },
+        { "id": "fl_7_q4", "text": "Kelgan JSON ma'lumotni Dart tilida o'qish mumkin bo'lgan Map yoki Listga o'giruvchi funksiya qaysi?", "options": ["json.encode()", "json.parse()", "json.decode()", "json.stringify()"], "correctAnswerIndex": 2 },
+        { "id": "fl_7_q5", "text": "Vaqt talab qiladigan jarayonlarni (masalan, API dan ma'lumot kutish) ifodalovchi Dart klassi qanday ataladi?", "options": ["Future", "Stream", "Wait", "Delay"], "correctAnswerIndex": 0 },
+        { "id": "fl_7_q6", "text": "API so'rov turlaridan ma'lumotni olish uchun ishlatiladigani qaysi?", "options": ["POST", "PUT", "DELETE", "GET"], "correctAnswerIndex": 3 },
+        { "id": "fl_7_q7", "text": "Future ob'ekti o'z qimmatini olguncha ekranda aylanib turuvchi indikatorni qaysi vidjet bilan yasash mumkin?", "options": ["FutureBuilder", "ListView", "Container", "Padding"], "correctAnswerIndex": 0 },
+        { "id": "fl_7_q8", "text": "Serverga ma'lumot yuborish uchun qaysi HTTP metodi ishlatiladi?", "options": ["GET", "POST", "FETCH", "READ"], "correctAnswerIndex": 1 },
+        { "id": "fl_7_q9", "text": "HTTP so'rov muvaffaqiyatli yakunlanganda qanday status kodi qaytadi?", "options": ["404", "500", "200", "401"], "correctAnswerIndex": 2 },
+        { "id": "fl_7_q10", "text": "Dartda asinxron funksiya qanday turdagi qiymat qaytaradi?", "options": ["String", "int", "Future<T>", "void"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "fl_8",
+      "title": "8-dars: GoRouter orqali Navigatsiya",
+      "description": "Zamonaviy sahifadan sahifaga o'tish usullari.",
+      "theory": "### GoRouter\nFlutterda sahifadan sahifaga o'tishning eski usuli (Navigator.push) o'rniga hozirda URL va yo'nalishlar (path) asosida ishlovchi GoRouter keng qo'llaniladi.\n\nO'tish uchun: `context.go('/profil')`\nOrqaga qaytish uchun: `context.pop()`\nParametr uzatish: `context.push('/details', extra: myData)`.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fl_8_q1", "text": "GoRouter orqali oldingi sahifaga orqaga qaytish buyrug'i qanday?", "options": ["context.back()", "context.goBack()", "context.pop()", "context.return()"], "correctAnswerIndex": 2 },
+        { "id": "fl_8_q2", "text": "URL va yo'nalishlar (path) asosida ishlovchi zamonaviy navigatsiya paketi qanday ataladi?", "options": ["Navigator 1.0", "GoRouter", "RouteMaster", "AutoRoute"], "correctAnswerIndex": 1 },
+        { "id": "fl_8_q3", "text": "GoRouter orqali yangi sahifaga o'tish (va orqaga qaytish imkonini saqlash) uchun qaysi metod ishlatiladi?", "options": ["context.go()", "context.replace()", "context.push()", "context.jump()"], "correctAnswerIndex": 2 },
+        { "id": "fl_8_q4", "text": "Boshqa sahifaga butunlay o'tib ketish va tarixni tozalash qaysi komanda orqali qilinadi?", "options": ["context.go()", "context.push()", "context.pop()", "context.back()"], "correctAnswerIndex": 0 },
+        { "id": "fl_8_q5", "text": "Sahifalar o'rtasida ma'lumot (parametr) uzatish uchun GoRouter da qaysi xususiyat ishlatiladi?", "options": ["data", "extra", "args", "params"], "correctAnswerIndex": 1 },
+        { "id": "fl_8_q6", "text": "GoRouter sozlamalari odatda qaysi vidjetga beriladi?", "options": ["MaterialApp.router", "Scaffold", "Container", "MaterialApp"], "correctAnswerIndex": 0 },
+        { "id": "fl_8_q7", "text": "Ilovaning bosh sahifasi GoRouter'da qanday yo'l (path) bilan belgilanadi?", "options": ["/home", "/main", "/", "/start"], "correctAnswerIndex": 2 },
+        { "id": "fl_8_q8", "text": "GoRouter nima sababdan Navigator 1.0 dan afzalroq hisoblanadi?", "options": ["Faqat Androidda ishlaydi", "Web URL lari (Deeplink) bilan yaxshi ishlaydi", "Sekinroq ishlashi uchun", "Kodi juda uzun"], "correctAnswerIndex": 1 },
+        { "id": "fl_8_q9", "text": "GoRouter marshrutlarini (routes) ro'yxatga olish uchun qaysi klassdan foydalaniladi?", "options": ["GoRoute", "PathRoute", "ScreenRoute", "NavRoute"], "correctAnswerIndex": 0 },
+        { "id": "fl_8_q10", "text": "Dinamic yo'nalishlar yaratish (masalan profil id si bilan) qanday yoziladi?", "options": ["/profil?id", "/profil(id)", "/profil/:id", "profil_id"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "fl_9",
+      "title": "9-dars: Riverpod (State Management)",
+      "description": "Riverpod kutubxonasi yordamida statelarni boshqarish.",
+      "theory": "### Riverpod\nRiverpod xavfsiz va xatolikka chidamli holat boshqaruvchisi (State Management).\n\n**Turlari:**\n- `Provider`: O'zgarmas ma'lumotlar uchun.\n- `StateProvider`: Oddiy tiplarni (int, bool) o'zgartirish uchun.\n- `StateNotifierProvider`: Murakkab obyektlar va biznes mantiqlar (logic) uchun ishlatiladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fl_9_q1", "text": "Riverpodda oddiy raqam yoki matn holatini boshqarish uchun qaysi provayder eng mos keladi?", "options": ["StateProvider", "FutureProvider", "StreamProvider", "NotifierProvider"], "correctAnswerIndex": 0 },
+        { "id": "fl_9_q2", "text": "O'zgarmas ma'lumotlarni ilova bo'ylab ulashish uchun qaysi provayder ishlatiladi?", "options": ["StateProvider", "Provider", "StateNotifierProvider", "ChangeNotifier"], "correctAnswerIndex": 1 },
+        { "id": "fl_9_q3", "text": "Riverpod ilovada ishlashi uchun butun ilovani qaysi vidjet bilan o'rash kerak?", "options": ["ProviderScope", "RiverpodApp", "StateWrapper", "AppScope"], "correctAnswerIndex": 0 },
+        { "id": "fl_9_q4", "text": "Murakkab obyektlar va funksiyalar (biznes mantiq) ni o'z ichiga oluvchi provayder qaysi?", "options": ["Provider", "StateProvider", "StateNotifierProvider", "FutureProvider"], "correctAnswerIndex": 2 },
+        { "id": "fl_9_q5", "text": "Provayder qiymatini o'qish va u o'zgarganda ekranni yangilash uchun Riverpodda qaysi klass ishlatiladi?", "options": ["StatelessWidget", "ConsumerWidget", "StatefulWidget", "RiverpodWidget"], "correctAnswerIndex": 1 },
+        { "id": "fl_9_q6", "text": "ConsumerWidget'ning build metodiga qanday qo'shimcha parametr qo'shiladi?", "options": ["context", "state", "ref", "provider"], "correctAnswerIndex": 2 },
+        { "id": "fl_9_q7", "text": "Provayderning qiymatini o'zgartirish uchun asosan qaysi metod ishlatiladi?", "options": ["ref.read()", "ref.watch()", "ref.update()", "ref.listen()"], "correctAnswerIndex": 0 },
+        { "id": "fl_9_q8", "text": "Provayder qiymatini kuzatib turish (o'zgarganda reaksiyaga kirishish) uchun qaysi metod ishlatiladi?", "options": ["ref.watch()", "ref.read()", "ref.get()", "ref.see()"], "correctAnswerIndex": 0 },
+        { "id": "fl_9_q9", "text": "API dan ma'lumot yuklab olish jarayonini boshqarish uchun qaysi Riverpod provayderi qulay?", "options": ["StateProvider", "FutureProvider", "Provider", "NotifierProvider"], "correctAnswerIndex": 1 },
+        { "id": "fl_9_q10", "text": "Nima sababdan Riverpod GetX yoki Provider'dan xavfsizroq hisoblanadi?", "options": ["Kodi qisqa", "Kompilyatsiya vaqtida xatolarni ushlaydi (Compile-safe)", "Faqat Androidda ishlaydi", "Internet talab qilmaydi"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "fl_10",
+      "title": "10-dars: Firebase integratsiyasi",
+      "description": "Google Firebase xizmatlarini (Auth, Firestore) ilovaga ulash.",
+      "theory": "### Firebase nima?\nFirebase - bu Google tomonidan taqdim etiluvchi Backend-as-a-Service (BaaS) platformasi.\n\n**Asosiy xizmatlari:**\n- **Firebase Auth:** Foydalanuvchilarni ro'yxatdan o'tkazish (Email, Google, Apple).\n- **Cloud Firestore:** Ma'lumotlarni bulutda (cloud) saqlash uchun NoSQL baza.\n- **Realtime Database:** Chatlar va jonli o'yinlar (duellar) kabi ma'lumotni darhol yangilab turuvchi baza.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fl_10_q1", "text": "Jonli chatlar va o'yinlardagi ballarni qotishlarsiz millisekundlarda yangilab turish uchun qaysi Firebase xizmati ko'proq mos keladi?", "options": ["Firebase Storage", "Firebase Auth", "Realtime Database", "Firebase Hosting"], "correctAnswerIndex": 2 },
+        { "id": "fl_10_q2", "text": "Foydalanuvchilarni email, Google yoki telefon raqam orqali ro'yxatdan o'tkazish xizmati qanday ataladi?", "options": ["Cloud Functions", "Firebase Auth", "Firestore", "Firebase Analytics"], "correctAnswerIndex": 1 },
+        { "id": "fl_10_q3", "text": "Firebase qaysi kompaniyaga tegishli?", "options": ["Meta", "Amazon", "Apple", "Google"], "correctAnswerIndex": 3 },
+        { "id": "fl_10_q4", "text": "Cloud Firestore qanday turdagi ma'lumotlar bazasi hisoblanadi?", "options": ["SQL", "Relational", "NoSQL", "Graph"], "correctAnswerIndex": 2 },
+        { "id": "fl_10_q5", "text": "Rasm, video yoki audio fayllarni saqlash uchun qaysi Firebase xizmati ishlatiladi?", "options": ["Firestore", "Realtime Database", "Firebase Storage", "Firebase Hosting"], "correctAnswerIndex": 2 },
+        { "id": "fl_10_q6", "text": "BaaS (Backend-as-a-Service) nima degani?", "options": ["Tayyor backend xizmati", "Faqat dizayn uchun", "Dasturlash tili", "Faqat o'yinlar uchun muhit"], "correctAnswerIndex": 0 },
+        { "id": "fl_10_q7", "text": "Firebase ilovaga qanday CLI yordamida tezkor ulanadi?", "options": ["flutter run", "firebase init", "flutterfire configure", "git clone"], "correctAnswerIndex": 2 },
+        { "id": "fl_10_q8", "text": "Ilova qachon ishdan chiqqanini (Crash) tahlil qilish xizmati qaysi?", "options": ["Firebase Analytics", "Firebase Crashlytics", "Firebase Remote Config", "Firebase Auth"], "correctAnswerIndex": 1 },
+        { "id": "fl_10_q9", "text": "Cloud Firestoreda ma'lumotlar qanday tuzilishda saqlanadi?", "options": ["Jadvallar va qatorlar", "Kolleksiyalar va Hujjatlar (Documents)", "Daraxtsimon", "Faqat matnli fayl"], "correctAnswerIndex": 1 },
+        { "id": "fl_10_q10", "text": "Foydalanuvchilarga push-bildirishnomalar (Notification) jo'natish xizmati qanday ataladi?", "options": ["Firebase Cloud Messaging (FCM)", "Firebase Alert", "Firebase Notify", "Firebase Mail"], "correctAnswerIndex": 0 }
+      ]
+    }
+  ]
+}

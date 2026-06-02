@@ -1,0 +1,144 @@
+{
+  "id": "mat_majburiy_1",
+  "category_id": "matematika",
+  "title": "Majburiy matematika: 1-variant",
+  "description": "Oliy o'quv yurtlariga kirish uchun majburiy fan blokiga tushadigan aralash qiyinlikdagi testlar to'plami.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "m1_1",
+      "category_id": "matematika",
+      "question": "0,25 + (3/4) * 2 = ?",
+      "options":["1,75", "2", "1,5", "2,25"],
+      "correct_index": 0,
+      "explanation": "Avval ko'paytirish: (3/4)*2 = 6/4 = 1,5. Keyin qo'shish: 0,25 + 1,5 = 1,75.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m1_2",
+      "category_id": "matematika",
+      "question": "120 ning 25% ini toping.",
+      "options":["25", "30", "40", "20"],
+      "correct_index": 1,
+      "explanation": "25% bu sonning to'rtdan bir qismi degani. 120 / 4 = 30.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m1_3",
+      "category_id": "matematika",
+      "question": "To'g'ri to'rtburchakning bo'yi 8 sm, eni 5 sm ga teng. Uning yuzini toping.",
+      "options":["40 sm²", "26 sm²", "13 sm²", "30 sm²"],
+      "correct_index": 0,
+      "explanation": "To'g'ri to'rtburchak yuzi S = a * b formulasi bilan hisoblanadi. 8 * 5 = 40.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m1_4",
+      "category_id": "matematika",
+      "question": "2x - 5 = 11 tenglamani yeching.",
+      "options":["5", "6", "7", "8"],
+      "correct_index": 3,
+      "explanation": "2x = 11 + 5, demak 2x = 16. Bundan x = 8.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "m1_5",
+      "category_id": "matematika",
+      "question": "Bozorda 3 kg olma 15 000 so'm turadi. 5 kg olma qancha turadi?",
+      "options":["20 000", "25 000", "30 000", "35 000"],
+      "correct_index": 1,
+      "explanation": "1 kg olma = 15000 / 3 = 5000 so'm. 5 kg olma = 5 * 5000 = 25000 so'm.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m1_6",
+      "category_id": "matematika",
+      "question": "√48 - 2√3 ni soddalashtiring.",
+      "options":["√3", "2√3", "3√3", "4√3"],
+      "correct_index": 1,
+      "explanation": "√48 = √(16*3) = 4√3. Shunda 4√3 - 2√3 = 2√3.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m1_7",
+      "category_id": "matematika",
+      "question": "x + y = 10 va x - y = 4 bo'lsa, x * y ning qiymatini toping.",
+      "options":["21", "24", "16", "25"],
+      "correct_index": 0,
+      "explanation": "Tenglamalar sistemasini qo'shsak: 2x = 14, x = 7. Demak y = 3. Ko'paytma: 7 * 3 = 21.",
+      "time_limit_sec": 40
+    },
+    {
+      "id": "m1_8",
+      "category_id": "matematika",
+      "question": "Avtomobil 80 km/soat tezlik bilan 3 soat, keyin 90 km/soat tezlik bilan 2 soat harakatlandi. Avtomobilning o'rtacha tezligini toping (km/soat).",
+      "options": ["84", "85", "82", "86"],
+      "correct_index": 0,
+      "explanation": "Umumiy masofa: 80*3 + 90*2 = 240 + 180 = 420 km. Umumiy vaqt: 3 + 2 = 5 soat. O'rtacha tezlik = 420 / 5 = 84 km/soat.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m1_9",
+      "category_id": "matematika",
+      "question": "Arifmetik progressiyada a1 = 5, d = 3. Uning 10-hadini toping.",
+      "options":["30", "32", "35", "29"],
+      "correct_index": 1,
+      "explanation": "a10 = a1 + 9d = 5 + 9*3 = 5 + 27 = 32.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m1_10",
+      "category_id": "matematika",
+      "question": "2^(x+2) = 64 tenglamadan x ni toping.",
+      "options":["2", "3", "4", "6"],
+      "correct_index": 2,
+      "explanation": "64 bu 2 ning 6-darajasi (2^6). Shunda x+2 = 6, bundan x = 4.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m1_11",
+      "category_id": "matematika",
+      "question": "Ota o'g'lidan 3 marta katta. 5 yildan so'ng ular yoshlarining yig'indisi 66 ga teng bo'ladi. Otasi hozir necha yoshda?",
+      "options":["39", "42", "45", "40"],
+      "correct_index": 1,
+      "explanation": "O'g'il x, ota 3x yoshda. 5 yildan so'ng: (x+5) + (3x+5) = 66. 4x + 10 = 66, 4x = 56, x = 14. Ota hozir 3*14 = 42 yoshda.",
+      "time_limit_sec": 50
+    },
+    {
+      "id": "m1_12",
+      "category_id": "matematika",
+      "question": "Muntazam oltiburchakning eng uzun diagonali 12 ga teng. Uning perimetrini toping.",
+      "options":["24", "30", "36", "42"],
+      "correct_index": 2,
+      "explanation": "Muntazam oltiburchakning eng katta diagonali tomonining ikkilanganiga teng (D = 2a). 2a = 12, a = 6. Perimetri P = 6a = 6 * 6 = 36.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m1_13",
+      "category_id": "matematika",
+      "question": "Bir ishchi ishni 6 kunda, ikkinchisi esa 12 kunda tugatadi. Ikkalasi birgalikda ishlasa, shu ishni necha kunda tugatadi?",
+      "options": ["3", "4", "5", "6"],
+      "correct_index": 1,
+      "explanation": "Birgalikda ishlash unumdorligi: 1/6 + 1/12 = 2/12 + 1/12 = 3/12 = 1/4. Demak, ular birgalikda ishni 4 kunda tugatishadi.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m1_14",
+      "category_id": "matematika",
+      "question": "Ifodaning qiymatini toping: (a² - b²) / (a + b) + b. Bunda a = 2024, b = 2023.",
+      "options":["2024", "2023", "4047", "1"],
+      "correct_index": 0,
+      "explanation": "(a² - b²) formula bo'yicha (a-b)(a+b) ga teng. Qisqartirsak (a-b) qoladi. Keyin: a - b + b = a. Javob a ning o'ziga teng, ya'ni 2024.",
+      "time_limit_sec": 40
+    },
+    {
+      "id": "m1_15",
+      "category_id": "matematika",
+      "question": "Idishda 30% li 20 litr tuzli eritma bor. Undan necha litr suv bug'lantirilsa, eritma 40% li bo'lib qoladi? (O'ta murakkab)",
+      "options": ["5", "8", "4", "6"],
+      "correct_index": 0,
+      "explanation": "Tuz massasi o'zgarmaydi: 20 l * 0.30 = 6 litr. Yangi eritma massasi y bo'lsa, 6 / y = 0.40. y = 6 / 0.40 = 15 litr. Qancha bug'langan: 20 - 15 = 5 litr.",
+      "time_limit_sec": 70
+    }
+  ]
+}

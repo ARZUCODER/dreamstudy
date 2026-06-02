@@ -1,0 +1,177 @@
+{
+  "id": "mat_majburiy_2",
+  "category_id": "matematika",
+  "title": "Majburiy matematika: 2-variant",
+  "description": "Oliy o'quv yurtlariga kirish uchun majburiy fan blokiga tushadigan aralash qiyinlikdagi testlar to'plami. 2-qism.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "m2_1",
+      "category_id": "matematika",
+      "question": "3,5 - 1,5 * 2 = ?",
+      "options":[
+        "4",
+        "0,5",
+        "1",
+        "2"
+      ],
+      "correct_index": 1,
+      "explanation": "Avval ko'paytirish bajariladi: 1,5 * 2 = 3. Keyin ayirish: 3,5 - 3 = 0,5.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m2_2",
+      "category_id": "matematika",
+      "question": "Doira radiusining uzunligi 5 sm ga teng. Doiraning yuzini toping (π = 3,14 deb oling).",
+      "options":[
+        "78,5",
+        "31,4",
+        "15,7",
+        "100"
+      ],
+      "correct_index": 0,
+      "explanation": "Doira yuzi S = πr² formula orqali topiladi. S = 3,14 * 5² = 3,14 * 25 = 78,5.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m2_3",
+      "category_id": "matematika",
+      "question": "Kutubxonadagi kitoblarning 40% i o'zbek tilida. Agar kutubxonada jami 500 ta kitob bo'lsa, o'zbek tilidagi kitoblar soni nechta?",
+      "options":[
+        "150",
+        "200",
+        "250",
+        "300"
+      ],
+      "correct_index": 1,
+      "explanation": "500 ning 40 foizini topamiz: 500 * (40 / 100) = 500 * 0,4 = 200 ta kitob.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m2_4",
+      "category_id": "matematika",
+      "question": "x / 3 + 4 = 10 tenglamani yeching.",
+      "options":[
+        "18",
+        "6",
+        "14",
+        "24"
+      ],
+      "correct_index": 0,
+      "explanation": "x / 3 = 10 - 4 bo'ladi, ya'ni x / 3 = 6. Bundan x = 6 * 3 = 18.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "m2_5",
+      "category_id": "matematika",
+      "question": "Poyezd 4 soat davomida 320 km yo'l yurdi. Agar u xuddi shu tezlikda harakat qilsa, 7 soatda qancha masofani bosib o'tadi?",
+      "options":[
+        "480",
+        "560",
+        "540",
+        "600"
+      ],
+      "correct_index": 1,
+      "explanation": "Poyezdning tezligi v = 320 / 4 = 80 km/soat. 7 soatda bosib o'tadigan masofasi: S = 80 * 7 = 560 km.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m2_6",
+      "category_id": "matematika",
+      "question": "To'g'ri burchakli uchburchakning katetlari 6 va 8 ga teng. Uning gipotenuzasini toping.",
+      "options":[
+        "14",
+        "12",
+        "10",
+        "16"
+      ],
+      "correct_index": 2,
+      "explanation": "Pifagor teoremasiga ko'ra: c² = a² + b² = 6² + 8² = 36 + 64 = 100. Bundan c = 10 ekanligi kelib chiqadi.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m2_7",
+      "category_id": "matematika",
+      "question": "(3^4 * 3^5) / 3^7 ifodaning qiymatini toping.",
+      "options":[
+        "3",
+        "9",
+        "27",
+        "81"
+      ],
+      "correct_index": 1,
+      "explanation": "Daraja xossalaridan foydalanamiz: 3^(4+5) / 3^7 = 3^9 / 3^7 = 3^(9-7) = 3^2 = 9.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "m2_8",
+      "category_id": "matematika",
+      "question": "Akasi ukasidan 4 yosh katta. Ularning yoshlari yig'indisi 26 ga teng bo'lsa, ukasi necha yoshda?",
+      "options":[
+        "11",
+        "15",
+        "13",
+        "12"
+      ],
+      "correct_index": 0,
+      "explanation": "Ukasining yoshi x bo'lsin. Akasiniki x + 4 bo'ladi. x + (x + 4) = 26. Demak, 2x = 22 va x = 11.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m2_9",
+      "category_id": "matematika",
+      "question": "Ikki sonning yig'indisi 45, ayirmasi esa 15 ga teng. Shu sonlarning ko'paytmasini toping.",
+      "options":[
+        "400",
+        "450",
+        "300",
+        "350"
+      ],
+      "correct_index": 1,
+      "explanation": "Tenglamalar sistemasi: x + y = 45 va x - y = 15. Ularni qo'shsak 2x = 60, x = 30. Demak y = 15. Ko'paytmasi: 30 * 15 = 450.",
+      "time_limit_sec": 40
+    },
+    {
+      "id": "m2_10",
+      "category_id": "matematika",
+      "question": "Geometrik progressiyada b1 = 2 va q = 3 ga teng. Uning dastlabki 4 ta hadining yig'indisini toping.",
+      "options": [
+        "80",
+        "160",
+        "40",
+        "120"
+      ],
+      "correct_index": 0,
+      "explanation": "Hadlar ketma-ketligi: 2, 6, 18, 54. Yig'indisi: 2 + 6 + 18 + 54 = 80.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m2_11",
+      "category_id": "matematika",
+      "question": "Hovuzni birinchi quvur 3 soatda, ikkinchi quvur esa 6 soatda to'ldiradi. Agar ikkala quvur birdaniga ochib qo'yilsa, hovuz necha soatda to'ladi?",
+      "options":[
+        "1,5",
+        "2",
+        "2,5",
+        "3"
+      ],
+      "correct_index": 1,
+      "explanation": "Ikkala quvurning birgalikdagi unumdorligi: 1/3 + 1/6 = 2/6 + 1/6 = 3/6 = 1/2. Demak, hovuz birgalikda 2 soatda to'ladi.",
+      "time_limit_sec": 40
+    },
+    {
+      "id": "m2_12",
+      "category_id": "matematika",
+      "question": "Qotishma tarkibida 20% mis bor. Agar bu qotishmaga yana 10 kg toza mis qo'shilsa, misning miqdori 36% ga yetadi. Dastlabki qotishmaning massasi necha kg bo'lgan? (O'ta murakkab)",
+      "options":[
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "correct_index": 1,
+      "explanation": "Dastlabki massa x kg. Mis miqdori 0,2x. Yangi qotishma massasi (x + 10) va undagi mis (0,2x + 10). Tenglama: (0,2x + 10) / (x + 10) = 0,36. Bundan 0,2x + 10 = 0,36x + 3,6 => 0,16x = 6,4 => x = 40.",
+      "time_limit_sec": 60
+    }
+  ]
+}

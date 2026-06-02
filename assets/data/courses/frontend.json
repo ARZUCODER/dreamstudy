@@ -1,0 +1,194 @@
+{
+  "lessons": [
+    {
+      "id": "front_1",
+      "title": "1-dars: Web Dasturlashga Kirish",
+      "description": "Frontend, Backend va Fullstack nima?",
+      "theory": "### Veb qanday ishlaydi?\nSiz brauzerda saytga kirganingizda, u uzoqdagi kompyuterga (Serverga) so'rov yuboradi. Server esa sayt fayllarini qaytaradi.\n\n- **Frontend:** Saytning foydalanuvchiga ko'rinib turadigan, old qismi. Dizayn, tugmalar va animatsiyalarni o'z ichiga oladi. (Texnologiyalari: HTML, CSS, JavaScript)\n- **Backend:** Saytning ko'rinmas, orqa qismi. Ma'lumotlar bazasi, xavfsizlik va mantiqiy amallar bajariladigan qism. (Texnologiyalari: Python, PHP, Node.js, Java)\n- **Fullstack:** Ikkala yo'nalishni ham biladigan mutaxassis.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "front_1_q1", "text": "Saytning foydalanuvchi ko'radigan qismi qanday ataladi?", "options": ["Backend", "Database", "Frontend", "Server"], "correctAnswerIndex": 2 },
+        { "id": "front_1_q2", "text": "Server va ma'lumotlar bazasi bilan ishlaydigan qism nima deyiladi?", "options": ["Frontend", "UI/UX", "Backend", "Browser"], "correctAnswerIndex": 2 },
+        { "id": "front_1_q3", "text": "Frontend ham, Backend ham yo'nalishini biladigan mutaxassis qanday ataladi?", "options": ["Fullstack", "DevOps", "Designer", "Manager"], "correctAnswerIndex": 0 },
+        { "id": "front_1_q4", "text": "Sayt fayllari qayerda saqlanadi?", "options": ["Monitor", "Server", "Sichqoncha", "Klaviatura"], "correctAnswerIndex": 1 },
+        { "id": "front_1_q5", "text": "Quyidagilardan qaysi biri Frontend texnologiyasi hisoblanadi?", "options": ["Python", "PHP", "HTML", "Java"], "correctAnswerIndex": 2 },
+        { "id": "front_1_q6", "text": "Quyidagilardan qaysi biri Backend texnologiyasi emas?", "options": ["Node.js", "PHP", "Python", "CSS"], "correctAnswerIndex": 3 },
+        { "id": "front_1_q7", "text": "Brauzer asosan qaysi qism bilan bevosita ishlaydi?", "options": ["Backend", "Frontend", "Ma'lumotlar bazasi", "Operatsion tizim yadrosi"], "correctAnswerIndex": 1 },
+        { "id": "front_1_q8", "text": "Foydalanuvchi saytga kirganda brauzer serverga nima yuboradi?", "options": ["Virus", "So'rov (Request)", "Dizayn", "Monitor o'lchami"], "correctAnswerIndex": 1 },
+        { "id": "front_1_q9", "text": "Sayt dizayni va animatsiyalar qaysi soha vakili tomonidan yoziladi?", "options": ["Backendchi", "Data Scientist", "Frontendchi", "QA injener"], "correctAnswerIndex": 2 },
+        { "id": "front_1_q10", "text": "JavaScript dastlab qaysi qism uchun yaratilgan?", "options": ["Backend", "Frontend", "Database", "Mobile"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "front_2",
+      "title": "2-dars: HTML Asoslari",
+      "description": "HyperText Markup Language - Veb sahifa skeleti.",
+      "theory": "### HTML nima?\nHTML dasturlash tili emas, balki **Belgilash tili** (Markup Language). U saytda qayerda sarlavha, qayerda rasm yoki havola turishini brauzerga tushuntiradi.\n\n**Asosiy teglar (Tags):**\n- `<h1> dan <h6> gacha`: Sarlavhalar (h1 eng kattasi).\n- `<p>`: Abzas, oddiy matn uchun.\n- `<img src=\"rasm.jpg\">`: Rasm qo'yish uchun.\n- `<a href=\"link\">`: Boshqa joyga o'tuvchi havola (link).",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "front_2_q1", "text": "HTML tilida eng katta sarlavhani yozish uchun qaysi teg ishlatiladi?", "options": ["<head>", "<h6>", "<h1>", "<title>"], "correctAnswerIndex": 2 },
+        { "id": "front_2_q2", "text": "HTML nima?", "options": ["Dasturlash tili", "Belgilash tili", "Operatsion tizim", "Brauzer"], "correctAnswerIndex": 1 },
+        { "id": "front_2_q3", "text": "Oddiy matn (abzas) yaratish uchun qaysi teg qo'llaniladi?", "options": ["<a>", "<img>", "<h1>", "<p>"], "correctAnswerIndex": 3 },
+        { "id": "front_2_q4", "text": "Veb-sahifaga rasm qo'shish uchun qaysi teg kerak?", "options": ["<image>", "<pic>", "<img>", "<photo>"], "correctAnswerIndex": 2 },
+        { "id": "front_2_q5", "text": "Rasm manzilini (linkini) <img> tegi ichida qaysi atribut orqali ko'rsatamiz?", "options": ["href", "link", "src", "alt"], "correctAnswerIndex": 2 },
+        { "id": "front_2_q6", "text": "Boshqa saytga o'tish uchun havola (link) yasaydigan teg qaysi?", "options": ["<a>", "<link>", "<href>", "<go>"], "correctAnswerIndex": 0 },
+        { "id": "front_2_q7", "text": "Havola (link) o'tishi kerak bo'lgan manzilni a tegida qanday ko'rsatamiz?", "options": ["src", "href", "url", "path"], "correctAnswerIndex": 1 },
+        { "id": "front_2_q8", "text": "HTML kodidagi elementlar qanday ataladi?", "options": ["Obyektlar", "Teglar (Tags)", "Funksiyalar", "Metodlar"], "correctAnswerIndex": 1 },
+        { "id": "front_2_q9", "text": "Saytning inson tana a'zolariga qiyoslaganda HTML nimaga o'xshaydi?", "options": ["Muskullarga", "Kiyimga", "Skeletga (Suyak)", "Miyaga"], "correctAnswerIndex": 2 },
+        { "id": "front_2_q10", "text": "Eng kichik sarlavha tegi qaysi?", "options": ["<h1>", "<h3>", "<h5>", "<h6>"], "correctAnswerIndex": 3 }
+      ]
+    },
+    {
+      "id": "front_3",
+      "title": "3-dars: CSS Asoslari",
+      "description": "Cascading Style Sheets - Veb sahifa kiyimi.",
+      "theory": "### CSS nima?\nCSS veb-saytga chiroy, rang va o'lchamlar beradigan texnologiyadir. \n\nUch xil yozish usuli bor:\n1. **Inline:** To'g'ridan to'g'ri teg ichida `style=\"color: red;\"`\n2. **Internal:** Faylning `<head>` qismida `<style>` ichida yozish.\n3. **External:** Alohida `style.css` fayl ochib, uni HTML ga ulash (Eng to'g'ri usul).\n\n**Misol:** `p { color: blue; font-size: 16px; }`",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "front_3_q1", "text": "CSS yordamida matn rangini qizil qilish uchun qanday xususiyat (property) ishlatiladi?", "options": ["background-color: red;", "text-color: red;", "color: red;", "font-color: red;"], "correctAnswerIndex": 2 },
+        { "id": "front_3_q2", "text": "CSS abbreviaturasi nimani anglatadi?", "options": ["Creative Style Sheets", "Cascading Style Sheets", "Computer Style Sheets", "Colorful Style Sheets"], "correctAnswerIndex": 1 },
+        { "id": "front_3_q3", "text": "CSS yozishning eng to'g'ri va professional usuli qaysi?", "options": ["Inline", "Internal", "External", "Hammasi bir xil"], "correctAnswerIndex": 2 },
+        { "id": "front_3_q4", "text": "Matn hajmini (kattaligini) o'zgartirish uchun qaysi CSS xususiyati ishlatiladi?", "options": ["text-size", "font-style", "text-style", "font-size"], "correctAnswerIndex": 3 },
+        { "id": "front_3_q5", "text": "HTML tegi ichida to'g'ridan to'g'ri CSS yozish usuli qanday ataladi?", "options": ["Inline", "Internal", "External", "Block"], "correctAnswerIndex": 0 },
+        { "id": "front_3_q6", "text": "Internal CSS HTML faylning qayerida yoziladi?", "options": ["<body> ichida", "<head> ichida <style> tegi bilan", "Fayl oxirida", "Alohida faylda"], "correctAnswerIndex": 1 },
+        { "id": "front_3_q7", "text": "Fon rangini o'zgartirish uchun qaysi xususiyat ishlatiladi?", "options": ["color", "bg-color", "background-color", "back-color"], "correctAnswerIndex": 2 },
+        { "id": "front_3_q8", "text": "Veb-saytga chiroy, rang va o'lchamlar beradigan texnologiya nima?", "options": ["HTML", "JavaScript", "Python", "CSS"], "correctAnswerIndex": 3 },
+        { "id": "front_3_q9", "text": "CSS kodini alohida faylda yozib ulash qanday ataladi?", "options": ["Inline", "Internal", "External", "Import"], "correctAnswerIndex": 2 },
+        { "id": "front_3_q10", "text": "Barcha <p> teglarini tanlash uchun qanday CSS selektori ishlatiladi?", "options": [".p { }", "#p { }", "p { }", "<p> { }"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "front_4",
+      "title": "4-dars: CSS Box Model",
+      "description": "Padding, Margin va Border orasidagi farq.",
+      "theory": "### Quti modeli (Box Model)\nVeb sahifadagi har bir element to'rtburchak (quti) hisoblanadi. Unda quyidagi qismlar bor:\n\n1. **Content:** Elementning o'zi (matn yoki rasm).\n2. **Padding:** Element va uning chegarasi (Border) o'rtasidagi ichki bo'shliq.\n3. **Border:** Elementning chizig'i (chegarasi).\n4. **Margin:** Elementning chegarasidan tashqaridagi, boshqa elementlargacha bo'lgan tashqi bo'shliq.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "front_4_q1", "text": "Element chegarasidan (Border) tashqarida bo'lgan, boshqa elementlargacha bo'lgan masofani qaysi xususiyat belgilaydi?", "options": ["Padding", "Margin", "Content", "Spacing"], "correctAnswerIndex": 1 },
+        { "id": "front_4_q2", "text": "Elementning o'z chegarasi (chizig'i) qanday ataladi?", "options": ["Margin", "Padding", "Border", "Outline"], "correctAnswerIndex": 2 },
+        { "id": "front_4_q3", "text": "Elementning haqiqiy matni yoki rasmi qayerda joylashadi?", "options": ["Margin", "Border", "Content", "Padding"], "correctAnswerIndex": 2 },
+        { "id": "front_4_q4", "text": "Content va Border orasidagi ichki bo'shliq qanday ataladi?", "options": ["Margin", "Padding", "Gap", "Space"], "correctAnswerIndex": 1 },
+        { "id": "front_4_q5", "text": "Box Model (Quti modeli) qaysi texnologiyaga tegishli?", "options": ["HTML", "JavaScript", "CSS", "React"], "correctAnswerIndex": 2 },
+        { "id": "front_4_q6", "text": "Margin: 10px; qanday natija beradi?", "options": ["Ichki bo'shliq 10px", "Tashqi bo'shliq har tarafdan 10px", "Qalinligi 10px chegara", "Shrift hajmi 10px"], "correctAnswerIndex": 1 },
+        { "id": "front_4_q7", "text": "Ikki element bir-biridan qochishi uchun qaysi bo'shliqni berish to'g'riroq?", "options": ["Padding", "Margin", "Border", "Content"], "correctAnswerIndex": 1 },
+        { "id": "front_4_q8", "text": "Tugmani ichidagi matn chegaraga yopishib qolmasligi uchun unga nima beriladi?", "options": ["Margin", "Border", "Padding", "Color"], "correctAnswerIndex": 2 },
+        { "id": "front_4_q9", "text": "CSS Box Model nechta asosiy qismdan iborat?", "options": ["2", "3", "4", "5"], "correctAnswerIndex": 2 },
+        { "id": "front_4_q10", "text": "Border: 1px solid black; nima qiladi?", "options": ["1px ichki bo'shliq", "1px qora chegara chizig'i tortadi", "1px tashqi bo'shliq", "Matnni qora qiladi"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "front_5",
+      "title": "5-dars: CSS Flexbox",
+      "description": "Elementlarni elastik va zamonaviy joylashtirish.",
+      "theory": "### Flexbox (Flexible Box Layout)\nElementlarni ekranda yonma-yon, o'rtada yoki oralarida masofa qoldirib chiroyli joylashtirish tizimi.\nOta elementga `display: flex;` beriladi.\n\n**Eng kerakli xususiyatlar:**\n- `justify-content: center;` (Elementlarni x o'qi, ya'ni gorizontal bo'ylab markazga joylaydi).\n- `align-items: center;` (Elementlarni y o'qi, ya'ni vertikal bo'ylab markazga joylaydi).\n- `flex-direction: column;` (Elementlarni yonma-yon emas, tepadan pastga taxlaydi).",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "front_5_q1", "text": "Flexboxda elementlarni gorizontal o'q bo'yicha markazga (o'rtaga) joylashtirish uchun qaysi kod ishlatiladi?", "options": ["align-items: center;", "text-align: center;", "margin: 0 auto;", "justify-content: center;"], "correctAnswerIndex": 3 },
+        { "id": "front_5_q2", "text": "Flexbox tizimini yoqish uchun ota elementga nima berish kerak?", "options": ["display: block;", "display: inline;", "display: flex;", "display: grid;"], "correctAnswerIndex": 2 },
+        { "id": "front_5_q3", "text": "Elementlarni vertikal (y o'qi) bo'ylab markazlashtirish uchun qaysi xususiyat ishlatiladi?", "options": ["justify-content", "align-items", "flex-direction", "float"], "correctAnswerIndex": 1 },
+        { "id": "front_5_q4", "text": "Elementlarni yonma-yon emas, tepadan pastga ustun qilib taxlash uchun nima yoziladi?", "options": ["flex-direction: row;", "flex-direction: column;", "justify-content: column;", "display: block;"], "correctAnswerIndex": 1 },
+        { "id": "front_5_q5", "text": "Flexboxda asosiy o'q qaysi tomonga yo'nalgan bo'ladi (sukut bo'yicha)?", "options": ["Vertikal", "Gorizontal", "Diagonali", "Orqaga"], "correctAnswerIndex": 1 },
+        { "id": "front_5_q6", "text": "Elementlar orasini teng bo'lib yoyish uchun justify-content ning qaysi qiymati ishlatiladi?", "options": ["center", "space-between", "flex-start", "flex-end"], "correctAnswerIndex": 1 },
+        { "id": "front_5_q7", "text": "Flex-direction ning 'row' qiymati nima qiladi?", "options": ["Tepadan pastga teradi", "Chapdan o'ngga yonma-yon teradi", "O'ngdan chapga teradi", "Yashirib qo'yadi"], "correctAnswerIndex": 1 },
+        { "id": "front_5_q8", "text": "justify-content: flex-end; nima qiladi?", "options": ["Boshiga joylaydi", "O'rtaga joylaydi", "Oxiriga (o'ngga) joylaydi", "O'chirib tashlaydi"], "correctAnswerIndex": 2 },
+        { "id": "front_5_q9", "text": "Flexbox asosan nima uchun ishlatiladi?", "options": ["Ranglarni almashtirish", "Joylashuv (Layout) tuzish", "Ma'lumotlar bazasini o'qish", "Animatsiya tezligini sozlash"], "correctAnswerIndex": 1 },
+        { "id": "front_5_q10", "text": "align-items: center; qachon ishlamaydi?", "options": ["Faqat telefonda", "Ota elementning balandligi yo'q bo'lsa", "Faqat Chromeda", "Qora fonda"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "front_6",
+      "title": "6-dars: Responsive Web Design",
+      "description": "Saytni kompyuter, planshet va telefonga moslashtirish.",
+      "theory": "### Responsive dizayn nima?\nHozirgi kunda foydalanuvchilarning ko'pchiligi saytlarga telefondan kiradi. Sayt kompyuterda ham, telefonda ham buzilmasdan, chiroyli ko'rinishi Responsive dizayn deyiladi.\n\nBuning uchun **Media Queries** ishlatiladi.\n```css\n/* Ekran kengligi 600px dan kichik (telefonlar) bo'lsa ishlaydi */\n@media (max-width: 600px) {\n  body {\n    background-color: blue;\n  }\n}\n```",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "front_6_q1", "text": "Saytni turli xil ekran o'lchamlariga (mobil qurilmalarga) moslashtirish uchun CSS'da qaysi funksiyadan foydalaniladi?", "options": ["@import", "@keyframes", "@media (Media Query)", "@font-face"], "correctAnswerIndex": 2 },
+        { "id": "front_6_q2", "text": "Sayt kompyuterda ham, telefonda ham buzilmasdan chiroyli ko'rinishi nima deyiladi?", "options": ["Static Design", "Responsive Design", "Fixed Design", "Flat Design"], "correctAnswerIndex": 1 },
+        { "id": "front_6_q3", "text": "max-width: 600px nimani anglatadi?", "options": ["Ekran kengligi 600px dan katta bo'lsa", "Ekran kengligi maksimal 600px gacha bo'lsa", "Faqat 600px da ishlaydi", "Balandlik 600px dan kichik bo'lsa"], "correctAnswerIndex": 1 },
+        { "id": "front_6_q4", "text": "Nima sababdan Responsive dizayn juda muhim?", "options": ["Sayt tezligini oshiradi", "Ko'p odam telefonda saytga kiradi", "Server joyini tejaydi", "HTML kodni qisqartiradi"], "correctAnswerIndex": 1 },
+        { "id": "front_6_q5", "text": "min-width: 1024px nima degani?", "options": ["1024px dan kichik ekranlarda ishlaydi", "1024px dan katta yoki teng ekranlarda ishlaydi", "Faqat telefonlar uchun", "Balandligi 1024px"], "correctAnswerIndex": 1 },
+        { "id": "front_6_q6", "text": "Mobil qurilmalar uchun birinchi navbatda kod yozish qoidasi nima deyiladi?", "options": ["Desktop First", "Mobile First", "Tablet First", "Screen First"], "correctAnswerIndex": 1 },
+        { "id": "front_6_q7", "text": "@media funksiyasi ichida asosan nima o'zgartiriladi?", "options": ["Server logikasi", "CSS qoidalari va o'lchamlar", "Faqat HTML teglar", "JavaScript o'zgaruvchilari"], "correctAnswerIndex": 1 },
+        { "id": "front_6_q8", "text": "Kompyuterda yonma-yon turgan 3 ta element, telefonda qanday turishi maqsadga muvofiq?", "options": ["Juda kichiklashib yonma-yon", "Yashirinib qolishi", "Tepadan pastga ustun bo'lib (ketma-ket)", "Umuman o'zgarmasdan"], "correctAnswerIndex": 2 },
+        { "id": "front_6_q9", "text": "Telefonga moslashtirish jarayoni asosan qaysi mutaxassis ishi?", "options": ["Backend", "Frontend", "DBA", "System Admin"], "correctAnswerIndex": 1 },
+        { "id": "front_6_q10", "text": "Responsive saytlarda o'lchamlarni berishda piksel (px) o'rniga qaysi birlikdan foydalanish qulayroq?", "options": ["Metr", "Kilogramm", "Foiz (%) va em/rem", "Sekund"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "front_7",
+      "title": "7-dars: JavaScriptga Kirish",
+      "description": "Saytga aql va harakat (dinamiklik) qo'shish.",
+      "theory": "### JavaScript (JS)\nHTML suyak, CSS kiyim bo'lsa, JavaScript bu – muskullar (harakat). JS orqali saytni jonlantirish, tugma bosilganda oyna ochish, ma'lumotlarni hisoblash mumkin.\n\n**O'zgaruvchilar:** \n`let ism = \"Ali\";` (O'zgarishi mumkin bo'lgan qiymat)\n`const yosh = 20;` (O'zgarmas qiymat)\n\nJS faylni HTML ga ulash uchun fayl oxirida `<script src=\"app.js\"></script>` yoziladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "front_7_q1", "text": "JavaScriptda qiymati o'zgarmaydigan (konstanta) o'zgaruvchini qaysi kalit so'z bilan e'lon qilamiz?", "options": ["var", "let", "const", "static"], "correctAnswerIndex": 2 },
+        { "id": "front_7_q2", "text": "Veb-sahifaga harakat va aql qo'shuvchi texnologiya qaysi?", "options": ["HTML", "CSS", "Photoshop", "JavaScript"], "correctAnswerIndex": 3 },
+        { "id": "front_7_q3", "text": "JavaScript faylini HTMLga ulash uchun qaysi teg ishlatiladi?", "options": ["<link>", "<script>", "<js>", "<code>"], "correctAnswerIndex": 1 },
+        { "id": "front_7_q4", "text": "O'zgarishi mumkin bo'lgan o'zgaruvchini yaratish uchun zamonaviy JS da nima ishlatiladi?", "options": ["const", "let", "int", "string"], "correctAnswerIndex": 1 },
+        { "id": "front_7_q5", "text": "<script src=\"app.js\"> yozuvida 'src' nimani anglatadi?", "options": ["Source (Manba/Fayl nomi)", "Screen", "Script", "Style"], "correctAnswerIndex": 0 },
+        { "id": "front_7_q6", "text": "Tana a'zolariga qiyoslaganda JavaScript nimaga o'xshaydi?", "options": ["Suyak (Skelet)", "Kiyim", "Muskullar (Harakat)", "Soch"], "correctAnswerIndex": 2 },
+        { "id": "front_7_q7", "text": "JS kodi odatda HTML faylning qayerida ulanganligi ma'qul?", "options": ["Eng boshida", "<head> ichida", "<body> tegi yopilishidan oldin", "Fayldan tashqarida"], "correctAnswerIndex": 2 },
+        { "id": "front_7_q8", "text": "Ekranga ogohlantiruvchi oyna (pop-up) chiqaruvchi JS funksiyasi qaysi?", "options": ["print()", "console.log()", "alert()", "show()"], "correctAnswerIndex": 2 },
+        { "id": "front_7_q9", "text": "JavaScriptda satrli (matn) qiymatlar qanday belgilar ichiga yoziladi?", "options": ["Qo'shtirnoq yoki yakkotirnoq", "Burchakli qavslar", "Figurali qavslar", "Tenglik belgisi"], "correctAnswerIndex": 0 },
+        { "id": "front_7_q10", "text": "JS qanday til hisoblanadi?", "options": ["Faqat Backend tili", "Kompilyatsiya qilinadigan til", "Belgilash tili", "Skript tili (Dasturlash tili)"], "correctAnswerIndex": 3 }
+      ]
+    },
+    {
+      "id": "front_8",
+      "title": "8-dars: DOM bilan ishlash",
+      "description": "JS orqali HTML elementlarini boshqarish.",
+      "theory": "### DOM (Document Object Model)\nBrauzer HTML kodini o'qigach, uni daraxtsimon ob'yektga aylantiradi. JS orqali biz shu daraxtdagi istalgan elementni topib, uning rangi, matni yoki o'rnini o'zgartirishimiz mumkin.\n\n**Elementni topish:**\n`let sarlavha = document.getElementById(\"title\");`\n\n**O'zgartirish:**\n`sarlavha.innerHTML = \"Yangi sarlavha!\";`\n`sarlavha.style.color = \"red\";`",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "front_8_q1", "text": "JavaScript yordamida HTMLdagi 'demo' id'siga ega elementni qanday topamiz?", "options": ["document.querySelector('.demo')", "document.getElementById('demo')", "document.getElementByName('demo')", "window.find('demo')"], "correctAnswerIndex": 1 },
+        { "id": "front_8_q2", "text": "DOM so'zining kengaytmasi nima?", "options": ["Data Object Model", "Document Object Model", "Dynamic Output Mode", "Digital Oriented Machine"], "correctAnswerIndex": 1 },
+        { "id": "front_8_q3", "text": "Brauzer HTML ni qanday shaklga (strukturaga) o'girib oladi?", "options": ["Jadval", "Daraxtsimon ob'yekt", "Massiv", "Matnli fayl"], "correctAnswerIndex": 1 },
+        { "id": "front_8_q4", "text": "Topilgan elementning ichidagi matnni JS orqali o'zgartirish uchun qaysi xususiyat kerak?", "options": ["innerText / innerHTML", "style.text", "changeText", "modify()"], "correctAnswerIndex": 0 },
+        { "id": "front_8_q5", "text": "Elementning rangini qizil qilish uchun to'g'ri JS kodi qaysi?", "options": ["element.color = 'red'", "element.style.color = 'red'", "element.changeColor('red')", "element.css('color', 'red')"], "correctAnswerIndex": 1 },
+        { "id": "front_8_q6", "text": "Barcha <p> teglarini js da topib olish uchun qaysi metod ishlatiladi?", "options": ["getElementById", "getElementsByTagName", "querySelectorId", "findTags"], "correctAnswerIndex": 1 },
+        { "id": "front_8_q7", "text": "querySelector('.btn') qanday elementni topadi?", "options": ["btn id'siga ega elementni", "btn klassiga ega birinchi elementni", "Barcha btn elementlarni", "Faqat <button> teglarini"], "correctAnswerIndex": 1 },
+        { "id": "front_8_q8", "text": "DOM daraxtining eng yuqori obyekti nima?", "options": ["window / document", "body", "head", "html"], "correctAnswerIndex": 0 },
+        { "id": "front_8_q9", "text": "innerHTML va innerText farqi nimada?", "options": ["Farqi yo'q", "innerHTML HTML teglarni ham o'qiydi/yozadi", "innerText tezroq ishlaydi", "innerHTML faqat raqam oladi"], "correctAnswerIndex": 1 },
+        { "id": "front_8_q10", "text": "JS orqali elementni yashirib qo'yish uchun nima qilinadi?", "options": ["element.hide()", "element.style.display = 'none'", "element.removeColor()", "element.delete = true"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "front_9",
+      "title": "9-dars: Eventlar (Hodisalar)",
+      "description": "Foydalanuvchi harakatlarini ushlab qolish (Click, Hover).",
+      "theory": "### Event (Hodisa)\nFoydalanuvchi saytda biror amal qilsa (sichqonchani bossa, klaviaturada yozsa) bu Event deyiladi.\n\nBiz JS orqali bu hodisalarni poylashimiz mumkin.\n```javascript\nlet tugma = document.getElementById(\"btn\");\ntugma.addEventListener(\"click\", function() {\n  alert(\"Tugma bosildi!\");\n});\n```\nEng mashhur eventlar: `click` (bosish), `mouseover` (sichqoncha oborish), `keydown` (klaviatura bosish).",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "front_9_q1", "text": "JavaScriptda biror element bosilganini (click) eshitib turish uchun qanday metod ishlatiladi?", "options": ["addClickListener", "onMouseClick", "addEventListener", "watchEvent"], "correctAnswerIndex": 2 },
+        { "id": "front_9_q2", "text": "Foydalanuvchining saytdagi harakati (bosishi, yozishi) nima deyiladi?", "options": ["Variable", "Function", "Event (Hodisa)", "Style"], "correctAnswerIndex": 2 },
+        { "id": "front_9_q3", "text": "Sichqoncha tugmasi bosilganda ishlaydigan event nomi nima?", "options": ["hover", "press", "click", "submit"], "correctAnswerIndex": 2 },
+        { "id": "front_9_q4", "text": "Klaviaturadan biror tugma bosilganda qaysi event ishga tushadi?", "options": ["keyup / keydown", "mouseclick", "scroll", "change"], "correctAnswerIndex": 0 },
+        { "id": "front_9_q5", "text": "Sichqoncha element ustiga olib borilganda qaysi event ishlaydi?", "options": ["click", "mouseover", "keydown", "focus"], "correctAnswerIndex": 1 },
+        { "id": "front_9_q6", "text": "Input (matn kiritish maydoni) da qiymat o'zgarganda qaysi event ushlab oladi?", "options": ["change / input", "click", "hover", "submit"], "correctAnswerIndex": 0 },
+        { "id": "front_9_q7", "text": "addEventListener nechta asosiy parametr qabul qiladi?", "options": ["1 ta (Event nomi)", "2 ta (Event nomi va funksiya)", "3 ta (Faqat raqamlar)", "Parametr olmaydi"], "correctAnswerIndex": 1 },
+        { "id": "front_9_q8", "text": "Sahifani pastga tushirish (skroll) qilinganda qaysi event ishlaydi?", "options": ["scroll", "wheel", "move", "Hammasi noto'g'ri"], "correctAnswerIndex": 0 },
+        { "id": "front_9_q9", "text": "HTML tegining o'zida onclick=\"myFunc()\" yozish qanday usul?", "options": ["Inline event listener", "External event listener", "CSS orqali", "Node.js orqali"], "correctAnswerIndex": 0 },
+        { "id": "front_9_q10", "text": "Eventlar yordamida qanday amallarni bajarish mumkin?", "options": ["Faqat rang o'zgartirish", "Faqat saytni yopish", "Saytni interaktiv qilish, foydalanuvchi javoblariga reaksiya berish", "Faqat rasm yuklash"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "front_10",
+      "title": "10-dars: Zamonaviy Frameworklar",
+      "description": "React.js, Vue.js va Angular haqida qisqacha.",
+      "theory": "### Nega Framework kerak?\nKatta saytlarni (Instagram, Netflix) toza JS bilan yozish juda qiyin va betartib bo'lib ketadi. Shuning uchun tayyor, tuzilgan kutubxonalardan foydalaniladi.\n\n**Mashhurlari:**\n1. **React.js:** Facebook tomonidan yaratilgan, hozirda eng talabgir va maoshi baland yo'nalish.\n2. **Vue.js:** O'rganish uchun eng oson va juda yengil framework.\n3. **Angular:** Google tomonidan yaratilgan, asosan katta korporativ tizimlarda ishlatiladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "front_10_q1", "text": "Hozirgi kunda dunyoda eng mashhur va Facebook tomonidan yaratilgan Frontend kutubxonasi qaysi?", "options": ["Angular", "Vue.js", "Svelte", "React.js"], "correctAnswerIndex": 3 },
+        { "id": "front_10_q2", "text": "Google tomonidan yaratilgan, katta korporativ loyihalarda ishlatiladigan framework qaysi?", "options": ["React", "Angular", "Vue", "Ember"], "correctAnswerIndex": 1 },
+        { "id": "front_10_q3", "text": "O'rganish uchun qulay va yengil bo'lgan zamonaviy frameworkni toping.", "options": ["Spring", "Vue.js", "Django", "Laravel"], "correctAnswerIndex": 1 },
+        { "id": "front_10_q4", "text": "Nima sababdan toza JavaScript o'rniga Framework ishlatiladi?", "options": ["Kodni tez, tartibli yozish va qayta ishlatish uchun", "Kodni sekinlatish uchun", "Brauzer JS ni tushunmagani uchun", "Dizaynni yomonlashtirish uchun"], "correctAnswerIndex": 0 },
+        { "id": "front_10_q5", "text": "SPA (Single Page Application) nima?", "options": ["Bitta sahifali, sahifa yangilanmasdan ishlovchi tezkor sayt", "Faqat bitta rasm bor sayt", "Umuman ishlamaydigan sayt", "Faqat mobil ilova"], "correctAnswerIndex": 0 },
+        { "id": "front_10_q6", "text": "React.js da foydalanuvchi interfeysi qanday qismlarga bo'lib yoziladi?", "options": ["Piksellar", "Komponentlar (Components)", "Jadvallar", "Fayllar"], "correctAnswerIndex": 1 },
+        { "id": "front_10_q7", "text": "Virtual DOM texnologiyasi qaysi kutubxonaning tez ishlashini ta'minlaydi?", "options": ["jQuery", "React.js", "Bootstrap", "Tailwind"], "correctAnswerIndex": 1 },
+        { "id": "front_10_q8", "text": "Frontend frameworklarida asosan qaysi dasturlash tili ishlatiladi?", "options": ["Python", "Java", "JavaScript (yoki TypeScript)", "C++"], "correctAnswerIndex": 2 },
+        { "id": "front_10_q9", "text": "Ushbu texnologiyalardan qaysi biri Frontend framework emas?", "options": ["React", "Vue", "Angular", "Node.js"], "correctAnswerIndex": 3 },
+        { "id": "front_10_q10", "text": "TypeScript nima va u React/Angular bilan nega ishlatiladi?", "options": ["JS ga turlar (types) qo'shilgan versiyasi, xatolarni kamaytiradi", "Bu ma'lumotlar bazasi", "Rasm chizuvchi dastur", "U JS o'rnini bosuvchi yangi brauzer"], "correctAnswerIndex": 0 }
+      ]
+    }
+  ]
+}

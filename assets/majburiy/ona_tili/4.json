@@ -1,0 +1,205 @@
+{
+  "id": "ot_4",
+  "category_id": "ona_tili",
+  "title": "Majburiy fan: Ona tili (4-variant)",
+  "description": "O'zbekiston oliygohlariga kirish imtihonlari uchun majburiy ona tili blokidan oson, o'rta va murakkab darajali testlar to'plami.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "ot_4_1",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'zda tutuq belgisi (') unli tovushning cho'zib aytilishini ifodalaydi?",
+      "options":[
+        "A'lo",
+        "San'at",
+        "Qal'a",
+        "Jav'har"
+      ],
+      "correct_index": 0,
+      "explanation": "Tutuq belgisi unlidan keyin kelsa (masalan, a'lo, ba'zi, ma'no), shu unlining cho'zib aytilishini bildiradi. Undoshdan keyin kelsa, ajratish vazifasini bajaradi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_4_2",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda juft so'z berilgan?",
+      "options":[
+        "Ota-ona",
+        "Katta-yu kichik",
+        "Qip-qizil",
+        "Temiryo'l"
+      ],
+      "correct_index": 0,
+      "explanation": "Juft so'zlar ikkita mustaqil ma'noli so'zning teng bog'lanishidan hosil bo'ladi. 'Ota-ona' bunga misoldir.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_4_3",
+      "category_id": "ona_tili",
+      "question": "Buyruq, maslahat, iltimos kabi ma'nolarni anglatuvchi gapning oxiriga qanday tinish belgisi qo'yilishi mumkin?",
+      "options":[
+        "Nuqta yoki undov",
+        "So'roq",
+        "Faqat vergul",
+        "Tire"
+      ],
+      "correct_index": 0,
+      "explanation": "Buyruq gaplar ohangiga qarab nuqta (oddiy ohangda) yoki undov belgisi (kuchli his-hayajon bilan aytilganda) bilan tugaydi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_4_4",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda hozirgi zamon fe'li ishtirok etgan?",
+      "options":[
+        "Men kitob o'qiyapman.",
+        "U ertaga keladi.",
+        "Biz kinoga bordik.",
+        "O'quvchilar yozishdi."
+      ],
+      "correct_index": 0,
+      "explanation": "'-yap' qo'shimchasi hozirgi zamonni ifodalaydi. Harakat ayni paytda bajarilayotganini bildiradi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_4_5",
+      "category_id": "ona_tili",
+      "question": "Ma'nodosh (sinonim) so'zlar qatorini ko'rsating.",
+      "options":[
+        "Yuz, aft, chehra",
+        "Baland, past, chuqur",
+        "Katta, kichik, ulkan",
+        "Oq, qora, qizil"
+      ],
+      "correct_index": 0,
+      "explanation": "Sinonimlar bir xil yoki bir-biriga juda yaqin ma'noni anglatuvchi so'zlardir. Yuz, aft, chehra, bashara, turq so'zlari sinonimdir.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_4_6",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'z yasovchi qo'shimcha mavhum ot yasash xususiyatiga ega?",
+      "options":[
+        "-lik",
+        "-chi",
+        "-kor",
+        "-bon"
+      ],
+      "correct_index": 0,
+      "explanation": "'-lik' qo'shimchasi sifat yoki boshqa so'z turkumlariga qo'shilib mavhum ot yasaydi (masalan: go'zallik, yaxshilik, do'stlik).",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_4_7",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'z imlo qoidalariga ko'ra XATO yozilgan?",
+      "options":[
+        "Raxmat",
+        "Xursand",
+        "G'isht",
+        "Qishloq"
+      ],
+      "correct_index": 0,
+      "explanation": "Imlo qoidalariga ko'ra bu so'z yumshoq 'h' bilan, ya'ni 'Rahmat' ko'rinishida yozilishi kerak.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_4_8",
+      "category_id": "ona_tili",
+      "question": "\"Tishi o'tmoq\" iborasining ma'nosi qaysi javobda to'g'ri izohlangan?",
+      "options":[
+        "Kuchi (ta'siri) yetmoq",
+        "Qattiq tishlamoq",
+        "Ovqat yemoq",
+        "Kasal bo'lmoq"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Tishi o'tmoq\" iborasi ko'chma ma'noda birovga ta'siri o'tish, kuchi yetish ma'nolarida ishlatiladi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_4_9",
+      "category_id": "ona_tili",
+      "question": "Undalma qatnashgan gapni toping.",
+      "options":[
+        "O'g'lim, kitobingni qunt bilan o'qi.",
+        "U kitobini diqqat bilan o'qidi.",
+        "Men bugun yangi asar mutolaa qildim.",
+        "Biz maktabga vaqtida yetib keldik."
+      ],
+      "correct_index": 0,
+      "explanation": "Undalma so'zlovchining nutqi qaratilgan shaxs yoki narsani bildiradi. Bu yerda 'O'g'lim' - undalma.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_4_10",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda ozaytirma darajadagi sifat berilgan?",
+      "options":[
+        "Sarg'ish",
+        "Qip-qizil",
+        "Juda chiroyli",
+        "Kattaroq"
+      ],
+      "correct_index": 0,
+      "explanation": "Belgining me'yordan ozligini bildiruvchi daraja ozaytirma daraja deyiladi. U -ish, -mtir kabi qo'shimchalar bilan yasaladi (Sariq + ish = Sarg'ish).",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_4_11",
+      "category_id": "ona_tili",
+      "question": "\"Kechqurun qishloqqa qalin qor yog'di.\" Ushbu gapdagi egani toping.",
+      "options":[
+        "Qor",
+        "Kechqurun",
+        "Qishloqqa",
+        "Yog'di"
+      ],
+      "correct_index": 0,
+      "explanation": "Ega 'kim?', 'nima?' so'roqlariga javob bo'ladi. Bu gapda 'nima yog'di?' - 'qor' yog'di. Qor so'zi ega vazifasini bajarmoqda.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_4_12",
+      "category_id": "ona_tili",
+      "question": "Fe'lning birgalik nisbati qatnashgan gapni ko'rsating.",
+      "options":[
+        "O'quvchilar masalani birgalikda yechishdi.",
+        "Xat pochtachi tomonidan yetkazildi.",
+        "U oyna orqali o'ziga qarandi.",
+        "Ukasi akasiga xat yozdirdi."
+      ],
+      "correct_index": 0,
+      "explanation": "Birgalik nisbati harakatning bir necha shaxs tomonidan birgalikda bajarilishini bildiradi va -sh, -ish qo'shimchasi orqali yasaladi (yech + ish + di).",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_4_13",
+      "category_id": "ona_tili",
+      "question": "Bog'lovchisiz qo'shma gapni toping. (Murakkab)",
+      "options":[
+        "Baland gapirma, chaqaloq uyg'onib ketadi.",
+        "Yomg'ir yog'di va havo soqidi.",
+        "Agar u kelsa, men albatta ketaman.",
+        "U shunday yugurdiki, unga yetib bo'lmadi."
+      ],
+      "correct_index": 0,
+      "explanation": "Bog'lovchisiz qo'shma gaplarda sodda gaplar faqat ohang yordamida, hech qanday bog'lovchi vositalarsiz birikadi.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_4_14",
+      "category_id": "ona_tili",
+      "question": "\"Yozuvchilarimizdan\" so'zining tarkibida nechta shakl yasovchi (sintaktik va lug'aviy) qo'shimcha ishtirok etgan? (O'ta murakkab)",
+      "options": [
+        "3 ta",
+        "2 ta",
+        "4 ta",
+        "1 ta"
+      ],
+      "correct_index": 0,
+      "explanation": "Tahlil: yoz (o'zak) + uv (so'z yasovchi) + chi (so'z yasovchi) + lar (ko'plik - shakl yasovchi) + imiz (egalik - shakl yasovchi) + dan (chiqish kelishigi - shakl yasovchi). Jami 3 ta shakl yasovchi mavjud.",
+      "time_limit_sec": 45
+    }
+  ]
+}

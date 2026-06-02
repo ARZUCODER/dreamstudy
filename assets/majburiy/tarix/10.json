@@ -1,0 +1,149 @@
+{
+  "id": "tar_majburiy_10",
+  "category_id": "tarix",
+  "title": "O'zbekiston Tarixi - Majburiy blok (10-qism)",
+  "description": "O'zbekiston OTMlariga kirish sinovlari uchun oson, o'rtacha va qiyin darajalarni o'z ichiga olgan navbatdagi 10 ta test",
+  "author": "Dreamstudy AI",
+  "tests":[
+    {
+      "id": "tm10_1",
+      "category_id": "tarix",
+      "question": "O'zbekiston SSR Oliy Kengashi tomonidan \"Mustaqillik Deklaratsiyasi\" qachon qabul qilingan?",
+      "options":[
+        "1990-yil 20-iyun",
+        "1991-yil 31-avgust",
+        "1989-yil 21-oktyabr",
+        "1991-yil 29-dekabr"
+      ],
+      "correct_index": 0,
+      "explanation": "O'zbekiston SSR Oliy Kengashining ikkinchi sessiyasida 1990-yil 20-iyunda O'zbekistonning davlat mustaqilligi to'g'risidagi Deklaratsiya qabul qilingan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm10_2",
+      "category_id": "tarix",
+      "question": "Chingizxon vafot etgach, uning saltanati o'g'illari o'rtasida taqsimlangan. Movarounnahr qaysi mo'g'ul shahzodasining ulusi (hududi) tarkibiga kiritilgan edi?",
+      "options":[
+        "Jo'chi",
+        "Chig'atoy",
+        "O'qtoy",
+        "Tuli"
+      ],
+      "correct_index": 1,
+      "explanation": "Chingizxonning ikkinchi o'g'li Chig'atoyga Movarounnahr, Yettisuv va Sharqiy Turkiston hududlari teggan va bu yerlar Chig'atoy ulusi deb atalgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm10_3",
+      "category_id": "tarix",
+      "question": "O'z davrining buyuk astronomi va davlat arbobi Mirzo Ulug'bek qaysi yillarda Movarounnahrni boshqargan?",
+      "options":[
+        "1370-1405-yillar",
+        "1409-1449-yillar",
+        "1451-1469-yillar",
+        "1469-1506-yillar"
+      ],
+      "correct_index": 1,
+      "explanation": "Amir Temurning nabirasi Mirzo Ulug'bek 1409-yildan to fojiali o'limiga qadar, ya'ni 1449-yilgacha Movarounnahrni (Samarqandni) boshqargan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm10_4",
+      "category_id": "tarix",
+      "question": "Alisher Navoiy o'zining besh dostondan iborat shoh asari bo'lmish \"Xamsa\"ni nechanchi yillarda yozib tugallagan?",
+      "options":[
+        "1483-1485-yillar",
+        "1490-1492-yillar",
+        "1470-1475-yillar",
+        "1499-1501-yillar"
+      ],
+      "correct_index": 0,
+      "explanation": "Buyuk shoir Alisher Navoiy \"Xamsa\" asarini 1483-1485-yillar davomida uzluksiz mehnat qilib yaratgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm10_5",
+      "category_id": "tarix",
+      "question": "Ilk o'rta asrlarda (V-VIII asrlar) Ustrushona (hozirgi Jizzax, Sirdaryo va Tojikistonning bir qismi) hukmdorlari qanday maxsus unvon bilan atalgan?",
+      "options":[
+        "Afshin",
+        "Ixshid",
+        "Tudun",
+        "Buxorxudot"
+      ],
+      "correct_index": 0,
+      "explanation": "Ilk o'rta asrlarda Ustrushona viloyati hukmdorlari \"Afshin\" unvoni bilan atalgan (masalan, arablar davrida mashhur bo'lgan sarkarda Xaydar ibn Kavus afshin bo'lgan).",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm10_6",
+      "category_id": "tarix",
+      "question": "Xitoy manbalarida qadimgi O'rta Osiyoning Dovon (Farg'ona) davlatida yetishtirilgan qanday otlar juda mashhur bo'lgan va ularni qo'lga kiritish uchun hatto harbiy yurishlar qilingan?",
+      "options":[
+        "Olovli otlar",
+        "Samoviy otlar (qon terlovchi arg'umoqlar)",
+        "Uchar tulporlar",
+        "Zarqanotli arg'umoqlar"
+      ],
+      "correct_index": 1,
+      "explanation": "Qadimgi Farg'onada yetishtirilgan zotdor otlar Xitoy manbalarida \"samoviy otlar\" yoki terlaganda qonga o'xshash suyuqlik ajratgani uchun \"qon terlovchi arg'umoqlar\" deb ta'riflangan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm10_7",
+      "category_id": "tarix",
+      "question": "1865-yilda Chor Rossiyasi qo'shinlari tomonidan Toshkent shahrini qamal qilish vaqtida qahramonlarcha halok bo'lgan Qo'qon xonligi sarkardasi va amaldori kim edi?",
+      "options":[
+        "Xudoyorxon",
+        "Mulla Olimqul",
+        "Abdurahmon oftobachi",
+        "Amir Umarxon"
+      ],
+      "correct_index": 1,
+      "explanation": "Qo'qon xonligi lashkarboshisi hamda amaldagi hukmdori bo'lgan Mulla Olimqul 1865-yil 9-may kuni Toshkent mudofaasi chog'ida og'ir yaralanib, vafot etgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm10_8",
+      "category_id": "tarix",
+      "question": "1740-yilda Eron hukmdori Nodirshoh Buxoroni bosib olganda, poytaxtni jangsiz topshirishga majbur bo'lgan va Nodirshohga tobe bo'lgan Ashtarxoniylar sulolasi xoni kim edi?",
+      "options":[
+        "Abulfayzxon",
+        "Ubaydullaxon II",
+        "Subhonqulixon",
+        "Abdulazizxon"
+      ],
+      "correct_index": 0,
+      "explanation": "1740-yilda Nodirshoh hujumi oldida ojiz qolgan Ashtarxoniy hukmdor Abulfayzxon Eron shohiga taslim bo'lgan va shoh uni Buxoroda o'z noibi sifatida qoldirgan.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm10_9",
+      "category_id": "tarix",
+      "question": "Jadidchilik harakatining Toshkentdagi markaziy nashrlaridan biri – 1914-yil aprelidan chiqa boshlagan \"Sadoi Turkiston\" gazetasiga kim muharrirlik qilgan?",
+      "options":[
+        "Ubaydullaxo'ja Asadullaxo'jayev",
+        "Mahmudxo'ja Behbudiy",
+        "Abdulla Avloniy",
+        "Munavvarqori Abdurashidxonov"
+      ],
+      "correct_index": 0,
+      "explanation": "Mustamlaka ma'muriyati va senzurasi sharoitida 1914-yilda jadidlar tashabbusi bilan Toshkentda chop etilgan \"Sadoi Turkiston\" gazetasining asoschisi va muharriri Ubaydullaxo'ja Asadullaxo'jayev (Ubaydulla Xo'jayev) edi.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm10_10",
+      "category_id": "tarix",
+      "question": "1917-yil 26-28-noyabr kunlari Qo'qonda e'lon qilingan ilk demokratik hukumat – Turkiston Muxtoriyati hukumatining birinchi Bosh vaziri (va Ichki ishlar vaziri) etib kim saylangan?",
+      "options":[
+        "Mustafo Cho'qayev",
+        "Muhammadjon Tanishboyev",
+        "Mahmudxo'ja Behbudiy",
+        "Ubaydulla Xo'jayev"
+      ],
+      "correct_index": 1,
+      "explanation": "Turkiston Muxtoriyati hukumatining raisi va Ichki ishlar vaziri etib dastlab temiryo'lchi muhandis, jamoat arbobi Muhammadjon Tanishboyev saylangan. Keyinroq u iste'foga chiqqach, o'rniga Mustafo Cho'qayev kelgan.",
+      "time_limit_sec": 30
+    }
+  ]
+}

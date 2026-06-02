@@ -1,0 +1,149 @@
+{
+  "id": "ot_8",
+  "category_id": "ona_tili",
+  "title": "Majburiy fan: Ona tili (8-variant)",
+  "description": "Oliygohlarga kirish imtihonlari uchun majburiy ona tili blokidan 10 ta oson, o'rta va o'ta murakkab darajali testlar to'plami.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "ot_8_1",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'zda unli tovushlar soni undosh tovushlar sonidan ko'p?",
+      "options": [
+        "Oila",
+        "Maktab",
+        "Daftar",
+        "Qalam"
+      ],
+      "correct_index": 0,
+      "explanation": "Oila so'zida 3 ta unli (o, i, a) va 1 ta undosh (l) qatnashgan. Boshqa so'zlarda undoshlar soni ko'p.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_8_2",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda ma'nodosh (sinonim) so'zlar berilgan?",
+      "options":[
+        "Osmon, falak, samo",
+        "Katta, kichik, ulkan",
+        "Yoz, qish, bahor",
+        "Oq, qora, qizil"
+      ],
+      "correct_index": 0,
+      "explanation": "Ma'nodosh so'zlar aytilishi va yozilishi har xil, ammo ma'nosi bir xil yoki bir-biriga juda yaqin bo'lgan so'zlardir.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_8_3",
+      "category_id": "ona_tili",
+      "question": "Gaplar maqsadiga ko'ra necha turga bo'linadi?",
+      "options":[
+        "4 turga",
+        "3 turga",
+        "2 turga",
+        "5 turga"
+      ],
+      "correct_index": 0,
+      "explanation": "Gaplar anglatgan maqsadiga ko'ra 4 ga bo'linadi: darak gap, so'roq gap, buyruq gap va istak gap.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_8_4",
+      "category_id": "ona_tili",
+      "question": "Qaysi qo'shimchalar faqat ot yasovchi hisoblanadi?",
+      "options":[
+        "-chi, -dosh, -zor",
+        "-roq, -gina",
+        "-lar, -ning",
+        "-moq, -ish"
+      ],
+      "correct_index": 0,
+      "explanation": "-chi (ishchi), -dosh (sinfdosh), -zor (gulzor) qo'shimchalari so'zlarga qo'shilib, yangi ma'nodagi otlarni yasaydi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_8_5",
+      "category_id": "ona_tili",
+      "question": "\"Bizning Vatanimiz dunyodagi eng go'zal mamlakatlardan biridir.\" Gapdagi egani toping.",
+      "options":[
+        "Vatanimiz",
+        "Bizning",
+        "Mamlakatlardan",
+        "Dunyodagi"
+      ],
+      "correct_index": 0,
+      "explanation": "Ega 'kim?', 'nima?', 'qayer?' so'roqlariga javob bo'lib keladi. Bu gapda 'nima mamlakatlardan biridir?' - 'Vatanimiz'.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_8_6",
+      "category_id": "ona_tili",
+      "question": "\"Terisiga sig'may ketmoq\" iborasining ma'nosi qaysi javobda to'g'ri berilgan?",
+      "options":[
+        "Juda xursand bo'lmoq, sevinmoq",
+        "Qattiq g'azablanmoq, jahli chiqmoq",
+        "Qattiq sovuqqotmoq",
+        "Semirib ketmoq"
+      ],
+      "correct_index": 0,
+      "explanation": "Bu ibora insonning biror xushxabar eshitganda yoki yaxshi voqea yuz berganda o'zini baxtiyor his qilishi, ortiqcha sevinchini ifodalaydi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_8_7",
+      "category_id": "ona_tili",
+      "question": "Qaysi gapda jo'nalish kelishigidagi so'z ishtirok etgan?",
+      "options":[
+        "Ukam har kuni maktabga boradi.",
+        "U yangi kitobni qiziqish bilan o'qidi.",
+        "Biz qishloqdan kecha qaytdik.",
+        "Stolning ustida qalam bor."
+      ],
+      "correct_index": 0,
+      "explanation": "Jo'nalish kelishigi '-ga' qo'shimchasi bilan yasaladi va harakatning yo'nalishini bildiradi (maktab+ga).",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_8_8",
+      "category_id": "ona_tili",
+      "question": "Kiritma so'z ishtirok etgan gapni belgilang.",
+      "options":[
+        "Aftidan, bugun yomg'ir yog'adi.",
+        "O'g'lim, vaqtingni bekorga ketkazma.",
+        "Bahor keldi va tabiat uyg'ondi.",
+        "Hammamiz birgalikda ekin ekdik."
+      ],
+      "correct_index": 0,
+      "explanation": "Kiritma so'zlar so'zlovchining o'zi aytayotgan fikrga munosabatini (gumon, ishonch, xulosa) bildiradi. 'Aftidan' so'zi gumon ma'nosidagi kiritmadir.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_8_9",
+      "category_id": "ona_tili",
+      "question": "Shart ergash gapli qo'shma gapni aniqlang. (Murakkab)",
+      "options":[
+        "Agar sen vaqtida kelsang, o'yinga tushasan.",
+        "Yomg'ir yog'di, shuning uchun ko'chalar loy bo'ldi.",
+        "Kimki halol mehnat qilsa, doim rohat ko'radi.",
+        "Havo birdan isidi, natijada qorlar eridi."
+      ],
+      "correct_index": 0,
+      "explanation": "'Agar... -sa' vositalari yordamida bosh gapdagi harakatning bajarilishi uchun zarur bo'lgan shart ifodalangan ergash gaplar shart ergash gaplar deyiladi.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_8_10",
+      "category_id": "ona_tili",
+      "question": "\"Sotuvchilik\" so'zining tarkibida nechta so'z yasovchi qo'shimcha mavjud va uning yasalish asosi qaysi so'z turkumiga oid? (O'ta murakkab)",
+      "options":[
+        "3 ta so'z yasovchi, yasalish asosi - ot",
+        "2 ta so'z yasovchi, yasalish asosi - fe'l",
+        "3 ta so'z yasovchi, yasalish asosi - fe'l",
+        "1 ta so'z yasovchi, yasalish asosi - sifat"
+      ],
+      "correct_index": 0,
+      "explanation": "Tahlil: sot (fe'l) + uv (yasovchi) = sotuv(ot); sotuv + chi (yasovchi) = sotuvchi(ot); sotuvchi + lik (yasovchi) = sotuvchilik (ot). Jami yasovchilar 3 ta: -uv, -chi, -lik. Oxirgi yasovchi (-lik) qo'shilishidan oldingi holat 'sotuvchi' ot turkumiga kiradi, demak, yasalish asosi - otdir.",
+      "time_limit_sec": 45
+    }
+  ]
+}

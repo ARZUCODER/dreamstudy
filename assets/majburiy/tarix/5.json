@@ -1,0 +1,149 @@
+{
+  "id": "tar_majburiy_5",
+  "category_id": "tarix",
+  "title": "O'zbekiston Tarixi - Majburiy blok (5-qism)",
+  "description": "Majburiy fanlar bloki uchun 10 ta maxsus test (oson, o'rtacha va qiyin daraja mezonlarida)",
+  "author": "Dreamstudy AI",
+  "tests":[
+    {
+      "id": "tm5_1",
+      "category_id": "tarix",
+      "question": "Sohibqiron Amir Temur 1405-yilda Xitoyga yurishi chog'ida qaysi shaharda vafot etgan?",
+      "options":[
+        "Samarqand",
+        "Shahrisabz",
+        "O'tror",
+        "Hirot"
+      ],
+      "correct_index": 2,
+      "explanation": "Amir Temur Xitoyga yurishi vaqtida qishning qattiq kelishi va xastaligi sababli 1405-yil 18-fevralda O'tror shahrida vafot etgan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm5_2",
+      "category_id": "tarix",
+      "question": "O'zbekiston Respublikasining Davlat gerbi qachon tasdiqlangan?",
+      "options":[
+        "1992-yil 2-iyul",
+        "1991-yil 18-noyabr",
+        "1992-yil 8-dekabr",
+        "1993-yil 15-noyabr"
+      ],
+      "correct_index": 0,
+      "explanation": "O'zbekiston Respublikasining Davlat gerbi 1992-yil 2-iyuldagi Qonun bilan tasdiqlangan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm5_3",
+      "category_id": "tarix",
+      "question": "Buyuk alloma Abu Rayhon Beruniyning qadimgi taqvimlar, bayramlar va xalqlarning madaniyati haqida yozilgan eng mashhur asarini belgilang.",
+      "options":[
+        "Qonun fit-tibb",
+        "Qadimgi xalqlardan qolgan yodgorliklar",
+        "Al-jabr val muqobala",
+        "Ziji Ko'ragoniy"
+      ],
+      "correct_index": 1,
+      "explanation": "1000-yilda yozib tugatilgan \"Qadimgi xalqlardan qolgan yodgorliklar\" asari Beruniyni butun dunyoga mashhur qilgan ilk yirik asarlaridandir.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm5_4",
+      "category_id": "tarix",
+      "question": "Qadimgi Kushon podsholigining eng yuksalgan va ravnaq topgan davri qaysi hukmdor nomi bilan bog'liq?",
+      "options":[
+        "Kudzula Kadfiz (Kadfiz I)",
+        "Vima Kadfiz (Kadfiz II)",
+        "Kanishka",
+        "Vasudeva"
+      ],
+      "correct_index": 2,
+      "explanation": "Kushon podsholigi Kanishka hukmronligi davrida (milodiy I-II asrlar) o'zining eng qudratli cho'qqisiga chiqqan. Mamlakat poytaxti Purushapur (Peshovar) shahriga ko'chirilgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm5_5",
+      "category_id": "tarix",
+      "question": "Jadidchilik harakatining namoyandalaridan biri, Samarqadda \"Oyna\" jurnaliga asos solgan va \"Padarkush\" dramasini yozgan ma'rifatparvar kim edi?",
+      "options":[
+        "Abdulla Avloniy",
+        "Mahmudxo'ja Behbudiy",
+        "Munavvarqori Abdurashidxonov",
+        "Is'hoqxon Ibrat"
+      ],
+      "correct_index": 1,
+      "explanation": "Mahmudxo'ja Behbudiy Turkiston jadidchiligining otasi hisoblanib, u 1911-yilda ilk o'zbek dramasi \"Padarkush\"ni yozgan va 1913-yilda \"Oyna\" jurnalini tashkil etgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm5_6",
+      "category_id": "tarix",
+      "question": "1873-yilda Chor Rossiyasi qo'shinlari Xiva xonligini bosib olgach, Gandimyon shartnomasini imzolash va rus qaramligini qabul qilishga majbur bo'lgan Xiva xoni kim edi?",
+      "options":[
+        "Muhammad Aminxon",
+        "Muhammad Rahimxon II (Feruz)",
+        "Asfandiyorxon",
+        "Said Olimxon"
+      ],
+      "correct_index": 1,
+      "explanation": "1873-yilda rus qo'shinlari Xivani ishg'ol qilgach, shahar taslim bo'ladi va xon Muhammad Rahimxon II Gandimyon shartnomasini imzolaydi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm5_7",
+      "category_id": "tarix",
+      "question": "Qadimgi Baqtriya davlati hududi geografik jihatdan asosan qaysi hududlarni o'z ichiga olgan?",
+      "options":[
+        "Farg'ona vodiysi va Toshkent vohasini",
+        "Xorazm, Qoraqalpog'iston va Turkmanistonning shimolini",
+        "Janubiy O'zbekiston, Janubiy Tojikiston va Shimoliy Afg'onistonni",
+        "Yettisuv, Sirdaryo atroflari va Qashqarni"
+      ],
+      "correct_index": 2,
+      "explanation": "Miloddan avvalgi I ming yillikning birinchi yarmida tashkil topgan Qadimgi Baqtriya o'z ichiga O'zbekistonning janubiy hududlari (Surxondaryo), Tojikiston janubi va Shimoliy Afg'onistonni qamrab olgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm5_8",
+      "category_id": "tarix",
+      "question": "1512-yilda Bobur va Eron shohi Ismoil Safaviyning birlashgan qo'shinlari Ubaydullaxon boshchiligidagi shayboniylardan qaysi jangda qaqshatqich mag'lubiyatga uchragan?",
+      "options":[
+        "Saripul jangi",
+        "Marv jangi",
+        "G'ijduvon jangi",
+        "Panipat jangi"
+      ],
+      "correct_index": 2,
+      "explanation": "1512-yil kuzida G'ijduvon yaqinida Ubaydullaxon qizilboshlilar (Najmi Soniy va Bobur) qo'shinini tor-mor etib, Movarounnahrda shayboniylar hokimiyatini uzil-kesil mustahkamlagan.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm5_9",
+      "category_id": "tarix",
+      "question": "Neolit davriga (mil. avv. VI-IV mingyilliklar) oid bo'lgan \"Kaltaminor madaniyati\" izlari birinchi marta O'zbekistonning qaysi hududidan topilgan?",
+      "options":[
+        "Surxondaryodagi Zarautsoy darasidan",
+        "Xorazm vohasidan (Jonbosqal'a yaqinidan)",
+        "Farg'onadagi Selung'ur g'oridan",
+        "Samarqanddagi Omonqo'ton g'oridan"
+      ],
+      "correct_index": 1,
+      "explanation": "Kaltaminor madaniyati Xorazm hududidagi Jonbosqal'a yaqinidan akademik S.P. Tolstov tomonidan o'rganilgan va baliq ovlash hamda ovchilikka asoslangan qadimgi madaniyatdir.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm5_10",
+      "category_id": "tarix",
+      "question": "1855-yilda Saraxs jangi oqibatida qaysi xon fojiali ravishda halok bo'ldi va uning qo'shini turkmanlarning taka urug'i tomonidan tor-mor etildi?",
+      "options":[
+        "Buxoro amiri Muzaffar",
+        "Qo'qon xoni Xudoyorxon",
+        "Xiva xoni Muhammad Aminxon",
+        "Qo'qon xoni Sheralixon"
+      ],
+      "correct_index": 2,
+      "explanation": "Xiva xoni Muhammad Aminxon Marvni va Eronning shimoliy hududlarini egallash uchun yurish qilganida, 1855-yilda Saraxs yaqinida turkmanlarning taka urug'i bilan jangda halok bo'ladi.",
+      "time_limit_sec": 30
+    }
+  ]
+}

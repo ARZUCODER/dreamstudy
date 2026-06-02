@@ -1,0 +1,149 @@
+{
+  "id": "tar_majburiy_7",
+  "category_id": "tarix",
+  "title": "O'zbekiston Tarixi - Majburiy blok (7-qism)",
+  "description": "Oliy o'quv yurtlariga kirish imtihonlari uchun oson, o'rtacha va qiyin darajadagi 10 ta test",
+  "author": "Dreamstudy AI",
+  "tests":[
+    {
+      "id": "tm7_1",
+      "category_id": "tarix",
+      "question": "O'zbek tiliga davlat tili maqomi qachon berilgan?",
+      "options":[
+        "1989-yil 21-oktyabr",
+        "1991-yil 1-sentyabr",
+        "1990-yil 20-iyun",
+        "1992-yil 8-dekabr"
+      ],
+      "correct_index": 0,
+      "explanation": "Mustaqillik arafasida, 1989-yil 21-oktyabrda \"Davlat tili haqida\"gi qonun qabul qilinib, o'zbek tiliga davlat tili maqomi berildi.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm7_2",
+      "category_id": "tarix",
+      "question": "Yevropada \"Avitsenna\" nomi bilan mashhur bo'lgan buyuk qomusiy olim Abu Ali ibn Sinoning tibbiyotga oid eng mashhur asarini belgilang.",
+      "options":[
+        "Qonun fit-tibb (Tib qonunlari)",
+        "Kitob ush-shifo (Shifo kitobi)",
+        "Al-jabr val-muqobala",
+        "Ziji Ko'ragoniy"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Qonun fit-tibb\" (Tib qonunlari) asari Ibn Sino tomonidan yozilgan bo'lib, asrlar davomida Yevropa va Osiyoda tibbiyot bo'yicha asosiy darslik vazifasini o'tagan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm7_3",
+      "category_id": "tarix",
+      "question": "Buyuk sarkarda, shoir va davlat arbobi Zahiriddin Muhammad Bobur qaysi shaharda tavallud topgan?",
+      "options":[
+        "Andijon",
+        "Farg'ona",
+        "Samarqand",
+        "Kobul"
+      ],
+      "correct_index": 0,
+      "explanation": "Zahiriddin Muhammad Bobur 1483-yil 14-fevralda Andijon shahrida, Farg'ona viloyati hokimi Umarshayx Mirzo oilasida tug'ilgan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm7_4",
+      "category_id": "tarix",
+      "question": "Qadimgi O'rta Osiyoda ilk shaharsozlik madaniyati namunasi hisoblangan Jarqo'ton va Sopollitepa (Surxondaryo) yodgorliklari asosan qaysi davrga oid?",
+      "options":[
+        "Bronza davri",
+        "Eneolit (Mis-tosh) davri",
+        "Neolit (Yangi tosh) davri",
+        "Ilk temir davri"
+      ],
+      "correct_index": 0,
+      "explanation": "Surxondaryodagi Jarqo'ton va Sopollitepa yodgorliklari miloddan avvalgi II ming yillikka, ya'ni bronza davriga oid bo'lib, ilk shaharsozlik belgilariga ega.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm7_5",
+      "category_id": "tarix",
+      "question": "Buxoro xonligida Shayboniylar hukmronligi davrida qurilgan va bugungi kungacha faoliyat ko'rsatayotgan mashhur \"Mir Arab\" madrasasi qaysi hukmdor davrida bunyod etilgan?",
+      "options":[
+        "Ubaydullaxon",
+        "Shayboniyxon",
+        "Abdullaxon II",
+        "Abdulazizxon"
+      ],
+      "correct_index": 0,
+      "explanation": "Mir Arab madrasasi 1530-1536 yillarda Shayboniylar sulolasining vakili Ubaydullaxon homiyligida asosan Yamanlik shayx Mir Arab mablag'lari hisobidan qurilgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm7_6",
+      "category_id": "tarix",
+      "question": "Qo'qon xonligida adabiyot va san'atning yuksalishi, she'riyat va madaniyatning gullab-yashnashi qaysi hukmdor (Nodirabegimning turmush o'rtog'i) nomi bilan bog'liq?",
+      "options":[
+        "Amir Umarxon",
+        "Olimxon",
+        "Xudoyorxon",
+        "Madalixon"
+      ],
+      "correct_index": 0,
+      "explanation": "Amir Umarxon (1810-1822) davrida Qo'qonda adabiy muhit rivojlangan, u o'zi ham \"Amiriy\" taxallusi bilan she'rlar yozgan. Malika Nodirabegim ham uning davrida yashab ijod qilgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm7_7",
+      "category_id": "tarix",
+      "question": "Butun Turkiston jadidlariga o'rnak bo'lgan, Qrimda chop etilib, O'rta Osiyoda ham keng tarqalgan mashhur \"Tarjimon\" gazetasiga kim asos solgan?",
+      "options":[
+        "Ismoil Gasprinskiy",
+        "Mahmudxo'ja Behbudiy",
+        "Munavvarqori Abdurashidxonov",
+        "Abdurauf Fitrat"
+      ],
+      "correct_index": 0,
+      "explanation": "Qrim-tatar ma'rifatparvari Ismoil Gasprinskiy 1883-yilda Boqchasaroyda \"Tarjimon\" gazetasiga asos solib, butun turkiy dunyoda jadidchilik harakatini boshlab berdi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm7_8",
+      "category_id": "tarix",
+      "question": "XIV asrda Movarounnahrni mo'g'ullar zulmidan ozod qilish uchun Amir Temur va Amir Husayn boshchiligidagi qo'shin hamda Ilyosxo'ja o'rtasida bo'lib o'tgan \"Loy jangi\" qachon yuz bergan?",
+      "options":[
+        "1365-yil",
+        "1370-yil",
+        "1360-yil",
+        "1381-yil"
+      ],
+      "correct_index": 0,
+      "explanation": "1365-yil 22-mayda Toshkent va Chinoz o'rtasidagi hududda jala va kuchli loygarchilik tufayli Temur va Husayn qo'shinlari mo'g'ullardan mag'lubiyatga uchragan (Loy jangi).",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm7_9",
+      "category_id": "tarix",
+      "question": "1892-yilda Toshkent shahrida Chor Rossiyasi mustamlakachi ma'muriyatiga qarshi ko'tarilgan xalq qo'zg'oloni tarixda qanday nom bilan qolgan?",
+      "options":[
+        "Vabo isyoni",
+        "Dukchi Eshon qo'zg'oloni",
+        "Oq ko'ylaklilar isyoni",
+        "Po'latxon qo'zg'oloni"
+      ],
+      "correct_index": 0,
+      "explanation": "1892-yilning yozida Toshkentda vabo kasalligi tarqaladi. Mustamlakachilarning marhumlarni an'anaviy qabristonlarga ko'mishni taqiqlashi mahalliy aholining \"Vabo isyoni\" deb nomlangan keskin noroziligiga sabab bo'ladi.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm7_10",
+      "category_id": "tarix",
+      "question": "Zardushtiylikning muqaddas kitobi \"Avesto\"ning eng qadimgi qismlari hisoblangan va Zardushtning o'zi yozgan deb taxmin qilinadigan madhiyalar nima deb ataladi?",
+      "options":[
+        "Gatlar",
+        "Yashtlar",
+        "Videvdat",
+        "Visparad"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Avesto\" asarining asosini Zardusht o'zi yozgan deb ishoniladigan 17 ta she'riy madhiya – \"Gat\"lar tashkil etadi. Ular kitobning eng qadimiy va falsafiy qismidir.",
+      "time_limit_sec": 30
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "videos": [
+    {
+      "id": "ot_v1",
+      "title": "Fonetika. Tovush va harf",
+      "author": "Ona tili darslari",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "ot_v2",
+      "title": "Morfologiya. So'z turkumlari",
+      "author": "Filolog Uz",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "ot_v3",
+      "title": "Ot so'z turkumi",
+      "author": "Registon TV",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "ot_v4",
+      "title": "Fe'l so'z turkumi va uning yasalishi",
+      "author": "Diyorbek O'rozboyev",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "ot_v5",
+      "title": "Sintaksis. So'z birikmasi va gap",
+      "author": "O'zbek tili",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "ot_v6",
+      "title": "Qo'shma gaplar turlari",
+      "author": "Online Dars",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "ot_v7",
+      "title": "Leksikologiya. So'zning ma'no turlari",
+      "author": "Tilshunoslik",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "ot_v8",
+      "title": "Abdulla Qodiriy: Hayoti va Ijodi",
+      "author": "Adabiyot bo'stoni",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "ot_v9",
+      "title": "Cho'lpon. Go'zal she'riyati",
+      "author": "Milliy TV",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "ot_v10",
+      "title": "Tinish belgilari va ularning ishlatilishi",
+      "author": "Savodxonlik",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    }
+  ]
+}

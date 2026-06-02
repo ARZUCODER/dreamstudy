@@ -1,0 +1,194 @@
+{
+  "lessons": [
+    {
+      "id": "py_1",
+      "title": "1-dars: Python Dasturlash Tiliga Kirish",
+      "description": "Python nima, u qanday ishlaydi va uni o'rnatish.",
+      "theory": "### Python nima?\nPython - o'rganish uchun juda oson va kodlari qisqa, tushunarli bo'lgan yuqori darajadagi dasturlash tili. U Guido van Rossum tomonidan yaratilgan bo'lib, 1991-yilda ommaga e'lon qilingan.\n\n### O'rnatish\nPython kompyuterda ishlashi uchun `python.org` saytidan uning interpretatorini yuklab o'rnatish kerak.\n\n**Pythonda ilk kod:**\n```python\nprint(\"Salom, Dunyo!\")\n```\nBu kod ekranga 'Salom, Dunyo!' matnini chiqaradi.",
+      "videoUrl": "rfscVS0vtbw",
+      "quiz": [
+        { "id": "py_1_q1", "text": "Python tili qachon ommaga e'lon qilingan?", "options": ["1985", "1991", "1995", "2000"], "correctAnswerIndex": 1 },
+        { "id": "py_1_q2", "text": "Pythonda ekranga ma'lumot chiqarish uchun qaysi funksiyadan foydalaniladi?", "options": ["echo()", "console.log()", "print()", "write()"], "correctAnswerIndex": 2 },
+        { "id": "py_1_q3", "text": "Python dasturlash tilini kim yaratgan?", "options": ["Bill Gates", "Linus Torvalds", "Guido van Rossum", "Mark Zuckerberg"], "correctAnswerIndex": 2 },
+        { "id": "py_1_q4", "text": "Python qanday turdagi dasturlash tili hisoblanadi?", "options": ["Quyi darajadagi", "Mashina tili", "Belgilash tili", "Yuqori darajadagi (High-level)"], "correctAnswerIndex": 3 },
+        { "id": "py_1_q5", "text": "Python kodlari ishlashi uchun kompyuterga nima o'rnatilgan bo'lishi kerak?", "options": ["Faqat brauzer", "Python interpretatori", "Photoshop", "Antivirus"], "correctAnswerIndex": 1 },
+        { "id": "py_1_q6", "text": "Pythonning rasmiy veb-sayti qaysi?", "options": ["python.com", "python.net", "python.org", "py.uz"], "correctAnswerIndex": 2 },
+        { "id": "py_1_q7", "text": "print(\"Python\") kodi ekranga nima chiqaradi?", "options": ["print", "\"Python\"", "Xatolik", "Python"], "correctAnswerIndex": 3 },
+        { "id": "py_1_q8", "text": "Python tilining asosiy yutuqlaridan biri nima?", "options": ["O'rganish uchun oson va sintaksisi qisqa", "Faqat Apple qurilmalarida ishlashi", "Internet talab qilishi", "Eng qiyin til ekanligi"], "correctAnswerIndex": 0 },
+        { "id": "py_1_q9", "text": "Hozirgi kunda Python qaysi sohalarda juda mashhur?", "options": ["Faqat Windows o'yinlarida", "Sun'iy intellekt, Ma'lumotlar tahlili va Backend", "Faqat telefon ilovalarida", "Kompyuter yig'ishda"], "correctAnswerIndex": 1 },
+        { "id": "py_1_q10", "text": "Pythonda matnlar qanday belgilar ichiga yoziladi?", "options": ["Qo'shtirnoq yoki yakkotirnoq (\" \" yoki ' ')", "Katta qavslar { }", "Burchakli qavslar < >", "Tenglik belgisi ="], "correctAnswerIndex": 0 }
+      ]
+    },
+    {
+      "id": "py_2",
+      "title": "2-dars: O'zgaruvchilar va Ma'lumot turlari",
+      "description": "Pythonda o'zgaruvchilarni e'lon qilish va ularning tiplari.",
+      "theory": "### O'zgaruvchilar\nPythonda o'zgaruvchi yaratish uchun hech qanday kalit so'z (var, let, int) kerak emas. To'g'ridan-to'g'ri nom berib, qiymat yuklash yetarli.\n\nMisol:\n```python\nism = \"Ali\"\nyosh = 25\nbo'yi = 1.75\ntalaba = True\n```\n\n### Ma'lumot turlari:\n- **int** - Butun sonlar (10, -5, 100)\n- **float** - Haqiqiy (o'nli) sonlar (3.14, 2.5)\n- **str** - Matnlar (\"Salom\", 'Python')\n- **bool** - Mantiqiy (True, False)",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "py_2_q1", "text": "Pythonda matnli ma'lumot turi qanday ataladi?", "options": ["int", "str", "bool", "float"], "correctAnswerIndex": 1 },
+        { "id": "py_2_q2", "text": "Qaysi biri mantiqiy (boolean) qiymat hisoblanadi?", "options": ["'True'", "True", "1", "0.5"], "correctAnswerIndex": 1 },
+        { "id": "py_2_q3", "text": "Pythonda o'zgaruvchi yaratish uchun qaysi kalit so'z ishlatiladi?", "options": ["var", "let", "int", "Hech qanday (to'g'ridan-to'g'ri yoziladi)"], "correctAnswerIndex": 3 },
+        { "id": "py_2_q4", "text": "Butun sonlarni ifodalovchi ma'lumot turi qaysi?", "options": ["float", "str", "int", "char"], "correctAnswerIndex": 2 },
+        { "id": "py_2_q5", "text": "O'nli (haqiqiy) sonlar qaysi turga mansub?", "options": ["int", "float", "double", "bool"], "correctAnswerIndex": 1 },
+        { "id": "py_2_q6", "text": "yosh = 25 yozuvida o'zgaruvchining tipi nima bo'ladi?", "options": ["str", "float", "int", "bool"], "correctAnswerIndex": 2 },
+        { "id": "py_2_q7", "text": "bo'yi = 1.75 yozuvida o'zgaruvchi qanday tipga ega?", "options": ["int", "float", "str", "list"], "correctAnswerIndex": 1 },
+        { "id": "py_2_q8", "text": "O'zgaruvchiga qiymat yuklash uchun qaysi operatordan foydalaniladi?", "options": ["==", "+", "=", ":"], "correctAnswerIndex": 2 },
+        { "id": "py_2_q9", "text": "bool (mantiqiy) ma'lumot turi qanday qiymatlarni qabul qila oladi?", "options": ["Faqat sonlar", "True yoki False", "Matnlar", "0 dan 9 gacha"], "correctAnswerIndex": 1 },
+        { "id": "py_2_q10", "text": "Quyidagilardan qaysi biri noto'g'ri o'zgaruvchi nomi hisoblanadi?", "options": ["mening_ismim", "yosh1", "1raqam", "talaba_mi"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "py_3",
+      "title": "3-dars: Matematik amallar",
+      "description": "Pythonda qo'shish, ayirish, ko'paytirish, bo'lish va qoldiq olish.",
+      "theory": "### Arifmetik operatorlar\n- **+** (Qo'shish): `5 + 3 = 8`\n- **-** (Ayirish): `10 - 4 = 6`\n- ***** (Ko'paytirish): `4 * 3 = 12`\n- **/** (Bo'lish): `10 / 2 = 5.0` (Natija doim float bo'ladi)\n- **//** (Butun bo'lish): `10 // 3 = 3`\n- **%** (Qoldiq olish): `10 % 3 = 1`\n- ******(Darajaga ko'tarish): `2 ** 3 = 8`",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "py_3_q1", "text": "10 ni 3 ga bo'lgandagi butun qismni olish uchun qaysi operator ishlatiladi?", "options": ["/", "//", "%", "**"], "correctAnswerIndex": 1 },
+        { "id": "py_3_q2", "text": "Pythonda sonni darajaga ko'tarish (kvadrat) qanday yoziladi?", "options": ["3 ^ 2", "3 * 2", "3 ** 2", "math.pow"], "correctAnswerIndex": 2 },
+        { "id": "py_3_q3", "text": "Qoldiqni topish uchun qaysi operatordan foydalaniladi?", "options": ["/", "//", "%", "%%"], "correctAnswerIndex": 2 },
+        { "id": "py_3_q4", "text": "10 / 2 natijasi qanday tipda bo'ladi?", "options": ["int (5)", "float (5.0)", "str ('5')", "bool (True)"], "correctAnswerIndex": 1 },
+        { "id": "py_3_q5", "text": "4 * 3 amali qanday natija beradi?", "options": ["7", "12", "1", "43"], "correctAnswerIndex": 1 },
+        { "id": "py_3_q6", "text": "10 % 3 amali qanday natija qaytaradi?", "options": ["3", "3.33", "1", "0"], "correctAnswerIndex": 2 },
+        { "id": "py_3_q7", "text": "Arifmetik amallarda birinchi bo'lib qaysi amal bajariladi?", "options": ["Qo'shish", "Ayirish", "Qavs ichidagi amallar va daraja", "Chapdan o'ngga nima kelsa"], "correctAnswerIndex": 2 },
+        { "id": "py_3_q8", "text": "5 + 3.0 natijasi nima bo'ladi?", "options": ["8", "8.0", "Error", "53.0"], "correctAnswerIndex": 1 },
+        { "id": "py_3_q9", "text": "Ayirish amali qaysi belgi orqali yoziladi?", "options": ["/", "*", "+", "-"], "correctAnswerIndex": 3 },
+        { "id": "py_3_q10", "text": "2 ** 3 ifodasi qanday ma'noni anglatadi?", "options": ["2 ni 3 ga ko'paytirish", "2 ning 3-darajasini hisoblash", "2 ga 3 ni qo'shish", "Butun qismini topish"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "py_4",
+      "title": "4-dars: Shart operatorlari (if, elif, else)",
+      "description": "Dasturda qaror qabul qilish jarayoni.",
+      "theory": "### Shart operatori\nAgar shart bajarilsa, ma'lum bir kod qismi ishlashini ta'minlash uchun `if` ishlatiladi.\n\n```python\nbaho = 4\n\nif baho == 5:\n    print(\"A'lo\")\nelif baho == 4:\n    print(\"Yaxshi\")\nelse:\n    print(\"Yomon\")\n```\n\n**E'tibor bering:** Pythonda kod bloklari qavslar `{}` orqali emas, balki bosh joy (indentation / probel) orqali ajratiladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "py_4_q1", "text": "Pythonda if blokining ichki kodlari qanday ajratiladi?", "options": ["{} qavslar orqali", "Tab yoki probel (Indentation) orqali", "; nuqtali vergul orqali", "[] qavslar orqali"], "correctAnswerIndex": 1 },
+        { "id": "py_4_q2", "text": "Shartni tekshirish uchun asosiy kalit so'z qaysi?", "options": ["check", "when", "if", "switch"], "correctAnswerIndex": 2 },
+        { "id": "py_4_q3", "text": "Agar 'if' dagi shart yolg'on bo'lsa (bajarilmasa), qaysi blok ishga tushadi?", "options": ["then", "elif", "else", "catch"], "correctAnswerIndex": 2 },
+        { "id": "py_4_q4", "text": "Bir nechta shartlarni ketma-ket tekshirish uchun qaysi kalit so'z ishlatiladi?", "options": ["else if", "elseif", "elif", "if else"], "correctAnswerIndex": 2 },
+        { "id": "py_4_q5", "text": "Pythonda ikkita qiymatning tengligini tekshirish qanday yoziladi?", "options": ["=", "==", "===", "equals"], "correctAnswerIndex": 1 },
+        { "id": "py_4_q6", "text": "Shart yozilgandan so'ng, qator oxiriga qaysi belgi qo'yilishi shart?", "options": ["; (nuqtali vergul)", ": (ikki nuqta)", "{ (ochuvchi qavs)", "Hech narsa"], "correctAnswerIndex": 1 },
+        { "id": "py_4_q7", "text": "if 5 > 3: sharti nima qaytaradi?", "options": ["False", "Error", "True", "Null"], "correctAnswerIndex": 2 },
+        { "id": "py_4_q8", "text": "Katta yoki teng operatori qanday ko'rinishda yoziladi?", "options": ["=>", ">=", ">>", "!=="], "correctAnswerIndex": 1 },
+        { "id": "py_4_q9", "text": "Teng emasligini (farqli) tekshirish operatori qaysi?", "options": ["!==", "<>", "!= ", "not="], "correctAnswerIndex": 2 },
+        { "id": "py_4_q10", "text": "else blokiga shart yoziladimi?", "options": ["Ha, doim", "Yo'q, u barcha shartlar yolg'on bo'lgandagi oxirgi holatdir", "Faqat raqam yoziladi", "Else ishlatilmaydi"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "py_5",
+      "title": "5-dars: For va While tsikllari",
+      "description": "Kodlarni bir necha marta takroran ishlatish.",
+      "theory": "### Tsikl (Loop) nima?\nBir xil amalni ma'lumotlar ustida qayta-qayta bajarish uchun tsikllar kerak.\n\n**For tsikli:**\nKo'pincha aniq sonli takrorlashlar yoki to'plamlar (listlar) ichida aylanib chiqish uchun ishlatiladi.\n```python\nfor i in range(5):\n    print(i) # 0 dan 4 gacha chiqaradi\n```\n\n**While tsikli:**\nShart yolg'on bo'lguncha ishlayveradi.\n```python\nx = 0\nwhile x < 3:\n    print(x)\n    x += 1\n```",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "py_5_q1", "text": "range(5) funksiyasi qanday sonlar ketma-ketligini qaytaradi?", "options": ["1, 2, 3, 4, 5", "0, 1, 2, 3, 4, 5", "0, 1, 2, 3, 4", "5, 4, 3, 2, 1"], "correctAnswerIndex": 2 },
+        { "id": "py_5_q2", "text": "Dasturlashda tsikl (loop) asosan nima maqsadda ishlatiladi?", "options": ["Fayllarni o'chirish", "Kodni xatolikdan tozalash", "Bir xil kodni bir necha marta takrorlash", "Dasturni tezlashtirish"], "correctAnswerIndex": 2 },
+        { "id": "py_5_q3", "text": "Berilgan shart rost bo'lib turguncha takrorlanadigan tsikl qaysi?", "options": ["for", "while", "do...while", "loop"], "correctAnswerIndex": 1 },
+        { "id": "py_5_q4", "text": "Aniq sonli marta takrorlanishlar uchun asosan qaysi tsikl qulay?", "options": ["while", "if", "for", "switch"], "correctAnswerIndex": 2 },
+        { "id": "py_5_q5", "text": "x += 1 amali nima vazifani bajaradi?", "options": ["x ni 1 ga tenglaydi", "x ning qiymatini 1 taga oshiradi", "x ni 1 ga ko'paytiradi", "1 ni x ga aylantiradi"], "correctAnswerIndex": 1 },
+        { "id": "py_5_q6", "text": "for i in range(3): kodi necha marta takrorlanadi (aylanadi)?", "options": ["2 marta", "3 marta", "4 marta", "Cheksiz"], "correctAnswerIndex": 1 },
+        { "id": "py_5_q7", "text": "Cheksiz aylanuvchi tsikl (Infinite loop) yaratish uchun qaysi kod yoziladi?", "options": ["for infinite:", "while True:", "loop always:", "while 0:"], "correctAnswerIndex": 1 },
+        { "id": "py_5_q8", "text": "Tsiklni o'z vaqtidan oldin butunlay to'xtatish va chiqib ketish uchun nima ishlatiladi?", "options": ["stop", "exit", "break", "return"], "correctAnswerIndex": 2 },
+        { "id": "py_5_q9", "text": "Tsiklda bitta qadamni tashlab o'tib, keyingi qadamga sakrash uchun qaysi so'z ishlatiladi?", "options": ["continue", "skip", "pass", "next"], "correctAnswerIndex": 0 },
+        { "id": "py_5_q10", "text": "while so'zining dasturlashdagi mantiqiy ma'nosi nima?", "options": ["Qachonki", "Agar", "...guncha / ...davomida", "Tsikl"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "py_6",
+      "title": "6-dars: Ro'yxatlar (List)",
+      "description": "Ko'p ma'lumotlarni bitta o'zgaruvchida saqlash.",
+      "theory": "### List (Ro'yxat)\nPythonda massivlar `List` deb ataladi va `[]` qavs ichida yoziladi.\n\n```python\nmevalar =[\"Olma\", \"Banan\", \"Gilos\"]\n```\n\n- Ularga indeks orqali murojaat qilinadi (0 dan boshlanadi): `mevalar[0]` -> \"Olma\"\n- Yangi element qo'shish: `mevalar.append(\"Nok\")`\n- Elementni o'chirish: `mevalar.remove(\"Banan\")`\n- Elementlar sonini topish: `len(mevalar)`",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "py_6_q1", "text": "Pythonda ro'yxatning oxiriga yangi element qo'shish uchun qaysi metod ishlatiladi?", "options": ["add()", "push()", "insert()", "append()"], "correctAnswerIndex": 3 },
+        { "id": "py_6_q2", "text": "List ichidagi elementlar sonini (uzunligini) bilish uchun qaysi funksiya kerak?", "options": ["count()", "size()", "len()", "length()"], "correctAnswerIndex": 2 },
+        { "id": "py_6_q3", "text": "Pythonda List (Ro'yxat) qaysi qavslar yordamida e'lon qilinadi?", "options": ["( )", "{ }", "< >", "[ ]"], "correctAnswerIndex": 3 },
+        { "id": "py_6_q4", "text": "Listdagi birinchi elementning tartib raqami (indeksi) necha bo'ladi?", "options": ["1", "0", "-1", "A"], "correctAnswerIndex": 1 },
+        { "id": "py_6_q5", "text": "Listdan ma'lum bir elementni nomi orqali o'chirib tashlash qaysi metod orqali qilinadi?", "options": ["delete()", "drop()", "remove()", "clear()"], "correctAnswerIndex": 2 },
+        { "id": "py_6_q6", "text": "List ichidagi elementlar bir-biridan qaysi belgi orqali ajratiladi?", "options": [":", ";", "-", ","], "correctAnswerIndex": 3 },
+        { "id": "py_6_q7", "text": "mevalar[1] kodi qanday natija beradi?", "options": ["Ro'yxatdagi 1-elementni oladi", "Ro'yxatdagi 2-elementni oladi", "Barcha mevalarni oladi", "Xatolik beradi"], "correctAnswerIndex": 1 },
+        { "id": "py_6_q8", "text": "Pythonda boshqa tillardagi Massiv (Array) asosan qanday ataladi?", "options": ["Set", "Tuple", "List (Ro'yxat)", "Dictionary"], "correctAnswerIndex": 2 },
+        { "id": "py_6_q9", "text": "Bitta List ichiga ham raqam, ham matn saqlash mumkinmi?", "options": ["Ha, Python bunga ruxsat beradi", "Yo'q, faqat bir xil tip bo'lishi kerak", "Faqat sonlar saqlanadi", "Faqat matnlar saqlanadi"], "correctAnswerIndex": 0 },
+        { "id": "py_6_q10", "text": "Ro'yxatdagi eng oxirgi elementni indekslash orqali olishning eng oson usuli qaysi?", "options": ["list[last]", "list[len]", "list[0]", "list[-1]"], "correctAnswerIndex": 3 }
+      ]
+    },
+    {
+      "id": "py_7",
+      "title": "7-dars: Lug'atlar (Dictionary)",
+      "description": "Kalit-qiymat (Key-Value) asosida ishlovchi tuzilmalar.",
+      "theory": "### Dictionary\nLug'at xuddi haqiqiy lug'at kabi 'kalit' va 'qiymat' lardan iborat bo'ladi. Ular `{}` qavs ichida yoziladi.\n\n```python\ntalaba = {\n  \"ism\": \"Aziz\",\n  \"yosh\": 20,\n  \"kurs\": 3\n}\n```\n\nMa'lumotni olish: `talaba[\"ism\"]` natijasi \"Aziz\" bo'ladi.\nYangi juftlik qo'shish: `talaba[\"baho\"] = 5`",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "py_7_q1", "text": "Dictionary (Lug'at) qaysi belgi orqali yaratiladi?", "options": ["[]", "()", "{}", "<>"], "correctAnswerIndex": 2 },
+        { "id": "py_7_q2", "text": "Dictionary qanday tuzilmaga (strukturaga) asoslanib ishlaydi?", "options": ["Indeks-Qiymat", "Kalit-Qiymat (Key-Value)", "Faqat satrlar", "Matrisa"], "correctAnswerIndex": 1 },
+        { "id": "py_7_q3", "text": "Lug'atdan biror qiymatni olish uchun nima yoziladi?", "options": ["lugat.get_value()", "lugat(1)", "lugat[\"kalit\"]", "lugat.kalit"], "correctAnswerIndex": 2 },
+        { "id": "py_7_q4", "text": "Lug'atga yangi kalit va qiymat qo'shishning to'g'ri usuli qaysi?", "options": ["lugat.add(\"baho\", 5)", "lugat[\"baho\"] = 5", "lugat.insert(5)", "lugat += {\"baho\":5}"], "correctAnswerIndex": 1 },
+        { "id": "py_7_q5", "text": "Bitta lug'at ichida bir xil nomdagi ikkita kalit (key) bo'lishi mumkinmi?", "options": ["Ha, doim", "Yo'q, kalitlar takrorlanmas (noyob) bo'lishi kerak", "Faqat raqam bo'lsa mumkin", "Faqat listlarda mumkin"], "correctAnswerIndex": 1 },
+        { "id": "py_7_q6", "text": "Lug'atdagi barcha kalitlarni (keys) ro'yxat qilib olish uchun qaysi metod kerak?", "options": ["get_keys()", "keys()", "all_keys()", "show()"], "correctAnswerIndex": 1 },
+        { "id": "py_7_q7", "text": "Lug'atdagi barcha qiymatlarni (values) olish uchun qaysi metod ishlatiladi?", "options": ["values()", "data()", "get()", "items()"], "correctAnswerIndex": 0 },
+        { "id": "py_7_q8", "text": "Lug'atdan ma'lumotni kaliti orqali o'chirib tashlash uchun qaysi so'z/metod ishlatiladi?", "options": ["remove()", "del yoki pop()", "erase", "clear_key"], "correctAnswerIndex": 1 },
+        { "id": "py_7_q9", "text": "Qiymat (value) sifatida yana bitta dictionary saqlash mumkinmi?", "options": ["Ha, ichma-ich lug'atlar (nested dictionary) yozish mumkin", "Yo'q", "Faqat int tiplar mumkin", "Python bunga xato beradi"], "correctAnswerIndex": 0 },
+        { "id": "py_7_q10", "text": "Pythonda Lug'at ma'lumotlar turining nomi kodda qanday qisqartirib yoziladi?", "options": ["dic", "dictionary", "dict", "dc"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "py_8",
+      "title": "8-dars: Funksiyalar (def)",
+      "description": "Kodni takrorlanmas qismlarga (bloklarga) ajratish.",
+      "theory": "### Funksiya nima?\nFunksiya - ma'lum bir vazifani bajaruvchi nomlangan kod bloki.\n\nPythonda funksiya yaratish uchun `def` kalit so'zi ishlatiladi.\n```python\ndef salomlash(ism):\n    print(\"Salom \" + ism)\n\nsalomlash(\"Aziz\") # Chaqirish\n```\n\nFunksiya natija qaytarishi ham mumkin, buning uchun `return` so'zidan foydalaniladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "py_8_q1", "text": "Pythonda funksiya yaratish (e'lon qilish) uchun qaysi kalit so'zdan foydalaniladi?", "options": ["function", "def", "func", "create"], "correctAnswerIndex": 1 },
+        { "id": "py_8_q2", "text": "Funksiya o'zidan natija (qiymat) qaytarishi uchun qaysi so'z ishlatiladi?", "options": ["output", "send", "return", "yield"], "correctAnswerIndex": 2 },
+        { "id": "py_8_q3", "text": "Dasturlashda funksiya nima maqsadda ishlatiladi?", "options": ["Dasturni yopish uchun", "Ma'lum bir vazifani bajaruvchi kodni qismlarga ajratish va takror ishlatish uchun", "Faqat rasm chizish uchun", "Ma'lumotlar bazasiga ulanish uchun"], "correctAnswerIndex": 1 },
+        { "id": "py_8_q4", "text": "Funksiya ishga tushishi uchun nima qilish kerak?", "options": ["Uni nomi orqali chaqirish kerak", "Shunchaki yozish yetarli", "Kompyuterni o'chirib yoqish kerak", "Import qilish kerak"], "correctAnswerIndex": 0 },
+        { "id": "py_8_q5", "text": "def salomlash(ism): qatoridagi 'ism' nima deb ataladi?", "options": ["Kalit so'z", "O'zgaruvchi", "Parametr (Argument)", "Natija"], "correctAnswerIndex": 2 },
+        { "id": "py_8_q6", "text": "Agar funksiya argument talab qilsa-yu, biz uni bermay chaqirsak nima bo'ladi?", "options": ["Dastur xatolik (Error) beradi", "Hech narsa bo'lmaydi", "O'zi avtomat to'ldiradi", "Bo'sh qator chiqadi"], "correctAnswerIndex": 0 },
+        { "id": "py_8_q7", "text": "Pythonda funksiya tanasi (ichidagi kodlar) qanday belgilanadi?", "options": ["{ } qavslar bilan", "Indentation (bosh joy qoldirish) bilan", "End so'zi bilan", "; nuqtali vergul bilan"], "correctAnswerIndex": 1 },
+        { "id": "py_8_q8", "text": "Funksiyada 'return' so'zidan keyingi yozilgan kodlar ishlaydimi?", "options": ["Ha, albatta", "Ikki marta ishlaydi", "Yo'q, return ishlagach funksiya o'z ishini to'xtatadi", "Faqat if bo'lsa ishlaydi"], "correctAnswerIndex": 2 },
+        { "id": "py_8_q9", "text": "Bitta funksiyani kod davomida necha marta chaqirish (ishlatish) mumkin?", "options": ["Faqat 1 marta", "3 marta", "Istalgancha", "Mumkin emas"], "correctAnswerIndex": 2 },
+        { "id": "py_8_q10", "text": "Pythondagi tayyor (built-in) o'rnatilgan funksiyaga misol toping.", "options": ["salom()", "print()", "mening_funksiyam()", "run_game()"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "py_9",
+      "title": "9-dars: Kutubxonalar (Modules)",
+      "description": "Boshqalar yozgan kodlardan (kutubxonalardan) foydalanish.",
+      "theory": "### Modul nima?\nModul (Kutubxona) bu – oldindan tayyorlab qo'yilgan funksiyalar va o'zgaruvchilar to'plami.\n\nUni dasturimizga qo'shish uchun `import` so'zi ishlatiladi.\n```python\nimport math\n\nnatija = math.sqrt(16) # Ildizdan chiqarish\nprint(natija) # 4.0\n```\n\nPython juda boy kutubxonalar bazasiga ega. Masalan, sun'iy intellekt uchun `numpy`, `pandas`, `tensorflow` kabilar.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "py_9_q1", "text": "Boshqa fayldagi (tayyor) kodni o'z dasturimizga olib kirish uchun qaysi kalit so'z ishlatiladi?", "options": ["include", "require", "import", "using"], "correctAnswerIndex": 2 },
+        { "id": "py_9_q2", "text": "Modul (Kutubxona) o'zi nima?", "options": ["Virusli fayl", "Oldindan yozib tayyorlab qo'yilgan funksiyalar va kodlar to'plami", "Rasmlar yig'indisi", "Brauzer kengaytmasi"], "correctAnswerIndex": 1 },
+        { "id": "py_9_q3", "text": "Ildizdan chiqarish (sqrt) funksiyasi qaysi modul ichida joylashgan?", "options": ["math", "random", "os", "sys"], "correctAnswerIndex": 0 },
+        { "id": "py_9_q4", "text": "math.sqrt(16) kodi qanday natija qaytaradi?", "options": ["8.0", "16.0", "4.0", "2.0"], "correctAnswerIndex": 2 },
+        { "id": "py_9_q5", "text": "Pythonda AI va Data Science uchun ishlatiladigan eng mashhur kutubxonalardan biri qaysi?", "options": ["Django", "Flask", "Pygame", "Pandas (va TensorFlow)"], "correctAnswerIndex": 3 },
+        { "id": "py_9_q6", "text": "Kutubxona nomiga qisqartma ism berib olib kirish (masalan numpy ni np deb) qanday yoziladi?", "options": ["import numpy as np", "import numpy = np", "include numpy -> np", "numpy is np"], "correctAnswerIndex": 0 },
+        { "id": "py_9_q7", "text": "Modul ichidan faqatgina bitta kerakli funksiyani olib kirish uchun qanday yoziladi?", "options": ["import funct from module", "from module import funct", "get funct in module", "module.funct()"], "correctAnswerIndex": 1 },
+        { "id": "py_9_q8", "text": "Numpy moduli asosan nima uchun ishlatiladi?", "options": ["O'yinlar yaratish", "Sayt tuzish", "Matematik va massivlar ustida murakkab hisob-kitoblar qilish", "Xat yozish"], "correctAnswerIndex": 2 },
+        { "id": "py_9_q9", "text": "Internetdagi uchinchi tomon (third-party) kutubxonalarini kompyuterga o'rnatish uchun terminalda qaysi buyruq ishlatiladi?", "options": ["npm install", "pip install", "apt-get", "brew"], "correctAnswerIndex": 1 },
+        { "id": "py_9_q10", "text": "Tasodifiy (random) sonlarni ishlab chiqarish uchun qaysi modul kerak?", "options": ["math", "time", "random", "os"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "py_10",
+      "title": "10-dars: Sun'iy Intellektga Kirish (AI)",
+      "description": "Machine Learning nima va u qanday ishlaydi?",
+      "theory": "### Sun'iy Intellekt (AI)\nAI bu inson tafakkurini kompyuterda modellashtirishdir.\n\n### Machine Learning (ML)\nML bu AIning bir qismi bo'lib, algoritmga aniq qoidalar berilmaydi, balki unga ko'plab ma'lumotlar beriladi va u shu ma'lumotlardan o'zi o'rganadi.\n\n**O'rganish turlari:**\n1. **Supervised Learning (O'qituvchi bilan):** Ma'lumotlarning to'g'ri javoblari ham beriladi (Masalan: mushuk rasmiga 'bu mushuk' deb yorliq yopishtirilgan).\n2. **Unsupervised Learning (O'qituvchisiz):** Javoblar yo'q, algoritm o'zi guruhlaydi.",
+      "videoUrl": "Gv9_4yMHFhI",
+      "quiz": [
+        { "id": "py_10_q1", "text": "Ma'lumotlar to'g'ri javoblari (yorliqlari) bilan birga berilib o'qitiladigan ML turi nima deyiladi?", "options": ["Unsupervised Learning", "Supervised Learning", "Deep Learning", "Reinforcement Learning"], "correctAnswerIndex": 1 },
+        { "id": "py_10_q2", "text": "Sun'iy intellekt (AI) ning maqsadi nima?", "options": ["Faqat hisob-kitob qilish", "Inson tafakkurini kompyuterda modellashtirish va muammolarni yechish", "Kompyuterni buzish", "Fayllarni arxivlash"], "correctAnswerIndex": 1 },
+        { "id": "py_10_q3", "text": "AI qisqartmasi to'liq qanday o'qiladi?", "options": ["Automatic Internet", "Artificial Intelligence", "Advanced Integration", "Auto Intelligence"], "correctAnswerIndex": 1 },
+        { "id": "py_10_q4", "text": "Machine Learning (ML) qanday tarjima qilinadi?", "options": ["Mashina mexanikasi", "Avtomatlashgan mashinalar", "Mashinali o'rganish", "Kompyuter tuzatish"], "correctAnswerIndex": 2 },
+        { "id": "py_10_q5", "text": "ML ning an'anaviy dasturlashdan farqi nima?", "options": ["Faqat matematikadan iborat", "Internet kerak emas", "Unga qoidalar yozilmaydi, balki o'zi ma'lumotlardan qonuniyat o'rganadi", "Umuman farqi yo'q"], "correctAnswerIndex": 2 },
+        { "id": "py_10_q6", "text": "Javoblar (yorliqlar) berilmaydigan, algoritm ma'lumotlarni o'zi guruhlarga ajratadigan o'rganish turi?", "options": ["Supervised Learning", "Unsupervised Learning", "Reinforcement Learning", "Linear Regression"], "correctAnswerIndex": 1 },
+        { "id": "py_10_q7", "text": "Kompyuterga 10 mingta mushuk va it rasmini ko'rsatib, nomlarini aytib o'rgatish qaysi usulga misol?", "options": ["Supervised Learning (O'qituvchi bilan)", "Unsupervised Learning (O'qituvchisiz)", "Clustering", "Data Mining"], "correctAnswerIndex": 0 },
+        { "id": "py_10_q8", "text": "ML algoritmlari ma'lumotlardan nimani qidiradi?", "options": ["Faqat xatolarni", "Yashirin qonuniyatlar va naqshlarni (patterns)", "Viruslarni", "Parollarni"], "correctAnswerIndex": 1 },
+        { "id": "py_10_q9", "text": "Nima sababdan ML va AI modellarini yozish uchun Python eng qulay til hisoblanadi?", "options": ["Kodi eng uzun bo'lgani uchun", "Kompyuterni qizdirmagani uchun", "Kutubxonalari (TensorFlow, PyTorch) juda boy va qulay bo'lgani uchun", "Faqat brauzerda ishlagani uchun"], "correctAnswerIndex": 2 },
+        { "id": "py_10_q10", "text": "Unsupervised Learning asosan qanday masalalarni yechishda ishlatiladi?", "options": ["Klasterlash (o'xshashliklariga ko'ra guruhlash)", "Faqat rasm chizish", "Faqat ovoz yozish", "Matematik qoldiq topish"], "correctAnswerIndex": 0 }
+      ]
+    }
+  ]
+}

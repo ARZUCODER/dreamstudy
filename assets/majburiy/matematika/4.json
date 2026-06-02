@@ -1,0 +1,149 @@
+{
+  "id": "mat_majburiy_4",
+  "category_id": "matematika",
+  "title": "Majburiy matematika: 4-variant",
+  "description": "Oliy o'quv yurtlariga kirish uchun majburiy fan blokiga tushadigan aralash qiyinlikdagi testlar to'plami. 10 ta savol.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "m4_1",
+      "category_id": "matematika",
+      "question": "(4,5 + 3,5) / 2 = ?",
+      "options":[
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      "correct_index": 0,
+      "explanation": "Qavs ichidagi amaliyot bajariladi: 4,5 + 3,5 = 8. Keyin bo'lish: 8 / 2 = 4.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m4_2",
+      "category_id": "matematika",
+      "question": "300 sonining 15% ini toping.",
+      "options":[
+        "30",
+        "45",
+        "50",
+        "60"
+      ],
+      "correct_index": 1,
+      "explanation": "300 ning 15% i: 300 * (15 / 100) = 3 * 15 = 45.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m4_3",
+      "category_id": "matematika",
+      "question": "Tomonlari 7 sm va 9 sm bo'lgan to'g'ri to'rtburchakning perimetrini toping.",
+      "options":[
+        "63",
+        "16",
+        "32",
+        "34"
+      ],
+      "correct_index": 2,
+      "explanation": "To'g'ri to'rtburchakning perimetri P = 2 * (a + b) formulasi orqali topiladi. P = 2 * (7 + 9) = 2 * 16 = 32 sm.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "m4_4",
+      "category_id": "matematika",
+      "question": "3(x - 2) = 2x + 5 tenglamani yeching.",
+      "options": [
+        "11",
+        "7",
+        "10",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "Qavslarni ochamiz: 3x - 6 = 2x + 5. Noma'lumlarni bir tomonga yig'amiz: 3x - 2x = 5 + 6. Bundan x = 11.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m4_5",
+      "category_id": "matematika",
+      "question": "Qalam va daftar birgalikda 8000 so'm turadi. Daftar qalamdan 3 marta qimmat bo'lsa, qalamning narxini toping.",
+      "options":[
+        "1500",
+        "2000",
+        "2500",
+        "3000"
+      ],
+      "correct_index": 1,
+      "explanation": "Qalam narxi x bo'lsin. Daftar 3x bo'ladi. x + 3x = 8000, 4x = 8000, x = 2000 so'm.",
+      "time_limit_sec": 35
+    },
+    {
+      "id": "m4_6",
+      "category_id": "matematika",
+      "question": "(2^8 * 2^3) / 2^9 ifodaning qiymatini hisoblang.",
+      "options":[
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "correct_index": 1,
+      "explanation": "Asoslari bir xil bo'lgan darajalarni ko'paytirishda darajalar qo'shiladi: 2^(8+3) = 2^11. Bo'lishda ayiriladi: 2^(11-9) = 2^2 = 4.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "m4_7",
+      "category_id": "matematika",
+      "question": "Onasi qizidan 24 yosh katta. 4 yildan keyin onasi qizidan 3 marta katta bo'ladi. Qizining hozirgi yoshini toping.",
+      "options":[
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correct_index": 1,
+      "explanation": "Qizining yoshi x. Onasi x + 24. 4 yildan so'ng: (x + 24) + 4 = 3 * (x + 4). Ya'ni x + 28 = 3x + 12. 2x = 16, bundan x = 8.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m4_8",
+      "category_id": "matematika",
+      "question": "Geometrik progressiyada b2 = 6 va b4 = 54. Agar maxraj q > 0 bo'lsa, uning birinchi hadini (b1) toping.",
+      "options":[
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_index": 1,
+      "explanation": "b4 / b2 = q^2 = 54 / 6 = 9. q > 0 bo'lgani uchun q = 3. b1 = b2 / q = 6 / 3 = 2.",
+      "time_limit_sec": 40
+    },
+    {
+      "id": "m4_9",
+      "category_id": "matematika",
+      "question": "Sinfdagi 30 ta o'quvchining 60 foizi o'g'il bolalar. Qizlar soni o'g'il bolalar sonidan nechta kam?",
+      "options":[
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correct_index": 2,
+      "explanation": "O'g'il bolalar soni: 30 * 0,6 = 18 ta. Qizlar soni: 30 - 18 = 12 ta. Farq: 18 - 12 = 6 ta.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m4_10",
+      "category_id": "matematika",
+      "question": "Ikki stansiya orasidagi 120 km masofani tezyurar poyezd oddiy poyezdga qaraganda 1 soat tezroq bosib o'tdi. Agar tezyurar poyezdning tezligi oddiy poyezdnikidan 20 km/soat ga ortiq bo'lsa, oddiy poyezdning tezligini toping (km/soat). (O'ta murakkab)",
+      "options":[
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "correct_index": 1,
+      "explanation": "Oddiy poyezd tezligi v. Tenglama: 120/v - 120/(v+20) = 1. Umumiy maxraj beramiz: 120(v + 20) - 120v = v(v + 20). 2400 = v^2 + 20v => v^2 + 20v - 2400 = 0. Viyet teoremasiga ko'ra, ildizlar -60 va 40. Tezlik musbat bo'ladi, javob 40 km/soat.",
+      "time_limit_sec": 70
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "mat_majburiy_8",
+  "category_id": "matematika",
+  "title": "Majburiy matematika: 8-variant",
+  "description": "Oliy o'quv yurtlariga kirish uchun majburiy fan blokiga tushadigan aralash qiyinlikdagi testlar to'plami. 10 ta savol.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "m8_1",
+      "category_id": "matematika",
+      "question": "3,2 + 1,8 * 2 - 1,5 = ?",
+      "options":[
+        "5,3",
+        "8,5",
+        "4,2",
+        "6,1"
+      ],
+      "correct_index": 0,
+      "explanation": "Avval ko'paytirish: 1,8 * 2 = 3,6. Keyin qo'shish va ayirish: 3,2 + 3,6 = 6,8 va 6,8 - 1,5 = 5,3.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m8_2",
+      "category_id": "matematika",
+      "question": "250 sonining 20% ini toping.",
+      "options":[
+        "40",
+        "50",
+        "60",
+        "75"
+      ],
+      "correct_index": 1,
+      "explanation": "20 foiz bu sonning beshdan bir qismiga teng. 250 * 0,2 = 50.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m8_3",
+      "category_id": "matematika",
+      "question": "Uchburchakning yuzi 24 sm², asosi 8 sm ga teng. Uchburchakning shu asosiga tushirilgan balandligini toping.",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "correct_index": 2,
+      "explanation": "Uchburchak yuzi S = (a * h) / 2 formulasi orqali topiladi. 24 = (8 * h) / 2 => 4h = 24 => h = 6 sm.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "m8_4",
+      "category_id": "matematika",
+      "question": "2(3x - 1) = 4x + 10 tenglamani yeching.",
+      "options":[
+        "6",
+        "5",
+        "8",
+        "4"
+      ],
+      "correct_index": 0,
+      "explanation": "Qavslarni ochamiz: 6x - 2 = 4x + 10. Noma'lumlarni bir tomonga o'tkazamiz: 6x - 4x = 10 + 2. Shunda 2x = 12, x = 6.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m8_5",
+      "category_id": "matematika",
+      "question": "Onasi 32 yoshda, qizi 8 yoshda. Necha yildan keyin onasi qizidan 3 marta katta bo'ladi?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct_index": 1,
+      "explanation": "O'tadigan yillar soni x bo'lsin. 32 + x = 3 * (8 + x). Tenglamani yechamiz: 32 + x = 24 + 3x => 2x = 8 => x = 4 yil.",
+      "time_limit_sec": 35
+    },
+    {
+      "id": "m8_6",
+      "category_id": "matematika",
+      "question": "(4^5 * 2^4) / 8^3 ifodaning qiymatini hisoblang.",
+      "options":[
+        "16",
+        "64",
+        "32",
+        "8"
+      ],
+      "correct_index": 2,
+      "explanation": "Barcha darajalarni 2 asosiga keltiramiz: 4^5 = (2^2)^5 = 2^10. 8^3 = (2^3)^3 = 2^9. Ifoda: (2^10 * 2^4) / 2^9 = 2^14 / 2^9 = 2^5 = 32.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m8_7",
+      "category_id": "matematika",
+      "question": "Kitob va daftar birgalikda 35 000 so'm turadi. Agar kitob daftardan 4 marta qimmat bo'lsa, kitobning narxini toping.",
+      "options":[
+        "24000",
+        "28000",
+        "25000",
+        "30000"
+      ],
+      "correct_index": 1,
+      "explanation": "Daftar narxi x, kitob narxi 4x bo'lsin. x + 4x = 35000 => 5x = 35000 => x = 7000 (daftar). Kitob narxi: 4 * 7000 = 28000 so'm.",
+      "time_limit_sec": 35
+    },
+    {
+      "id": "m8_8",
+      "category_id": "matematika",
+      "question": "Arifmetik progressiyada a3 + a7 = 24 ga teng. Shu progressiyaning dastlabki 9 ta hadining yig'indisini toping.",
+      "options":[
+        "108",
+        "96",
+        "120",
+        "112"
+      ],
+      "correct_index": 0,
+      "explanation": "Progressiya xossasiga ko'ra a1 + a9 = a3 + a7 = 24. Dastlabki 9 ta had yig'indisi: S9 = (a1 + a9) / 2 * 9 = 24 / 2 * 9 = 12 * 9 = 108.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m8_9",
+      "category_id": "matematika",
+      "question": "Rombning diagonallari 10 va 24 ga teng. Uning perimetrini toping.",
+      "options":[
+        "48",
+        "52",
+        "60",
+        "68"
+      ],
+      "correct_index": 1,
+      "explanation": "Romb diagonallari to'g'ri burchak ostida kesishadi va kesishish nuqtasida teng ikkiga bo'linadi. Yarim diagonallar 5 va 12. Pifagor teoremasi orqali tomoni a = √(5² + 12²) = √169 = 13. Perimetri P = 4a = 4 * 13 = 52.",
+      "time_limit_sec": 50
+    },
+    {
+      "id": "m8_10",
+      "category_id": "matematika",
+      "question": "Idishda 40% li 30 litr spirt eritmasi bor. Bu eritmaga necha litr toza suv qo'shilsa, uning konsentratsiyasi 25% ga tushadi? (O'ta murakkab)",
+      "options":[
+        "15",
+        "18",
+        "20",
+        "12"
+      ],
+      "correct_index": 1,
+      "explanation": "Dastlabki eritmada spirt hajmi: 30 * 0,40 = 12 litr. Suv qo'shilganda spirt miqdori o'zgarmaydi. Yangi hajm (30 + x) va uning 25 foizi 12 ga teng: 0,25 * (30 + x) = 12 => 30 + x = 12 / 0,25 => 30 + x = 48. Bundan x = 18 litr.",
+      "time_limit_sec": 70
+    }
+  ]
+}

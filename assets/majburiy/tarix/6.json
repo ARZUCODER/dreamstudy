@@ -1,0 +1,149 @@
+{
+  "id": "tar_majburiy_6",
+  "category_id": "tarix",
+  "title": "O'zbekiston Tarixi - Majburiy blok (6-qism)",
+  "description": "Oliy o'quv yurtlariga kirish sinovlari darajasiga moslashtirilgan 10 ta maxsus test (oson, o'rtacha, qiyin darajalarda)",
+  "author": "Dreamstudy AI",
+  "tests":[
+    {
+      "id": "tm6_1",
+      "category_id": "tarix",
+      "question": "O'zbekiston Respublikasi qachon Mustaqil Davlatlar Hamdo'stligiga (MDH) a'zo bo'ldi?",
+      "options":[
+        "1991-yil 21-dekabr",
+        "1991-yil 8-dekabr",
+        "1992-yil 2-mart",
+        "1992-yil 15-may"
+      ],
+      "correct_index": 0,
+      "explanation": "1991-yil 21-dekabrda Olmaota shahrida bo'lib o'tgan uchrashuvda O'zbekiston Respublikasi MDHga a'zo bo'lish to'g'risidagi shartnomani imzolagan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm6_2",
+      "category_id": "tarix",
+      "question": "O'zbekiston SSR poytaxti qachon Samarqand shahridan Toshkent shahriga ko'chirilgan?",
+      "options":[
+        "1930-yil",
+        "1924-yil",
+        "1936-yil",
+        "1925-yil"
+      ],
+      "correct_index": 0,
+      "explanation": "O'zbekiston SSR tashkil etilganda (1924-yilda) poytaxt Samarqand shahri edi. 1930-yilda poytaxt Toshkent shahriga ko'chirilgan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm6_3",
+      "category_id": "tarix",
+      "question": "Eng oliy darajadagi nishon – «O'zbekiston Qahramoni» unvoni qachon ta'sis etilgan?",
+      "options":[
+        "1994-yil 5-may",
+        "1993-yil 31-avgust",
+        "1991-yil 1-sentyabr",
+        "1995-yil 8-dekabr"
+      ],
+      "correct_index": 0,
+      "explanation": "«O'zbekiston Qahramoni» unvonini ta'sis etish to'g'risidagi qonun 1994-yil 5-mayda qabul qilingan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm6_4",
+      "category_id": "tarix",
+      "question": "Surxondaryodagi Teshiktosh g'oridan neandertal bolaning qoldiqlarini 1938-yilda qaysi arxeolog olim topgan?",
+      "options":[
+        "A.P. Okladnikov",
+        "S.P. Tolstov",
+        "M.Y. Masson",
+        "A. Asqarov"
+      ],
+      "correct_index": 0,
+      "explanation": "1938-yilda akademik A.P. Okladnikov Surxondaryo viloyatidagi Teshiktosh g'oridan o'rta paleolit davriga oid neandertal bola suyaklarini va tosh qurollarni topgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm6_5",
+      "category_id": "tarix",
+      "question": "Amir Temur va Usmoniylar sultoni Boyazid I Yildirim o'rtasidagi mashhur Anqara jangi qachon bo'lib o'tdi?",
+      "options":[
+        "1402-yil 20-iyul",
+        "1395-yil 15-aprel",
+        "1398-yil 17-dekabr",
+        "1405-yil 18-fevral"
+      ],
+      "correct_index": 0,
+      "explanation": "1402-yil 20-iyulda Anqara shahri yaqinidagi Chubuq otrisida yuz bergan jangda Amir Temur qo'shinlari Boyazid Yildirim ustidan yirik g'alabaga erishadi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm6_6",
+      "category_id": "tarix",
+      "question": "Mashhur «Shiroq afsonasi»da qaysi bosqinchi hukmdorning qo'shinlari Qizilqum sahrosida adashtirib, halokatga uchratilgani hikoya qilinadi?",
+      "options":[
+        "Ahamoniylar shohi Doro I",
+        "Ahamoniylar shohi Kir II",
+        "Makedoniyalik Aleksandr",
+        "Yunon-Baqtriya shohi Diodot I"
+      ],
+      "correct_index": 0,
+      "explanation": "Tarixchi Polienning yozishicha, saklarning qahramoni cho'pon Shiroq mil. avv. 519-yilda Ahamoniylar shohi Doro I qo'shinini hiyla bilan sahroga boshlab borib, halokatga yo'liqtirgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm6_7",
+      "category_id": "tarix",
+      "question": "Qo'qon xonligi qachon va qaysi sulola vakili tomonidan tashkil etilgan?",
+      "options":[
+        "1709-yilda, Ming urug'iga mansub Shohruxbiy tomonidan",
+        "1511-yilda, Shayboniylarning Arabshohiylar tarmog'i tomonidan",
+        "1756-yilda, Mang'itlar urug'iga mansub Muhammad Rahim tomonidan",
+        "1800-yilda, Olimxon tomonidan"
+      ],
+      "correct_index": 0,
+      "explanation": "1709-yilda Farg'ona vodiysida Ming urug'i oqsoqoli Shohruxbiy o'zini mustaqil hokim deb e'lon qilgan va Qo'qon davlatiga asos solgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm6_8",
+      "category_id": "tarix",
+      "question": "«Tarixi Muluki Ajam» (Ajam shohlari tarixi) asari qaysi mutafakkir qalamiga mansub?",
+      "options":[
+        "Alisher Navoiy",
+        "Zahiriddin Muhammad Bobur",
+        "Xondamir",
+        "Abulxayrxon"
+      ],
+      "correct_index": 0,
+      "explanation": "Buyuk shoir va mutafakkir Alisher Navoiy ushbu tarixiy asarida qadimgi Eron va O'rta Osiyo shohlarining tarixi hamda adolatli hukmdorlar haqida bayon qilgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm6_9",
+      "category_id": "tarix",
+      "question": "1920-yil 26-30-aprel kunlari o'tkazilgan 1-Umumxorazm qurultoyida qanday siyosiy qaror qabul qilindi?",
+      "options":[
+        "Xorazm Xalq Sovet Respublikasi (XXSR) tuzilganligi e'lon qilindi",
+        "Xiva xonligining Rossiya protektoratiga o'tishi tasdiqlandi",
+        "Turkiston Muxtoriyati e'lon qilindi",
+        "Yosh xivaliklar partiyasi faoliyati taqiqlandi"
+      ],
+      "correct_index": 0,
+      "explanation": "Said Olimxon ag'darilgach (Buxorodan farqli o'laroq bu yerda Asfandiyorxon emas, oxirgi xon Sayyid Abdullaxon taxtdan voz kechgandi), 1920-yil aprelda XXSR e'lon qilingan.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm6_10",
+      "category_id": "tarix",
+      "question": "Quyidagi tarixiy voqealarni xronologik tartibda (eng qadimgisidan boshlab) joylashtiring: 1) Doro I ning O'rta Osiyoga yurishi; 2) Spitamen qo'zg'oloni; 3) Kir II ning massagetlarga qarshi yurishi; 4) Yunon-Baqtriya davlatining tashkil topishi.",
+      "options":[
+        "3, 1, 2, 4",
+        "1, 3, 2, 4",
+        "3, 2, 1, 4",
+        "2, 3, 1, 4"
+      ],
+      "correct_index": 0,
+      "explanation": "3) Kir II yurishi (mil. avv. 530 y.); 1) Doro I yurishi (mil. avv. 519 y.); 2) Spitamen qo'zg'oloni (mil. avv. 329-328 yy.); 4) Yunon-Baqtriya tashkil topishi (mil. avv. 250 y.). To'g'ri ketma-ketlik: 3, 1, 2, 4.",
+      "time_limit_sec": 30
+    }
+  ]
+}

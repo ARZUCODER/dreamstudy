@@ -1,0 +1,149 @@
+{
+  "id": "mat_majburiy_5",
+  "category_id": "matematika",
+  "title": "Majburiy matematika: 5-variant",
+  "description": "Oliy o'quv yurtlariga kirish uchun majburiy fan blokiga tushadigan aralash qiyinlikdagi testlar to'plami. 10 ta savol.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "m5_1",
+      "category_id": "matematika",
+      "question": "5,6 / 0,7 + 2,5 * 4 = ?",
+      "options": [
+        "18",
+        "16",
+        "20",
+        "15"
+      ],
+      "correct_index": 0,
+      "explanation": "Bo'lish bajariladi: 5,6 / 0,7 = 8. Ko'paytirish: 2,5 * 4 = 10. Yig'indi: 8 + 10 = 18.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m5_2",
+      "category_id": "matematika",
+      "question": "Qo'shni burchaklardan biri ikkinchisidan 40 gradus katta. Kichik burchakni toping.",
+      "options":[
+        "70",
+        "110",
+        "60",
+        "80"
+      ],
+      "correct_index": 0,
+      "explanation": "Qo'shni burchaklar yig'indisi 180 gradus. x + (x + 40) = 180 => 2x = 140 => x = 70.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m5_3",
+      "category_id": "matematika",
+      "question": "4(x - 3) = 20 tenglamani yeching.",
+      "options":[
+        "8",
+        "5",
+        "7",
+        "6"
+      ],
+      "correct_index": 0,
+      "explanation": "Tenglamaning ikkala qismini 4 ga bo'lamiz: x - 3 = 5. Bundan x = 8.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "m5_4",
+      "category_id": "matematika",
+      "question": "Kitobning narxi 50 000 so'm edi. Uning narxi avval 20% ga, so'ngra yangi narxi yana 10% ga pasaytirildi. Kitobning oxirgi narxi necha so'm bo'ldi?",
+      "options":[
+        "35000",
+        "36000",
+        "40000",
+        "34000"
+      ],
+      "correct_index": 1,
+      "explanation": "Avvalgi pasayish: 50 000 * 0,8 = 40 000 so'm. Keyingi pasayish: 40 000 * 0,9 = 36 000 so'm.",
+      "time_limit_sec": 35
+    },
+    {
+      "id": "m5_5",
+      "category_id": "matematika",
+      "question": "A va B sonlarning o'rta arifmetigi 24 ga, A, B va C sonlarning o'rta arifmetigi esa 30 ga teng. C sonini toping.",
+      "options":[
+        "40",
+        "38",
+        "42",
+        "45"
+      ],
+      "correct_index": 2,
+      "explanation": "A+B = 24 * 2 = 48. A+B+C = 30 * 3 = 90. C ni topish uchun: 90 - 48 = 42.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m5_6",
+      "category_id": "matematika",
+      "question": "(5^x * 25) / 125 = 5^4 tenglamani yeching.",
+      "options":[
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct_index": 2,
+      "explanation": "25 = 5^2, 125 = 5^3. Ifoda quyidagicha bo'ladi: 5^(x+2) / 5^3 = 5^(x - 1). 5^(x - 1) = 5^4, x - 1 = 4 => x = 5.",
+      "time_limit_sec": 35
+    },
+    {
+      "id": "m5_7",
+      "category_id": "matematika",
+      "question": "Arifmetik progressiyada a2 = 7 va a5 = 16 ga teng. Progressiya ayirmasini (d) toping.",
+      "options":[
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct_index": 1,
+      "explanation": "a5 - a2 = 3d => 16 - 7 = 9 => 3d = 9. Bundan d = 3 ekanligi kelib chiqadi.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m5_8",
+      "category_id": "matematika",
+      "question": "Teng yonli trapetsiyaning asoslari 6 va 14 ga, yon tomoni esa 5 ga teng. Trapetsiyaning yuzini toping.",
+      "options":[
+        "30",
+        "40",
+        "24",
+        "36"
+      ],
+      "correct_index": 0,
+      "explanation": "Trapetsiya balandligini topamiz: asosi kesmasi = (14-6)/2 = 4. Pifagor teoremasi: h^2 + 4^2 = 5^2, bundan h = 3. Yuzi S = (6+14)/2 * 3 = 10 * 3 = 30.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m5_9",
+      "category_id": "matematika",
+      "question": "Fermada tovuqlar va qo'ylar boqiladi. Ularning boshlari jami 35 ta, oyoqlari esa 94 ta. Fermada nechta qo'y bor?",
+      "options":[
+        "10",
+        "12",
+        "14",
+        "23"
+      ],
+      "correct_index": 1,
+      "explanation": "T + Q = 35 va 2T + 4Q = 94. 2T + 2Q = 70 ni ayirib yuborsak: 2Q = 24 => Q = 12.",
+      "time_limit_sec": 50
+    },
+    {
+      "id": "m5_10",
+      "category_id": "matematika",
+      "question": "Ikki ishchi birgalikda ishni 12 kunda tugatadi. Agar 1-ishchi ishning yarmini, so'ngra 2-ishchi qolgan yarmini bajarsa, jami 25 kun vaqt ketadi. Ishni tezroq bajaradigan ishchi uni yolg'iz o'zi necha kunda tugatadi? (O'ta murakkab)",
+      "options":[
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "correct_index": 1,
+      "explanation": "Ishchilarning alohida ishlash vaqtlari x va y bo'lsin. 1/x + 1/y = 1/12 va x/2 + y/2 = 25 => x+y = 50. x+y o'rniga qo'yamiz: (x+y)/(xy) = 1/12 => 50/(xy) = 1/12 => xy = 600. Ildizlari 20 va 30. Tezroq bajaradigani 20 kunda.",
+      "time_limit_sec": 90
+    }
+  ]
+}

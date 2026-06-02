@@ -1,0 +1,694 @@
+{
+  "lessons": [
+    {
+      "id": "math_1",
+      "title": "1-dars: Chiziqli tenglamalar",
+      "description": "Bir noma'lumli chiziqli tenglamalar va ularni yechish.",
+      "theory": "### Chiziqli tenglama\nChiziqli tenglama deb faqat birinchi darajali noma'lum qatnashgan tenglamaga aytiladi.\nUmumiy ko'rinishi: `ax + b = 0`\n\n**Yechish tartibi:**\n1. O'zgaruvchi qatnashgan hadlarni bir tomonga yig'ish.\n2. Ma'lum sonlarni tenglikning ikkinchi tomoniga o'tkazish (ishorasini qarama-qarshisiga o'zgartirib).\n3. `x = -b / a` formulasi orqali natijani topish.\n\n**Misol:** `2x - 8 = 0` -> `2x = 8` -> `x = 4`",
+      "videoUrl": "bAerID24QJ0",
+      "quiz": [
+        {
+          "id": "math_q1_1",
+          "text": "5x - 15 = 0 tenglamaning ildizini toping.",
+          "options": ["5", "3", "-3", "10"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q1_2",
+          "text": "Chiziqli tenglamaning umumiy ko'rinishi qanday?",
+          "options": ["ax^2 + bx + c = 0", "ax + b = 0", "y = k/x", "a^x = b"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q1_3",
+          "text": "2x - 8 = 0 tenglamaning yechimi nimaga teng?",
+          "options": ["2", "8", "4", "-4"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q1_4",
+          "text": "ax + b = 0 tenglamada x ni topish formulasi qaysi?",
+          "options": ["x = b / a", "x = a / b", "x = -b / a", "x = -a / b"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q1_5",
+          "text": "Tenglamada noma'lumning eng yuqori darajasi nechaga teng bo'lganda u chiziqli hisoblanadi?",
+          "options": ["0", "1", "2", "3"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q1_6",
+          "text": "Tenglikning bir tomonidan ikkinchi tomoniga son o'tkazilganda uning ishorasi qanday o'zgaradi?",
+          "options": ["O'zgarmaydi", "Nolga aylanadi", "Qarama-qarshisiga o'zgaradi", "Faqat musbat bo'ladi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q1_7",
+          "text": "3x + 12 = 0 tenglamani yeching.",
+          "options": ["4", "-4", "3", "-3"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q1_8",
+          "text": "-4x = 16 tenglamaning ildizi nechaga teng?",
+          "options": ["4", "-4", "12", "-12"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q1_9",
+          "text": "x - 7 = 10 bo'lsa, x ni toping.",
+          "options": ["3", "-3", "17", "-17"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q1_10",
+          "text": "10x - 100 = 0 tenglamaning javobini toping.",
+          "options": ["10", "-10", "100", "0"],
+          "correctAnswerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "math_2",
+      "title": "2-dars: Kvadrat tenglamalar va Diskriminant",
+      "description": "Kvadrat tenglama tushunchasi va ildizlarni topish.",
+      "theory": "### Kvadrat tenglama\nNoma'lumning eng yuqori darajasi 2 bo'lgan tenglama. `ax^2 + bx + c = 0` (a ≠ 0).\n\n**Diskriminant (D):**\nFormulasi: `D = b^2 - 4ac`\n- Agar D > 0, tenglama 2 ta turli haqiqiy ildizga ega.\n- Agar D = 0, tenglama 1 ta ildizga ega.\n- Agar D < 0, tenglamaning haqiqiy yechimi yo'q.\n\n**Ildizlarni topish formulasi:**\n`x = (-b ± √D) / 2a`",
+      "videoUrl": "SDe-OIGE78",
+      "quiz": [
+        {
+          "id": "math_q2_1",
+          "text": "Agar Diskriminant (D) < 0 bo'lsa, kvadrat tenglama nechta haqiqiy ildizga ega?",
+          "options": ["Ildizga ega emas", "1 ta", "2 ta", "Cheksiz ko'p"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q2_2",
+          "text": "Kvadrat tenglamaning umumiy ko'rinishi qaysi javobda ko'rsatilgan?",
+          "options": ["ax + b = 0", "ax^2 + bx + c = 0", "y = kx", "a^x = b"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q2_3",
+          "text": "Diskriminant (D) ni topish formulasi qaysi?",
+          "options": ["D = b^2 + 4ac", "D = a^2 - 4bc", "D = b^2 - 4ac", "D = -b / 2a"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q2_4",
+          "text": "D = 0 bo'lganda kvadrat tenglama nechta ildizga ega bo'ladi?",
+          "options": ["Ildizi yo'q", "1 ta", "2 ta", "3 ta"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q2_5",
+          "text": "D > 0 bo'lsa, yechimlar soni nechta?",
+          "options": ["0 ta", "1 ta", "2 ta", "Cheksiz"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q2_6",
+          "text": "Kvadrat tenglamada ildizlarni topish formulasi qaysi?",
+          "options": ["x = (-b ± D) / a", "x = (-b ± √D) / 2a", "x = (b ± √D) / 2a", "x = -b / a"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q2_7",
+          "text": "x^2 - 4 = 0 tenglamaning ildizlari nechaga teng?",
+          "options": ["Faqat 2", "Faqat -2", "2 va -2", "4"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q2_8",
+          "text": "Kvadrat tenglamada eng yuqori daraja nechaga teng bo'ladi?",
+          "options": ["1", "2", "3", "4"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q2_9",
+          "text": "x^2 - 5x + 6 = 0 da koeffitsiyentlar (a, b, c) nimaga teng?",
+          "options": ["a=1, b=5, c=6", "a=1, b=-5, c=6", "a=0, b=5, c=-6", "a=2, b=-5, c=6"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q2_10",
+          "text": "x^2 + 2x + 1 = 0 tenglamaning diskriminanti (D) nechaga teng?",
+          "options": ["0", "1", "2", "4"],
+          "correctAnswerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "math_3",
+      "title": "3-dars: Viyet Teoremasi",
+      "description": "Kvadrat tenglamani oson yechish usuli.",
+      "theory": "### Viyet teoremasi\nKeltirilgan kvadrat tenglamada (`x^2 + px + q = 0`): \nIldizlar yig'indisi qarama-qarshi ishora bilan olingan ikkinchi koeffitsiyentga, ildizlar ko'paytmasi esa ozod hadga teng.\n\nFormulalari:\n`x1 + x2 = -p`\n`x1 * x2 = q`\n\nMisol: `x^2 - 5x + 6 = 0` da ildizlar yig'indisi 5, ko'paytmasi 6. Demak, yechimlar 2 va 3.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "math_q3_1",
+          "text": "x^2 - 7x + 10 = 0 tenglamaning ildizlar ko'paytmasi nechaga teng?",
+          "options": ["-7", "7", "10", "-10"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q3_2",
+          "text": "Keltirilgan kvadrat tenglama deb qanday tenglamaga aytiladi?",
+          "options": ["a koeffitsiyenti 1 ga teng bo'lgan", "b koeffitsiyenti 0 bo'lgan", "D < 0 bo'lgan", "Ildizi yo'q bo'lgan"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q3_3",
+          "text": "Viyet teoremasiga ko'ra ildizlar yig'indisi (x1 + x2) nimaga teng?",
+          "options": ["q", "p", "-p", "-q"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q3_4",
+          "text": "Viyet teoremasiga ko'ra ildizlar ko'paytmasi (x1 * x2) nimaga teng?",
+          "options": ["p", "-p", "q", "-q"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q3_5",
+          "text": "x^2 - 5x + 6 = 0 tenglamaning ildizlar yig'indisi nechaga teng?",
+          "options": ["-5", "5", "6", "-6"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q3_6",
+          "text": "x^2 + 8x + 15 = 0 da x1 + x2 nimaga teng?",
+          "options": ["8", "-8", "15", "-15"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q3_7",
+          "text": "x^2 - 6x + 8 = 0 tenglamaning yechimlari qaysi javobda to'g'ri ko'rsatilgan?",
+          "options": ["2 va 4", "-2 va -4", "3 va 5", "1 va 8"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q3_8",
+          "text": "Agar ildizlar x1=3 va x2=4 bo'lsa, x1 * x2 nechaga teng bo'ladi?",
+          "options": ["7", "1", "12", "-12"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q3_9",
+          "text": "Ildizlari 2 va 5 bo'lgan kvadrat tenglama tuzing.",
+          "options": ["x^2 - 7x + 10 = 0", "x^2 + 7x + 10 = 0", "x^2 - 10x + 7 = 0", "x^2 + 10x - 7 = 0"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q3_10",
+          "text": "x^2 - px + q = 0 tenglamada ozod had qaysi harf bilan belgilangan?",
+          "options": ["x", "p", "q", "x^2"],
+          "correctAnswerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "math_4",
+      "title": "4-dars: Funksiyalar va Grafiklar",
+      "description": "Funksiya tushunchasi, chiziqli va kvadratik funksiyalar.",
+      "theory": "### Funksiya nima?\nBiror to'plamdagi har bir x elementga qandaydir qoida bo'yicha yagona y element mos kelishiga funksiya deyiladi. `y = f(x)` ko'rinishida yoziladi.\n\n**Asosiy funksiyalar:**\n- **Chiziqli funksiya:** `y = kx + b`. Grafigi - to'g'ri chiziq.\n- **Kvadratik funksiya:** `y = ax^2 + bx + c`. Grafigi - parabola.\n- **Teskari proporsionallik:** `y = k/x`. Grafigi - giperbola.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "math_q4_1",
+          "text": "Parabola qaysi funksiyaning grafigi hisoblanadi?",
+          "options": ["Chiziqli funksiya", "Kvadratik funksiya", "Teskari proporsionallik", "Logarifmik funksiya"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q4_2",
+          "text": "y = kx + b qanday funksiya deb ataladi?",
+          "options": ["Kvadratik funksiya", "Ko'rsatkichli funksiya", "Chiziqli funksiya", "Giperbola"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q4_3",
+          "text": "Chiziqli funksiyaning grafigi qanday chiziqdan iborat?",
+          "options": ["Parabola", "Giperbola", "To'g'ri chiziq", "Aylana"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q4_4",
+          "text": "Teskari proporsionallik funksiyasining formulasi qaysi?",
+          "options": ["y = ax^2 + bx + c", "y = k/x", "y = kx + b", "y = x^3"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q4_5",
+          "text": "y = x^2 funksiyaning grafigi qanday nomlanadi?",
+          "options": ["To'g'ri chiziq", "Parabola", "Giperbola", "Ellips"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q4_6",
+          "text": "y = k/x (k ≠ 0) funksiyaning grafigi qanday ataladi?",
+          "options": ["Parabola", "Giperbola", "Sinusoida", "To'g'ri chiziq"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q4_7",
+          "text": "y = f(x) yozuvida 'x' nima deb ataladi?",
+          "options": ["Erksiz o'zgaruvchi (Funksiya)", "Erkli o'zgaruvchi (Argument)", "Konstanta", "Ozod had"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q4_8",
+          "text": "y = 2x + 3 chiziqli funksiyada k koeffitsiyent nechaga teng?",
+          "options": ["2", "3", "5", "1"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q4_9",
+          "text": "Kvadratik funksiyaning eng yuqori darajasi nechaga teng bo'ladi?",
+          "options": ["1", "2", "3", "0"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q4_10",
+          "text": "Qaysi formula kvadratik funksiyani ifodalaydi?",
+          "options": ["y = 3x - 5", "y = 4/x", "y = 2x^2 - x + 1", "y = log_2(x)"],
+          "correctAnswerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "math_5",
+      "title": "5-dars: Ko'rsatkichli Tenglamalar",
+      "description": "Asoslari bir xil bo'lgan darajalar bilan ishlash.",
+      "theory": "### Ko'rsatkichli tenglama\nNoma'lum miqdor daraja ko'rsatkichida qatnashgan tenglamalarga aytiladi.\nMasalan: `2^x = 8`\n\n**Asosiy qoidalar:**\nAgar asoslar teng bo'lsa, daraja ko'rsatkichlarini tenglashtirish mumkin. `a^x = a^y` bo'lsa, demak `x = y`.\n\nMisol: `2^x = 2^3` ekanligidan `x = 3` kelib chiqadi.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "math_q5_1",
+          "text": "3^x = 81 tenglamaning ildizi nechaga teng?",
+          "options": ["2", "3", "4", "5"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q5_2",
+          "text": "Ko'rsatkichli tenglama deb qanday tenglamaga aytiladi?",
+          "options": ["Noma'lum kasr maxrajida kelsa", "Noma'lum daraja ko'rsatkichida kelsa", "Noma'lum ildiz ostida kelsa", "Noma'lum logarifm ostida kelsa"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q5_3",
+          "text": "2^x = 16 tenglamaning yechimi nimaga teng?",
+          "options": ["2", "3", "4", "5"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q5_4",
+          "text": "Agar a^x = a^y bo'lsa, quyidagilardan qaysi biri o'rinli?",
+          "options": ["x = y", "x > y", "x < y", "x = 0"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q5_5",
+          "text": "5^x = 125 bo'lsa, x ni toping.",
+          "options": ["1", "2", "3", "4"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q5_6",
+          "text": "7^x = 1 tenglamada x nechaga teng bo'ladi?",
+          "options": ["1", "0", "7", "-1"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q5_7",
+          "text": "10^x = 1000 ildizini aniqlang.",
+          "options": ["2", "3", "4", "10"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q5_8",
+          "text": "2^(x-1) = 8 bo'lsa, x ni toping.",
+          "options": ["2", "3", "4", "5"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q5_9",
+          "text": "Har qanday noldan farqli sonning 0-darajasi nechaga teng?",
+          "options": ["0", "1", "O'ziga", "-1"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q5_10",
+          "text": "4^x = 2^4 tenglamani yeching.",
+          "options": ["1", "2", "3", "4"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "math_6",
+      "title": "6-dars: Logarifmik Tenglamalar",
+      "description": "Logarifm xossalari va tenglamalari.",
+      "theory": "### Logarifm\n`log_a(b) = x` yozuvi `a` ning qandaydir `x` darajasi `b` ga tengligini anglatadi: `a^x = b`.\n\n**Muhim shartlar:** `a > 0`, `a ≠ 1` va `b > 0`.\n\n**Xossalari:**\n1. `log_a(1) = 0`\n2. `log_a(a) = 1`\n3. `log_a(x * y) = log_a(x) + log_a(y)`",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "math_q6_1",
+          "text": "log_2(8) ning qiymati nechaga teng?",
+          "options": ["2", "3", "4", "8"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q6_2",
+          "text": "log_a(b) = x yozuvida a qanday shartlarni qanoatlantirishi kerak?",
+          "options": ["a > 0, a ≠ 1", "a < 0", "a = 0", "a > 1, b < 0"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q6_3",
+          "text": "Har qanday asosga ko'ra 1 ning logarifmi nechaga teng? (log_a(1) = ?)",
+          "options": ["1", "0", "a", "Mavjud emas"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q6_4",
+          "text": "log_a(a) ning qiymati doim nechaga teng bo'ladi?",
+          "options": ["0", "1", "a", "2"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q6_5",
+          "text": "log_3(9) ni hisoblang.",
+          "options": ["1", "2", "3", "9"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q6_6",
+          "text": "log_a(x * y) ifodasi qaysi javobga teng?",
+          "options": ["log_a(x) * log_a(y)", "log_a(x) + log_a(y)", "log_a(x) - log_a(y)", "x * log_a(y)"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q6_7",
+          "text": "log_10(100) ning javobi qancha?",
+          "options": ["2", "10", "100", "1"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q6_8",
+          "text": "log_a(b) = x bo'lsa, qaysi tenglik to'g'ri?",
+          "options": ["x^a = b", "b^x = a", "a^x = b", "a^b = x"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q6_9",
+          "text": "log_5(5) ni toping.",
+          "options": ["0", "1", "5", "25"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q6_10",
+          "text": "Asosi e (~2.71) bo'lgan logarifm fanda qanday ataladi va belgilanadi?",
+          "options": ["O'nli logarifm (lg)", "Natural logarifm (ln)", "Binar logarifm (lb)", "Oddiy logarifm (log)"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "math_7",
+      "title": "7-dars: Trigonometriya asoslari",
+      "description": "Sinus, Kosinus, Tangens va Kotangens.",
+      "theory": "### Trigonometriya\nTo'g'ri burchakli uchburchakning tomonlari va burchaklari orasidagi munosabatlarni o'rganadi.\n\n- **Sinus (sin):** Qarshisidagi katetning gipotenuzaga nisbati.\n- **Kosinus (cos):** Yopishgan katetning gipotenuzaga nisbati.\n- **Tangens (tan/tg):** Qarshisidagi katetning yopishgan katetga nisbati.\n\n**Asosiy ayniyat:**\n`sin^2(a) + cos^2(a) = 1`",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "math_q7_1",
+          "text": "Qarshisidagi katetning gipotenuzaga nisbati nima deb ataladi?",
+          "options": ["Sinus", "Kosinus", "Tangens", "Kotangens"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q7_2",
+          "text": "Yopishgan katetning gipotenuzaga nisbati nimani anglatadi?",
+          "options": ["Sinus", "Kosinus", "Tangens", "Kotangens"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q7_3",
+          "text": "Tangens (tg a) nimaga teng?",
+          "options": ["sin a / cos a", "cos a / sin a", "1 / sin a", "1 / cos a"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q7_4",
+          "text": "Asosiy trigonometrik ayniyat qaysi?",
+          "options": ["sin a + cos a = 1", "sin^2(a) - cos^2(a) = 1", "sin^2(a) + cos^2(a) = 1", "tg a * ctg a = 0"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q7_5",
+          "text": "Qarshisidagi katetning yopishgan katetga nisbati nima deyiladi?",
+          "options": ["Sinus", "Kosinus", "Tangens", "Gipotenuza"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q7_6",
+          "text": "sin(30°) ning qiymati nechaga teng?",
+          "options": ["1", "1/2", "√3/2", "0"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q7_7",
+          "text": "Yopishgan katetning qarshisidagi katetga nisbati nima deyiladi?",
+          "options": ["Tangens", "Kotangens", "Sinus", "Kosinus"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q7_8",
+          "text": "tg a * ctg a ifodaning qiymati nimaga teng?",
+          "options": ["0", "1", "sin a", "cos a"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q7_9",
+          "text": "cos(0°) ning qiymati nechaga teng?",
+          "options": ["0", "1/2", "1", "√2/2"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q7_10",
+          "text": "Trigonometriya so'zining ma'nosi nima?",
+          "options": ["To'rtburchak o'lchayman", "Uchburchak o'lchayman", "Aylana chizaman", "Burchak hisoblayman"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "math_8",
+      "title": "8-dars: Hosila (Derivatives)",
+      "description": "Funksiya o'zgarish tezligini hisoblash.",
+      "theory": "### Hosila nima?\nHosila (Derivativ) funksiyaning ma'lum bir nuqtadagi o'zgarish tezligini bildiradi. Odatda `f'(x)` yoki `y'` orqali belgilanadi.\n\n**Asosiy qoidalar:**\n- O'zgarmas sonning (Konstantaning) hosilasi nolga teng: `(C)' = 0`\n- `(x^n)' = n * x^(n-1)`\n- `(sin x)' = cos x`\n- `(cos x)' = -sin x`",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "math_q8_1",
+          "text": "(x^3)' funksiyasining hosilasini toping.",
+          "options": ["3x^3", "x^2", "3x^2", "2x^3"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q8_2",
+          "text": "O'zgarmas sonning (masalan, 5 ning) hosilasi nimaga teng?",
+          "options": ["O'ziga", "1", "0", "x"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q8_3",
+          "text": "Hosila nimani bildiradi?",
+          "options": ["Sirt yuzini", "Funksiya o'zgarish tezligini", "Hajmni", "Qoldiqni"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q8_4",
+          "text": "(x^n)' qoidasi qaysi javobda to'g'ri berilgan?",
+          "options": ["n * x^n", "x^(n-1)", "n * x^(n-1)", "n / x"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q8_5",
+          "text": "(sin x)' ning hosilasi nimaga teng?",
+          "options": ["-sin x", "cos x", "-cos x", "tg x"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q8_6",
+          "text": "(cos x)' ning hosilasi nimaga teng?",
+          "options": ["sin x", "tg x", "-sin x", "ctg x"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q8_7",
+          "text": "(x)' (x ning hosilasi) nechaga teng?",
+          "options": ["0", "x", "1", "-1"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q8_8",
+          "text": "(2x)' ning hosilasini toping.",
+          "options": ["2", "x", "1", "0"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q8_9",
+          "text": "y = x^2 funksiyaning hosilasi (y') qaysi?",
+          "options": ["x", "2x", "x^3", "2x^2"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q8_10",
+          "text": "Hosila qanday belgi bilan belgilanadi?",
+          "options": ["y''", "∫", "f'(x) yoki y'", "Δ"],
+          "correctAnswerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "math_9",
+      "title": "9-dars: Integral (Integrals)",
+      "description": "Boshlang'ich funksiya va yuzalarni hisoblash.",
+      "theory": "### Integral\nIntegral bu hosila olishning teskari jarayonidir. U ko'pincha egrichiziqli shakllarning yuzasini hisoblashda ishlatiladi.\n\n**Aniqlanmagan integral:**\n`∫ f(x)dx = F(x) + C`, bu yerda `F(x)` boshlang'ich funksiya, `C` esa o'zgarmas son.\n\nMisol uchun: `∫ x dx = (x^2 / 2) + C`",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "math_q9_1",
+          "text": "Integral olish qaysi jarayonning teskarisi hisoblanadi?",
+          "options": ["Ko'paytirish", "Hosila olish (Differensiallash)", "Logarifmlash", "Darajaga ko'tarish"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q9_2",
+          "text": "Integral asosan nimani hisoblashda ishlatiladi?",
+          "options": ["Burchakni", "Egrichiziqli sirt yuzasini", "Perimetrni", "Funksiya hosilasini"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q9_3",
+          "text": "Aniqlanmagan integral formulasidagi 'C' nimani anglatadi?",
+          "options": ["Tezlikni", "O'zgaruvchini", "O'zgarmas sonni (Konstantani)", "Hosilani"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q9_4",
+          "text": "Integral qanday belgi bilan yoziladi?",
+          "options": ["Δ", "Σ", "∫", "√"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q9_5",
+          "text": "∫ cos x dx ning boshlang'ich funksiyasi nima?",
+          "options": ["-sin x + C", "sin x + C", "-cos x + C", "tg x + C"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q9_6",
+          "text": "∫ sin x dx ning boshlang'ich funksiyasi nima?",
+          "options": ["cos x + C", "tg x + C", "-cos x + C", "sin x + C"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q9_7",
+          "text": "F(x) harfi bilan odatda nima belgilanadi?",
+          "options": ["Hosil funksiya", "Boshlang'ich funksiya", "O'zgarmas son", "Burchak koeffitsiyenti"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q9_8",
+          "text": "∫ 1 dx (yoki ∫ dx) ning integrali nimaga teng?",
+          "options": ["0", "x + C", "1", "x^2 / 2 + C"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q9_9",
+          "text": "Hosilasi nolga teng bo'lgan qism integralda qanday nomlanadi va qo'shiladi?",
+          "options": ["+ C", "+ x", "* 0", "/ x"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "math_q9_10",
+          "text": "∫ x dx ifodaning integrali nima?",
+          "options": ["x^2 + C", "(x^2)/2 + C", "x + C", "1"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "math_10",
+      "title": "10-dars: Ehtimollar Nazariyasi",
+      "description": "Hodisalarning ro'y berish ehtimolligini hisoblash.",
+      "theory": "### Ehtimollik (Probability)\nBiror A hodisaning ro'y berish ehtimolligi `P(A)` bilan belgilanadi.\n\n**Klassik ta'rif:**\n`P(A) = m / n`\nBu yerda `m` - A hodisaga qulaylik tug'diruvchi hollar soni, `n` - jami barcha mumkin bo'lgan hollar soni.\n\nMisol: Tangani tashlaganda 'Gerb' tushish ehtimoli 1/2 ga teng. Chunki jami ehtimol 2 ta (gerb yoki raqam), qulay hol esa 1 ta.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "math_q10_1",
+          "text": "Olti yoqli zar (kubik) tashlanganda toq son tushish ehtimolligi qancha?",
+          "options": ["1/6", "1/3", "1/2", "1/4"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q10_2",
+          "text": "Ehtimollik odatda qaysi harf bilan belgilanadi?",
+          "options": ["E", "P", "M", "N"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q10_3",
+          "text": "Ehtimollikning klassik formulasidagi 'n' harfi nimani anglatadi?",
+          "options": ["Qulay hollar sonini", "Hodisalar yig'indisini", "Jami barcha mumkin bo'lgan hollar sonini", "Hech qaysi birini"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q10_4",
+          "text": "Tangani tashlaganda 'Raqam' tushish ehtimoli nechaga teng?",
+          "options": ["1/3", "1", "1/2", "0"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q10_5",
+          "text": "Olti yoqli zarni tashlaganda 6 raqami tushish ehtimoli qancha?",
+          "options": ["1/2", "1/6", "6/6", "1/3"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q10_6",
+          "text": "Sinfda 10 ta o'g'il va 15 ta qiz bor. Tavakkaliga bir o'quvchi tanlanganda uning o'g'il bola bo'lish ehtimoli qancha?",
+          "options": ["10/15", "10/25", "15/25", "1/2"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q10_7",
+          "text": "Ehtimollikning qiymati qaysi oraliqda bo'lishi mumkin?",
+          "options": ["Faqat 1 va 10 oralig'ida", "0 va 1 oralig'ida", "Istalgan musbat son", "Manfiy sonlar"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "math_q10_8",
+          "text": "Aniq (muqarrar) ro'y beradigan hodisaning ehtimolligi nechaga teng?",
+          "options": ["0", "0.5", "1", "100"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "math_q10_9",
+          "text": "Ro'y bermasligi aniq bo'lgan (mumkin bo'lmagan) hodisaning ehtimoli nechaga teng?",
+          "options": ["1", "0.5", "-1", "0"],
+          "correctAnswerIndex": 3
+        },
+        {
+          "id": "math_q10_10",
+          "text": "P(A) = m / n formulasida 'm' nimani anglatadi?",
+          "options": ["A hodisaga qulaylik tug'diruvchi hollar sonini", "Jami hollar sonini", "Muqarrar hodisani", "O'zgarmas sonni"],
+          "correctAnswerIndex": 0
+        }
+      ]
+    }
+  ]
+}

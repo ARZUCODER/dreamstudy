@@ -1,0 +1,427 @@
+[{
+  "id": "flutter_dev",
+  "title": "Flutter Dasturlash",
+  "description": "Dart tili va Flutter freymvorki orqali kross-platforma mobil ilovalar yaratish.",
+  "icon": "Code",
+  "color": "0xFF0284C7",
+  "lessons":[
+    {
+      "id": "fl_1",
+      "title": "1-dars: Flutter va Dart asoslari",
+      "description": "Flutter nima va u qanday ishlaydi? Dart tiliga kirish.",
+      "theory": "### Flutter nima?\nFlutter – Google tomonidan yaratilgan ochiq kodli UI (foydalanuvchi interfeysi) freymvorki. U yordamida bitta kod bazasi orqali Android, iOS, Web, Windows, va macOS uchun dasturlar yaratish mumkin.\n\n### Dart tili\nFlutter dasturlari Dart dasturlash tilida yoziladi. Dart ob'ektga yo'naltirilgan (OOP) til bo'lib, C++ va Java tillariga o'xshash sintaksisga ega.\n\n**Asosiy tushunchalar:**\n- `main()` funksiyasi dastur kirish nuqtasi hisoblanadi.\n- O'zgaruvchilar: `int`, `double`, `String`, `bool`, va `var`.",
+      "videoUrl": "I9ceqw5Ny-4",
+      "quiz":[
+        {
+          "id": "fl_q1",
+          "text": "Flutter qaysi kompaniya tomonidan ishlab chiqilgan?",
+          "options": ["Apple", "Microsoft", "Facebook", "Google"],
+          "correctAnswerIndex": 3
+        },
+        {
+          "id": "fl_q2",
+          "text": "Flutter dasturlari qaysi dasturlash tilida yoziladi?",
+          "options":["Java", "Kotlin", "Dart", "Swift"],
+          "correctAnswerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "fl_2",
+      "title": "2-dars: Vidjetlar arxitekturasi",
+      "description": "Stateless va Stateful vidjetlar o'rtasidagi farqlar.",
+      "theory": "### Vidjet (Widget) nima?\nFlutterda ekrandagi har bir element vidjet hisoblanadi (tugma, matn, rasm va hk).\n\n**Vidjetlar 2 turga bo'linadi:**\n1. **StatelessWidget:** Holati (state) o'zgarmaydigan vidjetlar. Masalan, oddiy matn yoki ikonka. Ular bir marta chiziladi va o'zgarmaydi.\n2. **StatefulWidget:** Holati o'zgarishi mumkin bo'lgan vidjetlar. Masalan, bosilganda soni oshadigan tugma yoki animatsiya. Ular `setState()` chaqirilganda qayta chiziladi.",
+      "videoUrl": "1ukSR1GRtMU",
+      "quiz":[
+        {
+          "id": "fl_q3",
+          "text": "Holati o'zgarmaydigan vidjet qanday ataladi?",
+          "options":["StatefulWidget", "StatelessWidget", "InheritedWidget", "DynamicWidget"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "fl_q4",
+          "text": "StatefulWidget holatini yangilash va ekranni qayta chizish uchun qaysi metod chaqiriladi?",
+          "options":["build()", "initState()", "setState()", "update()"],
+          "correctAnswerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "fl_3",
+      "title": "3-dars: Riverpod bilan ishlash",
+      "description": "Ilovada State Management (Holatni boshqarish) usullari.",
+      "theory": "### State Management nima?\nKatta loyihalarda ma'lumotlarni vidjetlar o'rtasida uzatish va boshqarish uchun `setState()` yetarli bo'lmaydi. Shuning uchun State Management kutubxonalaridan foydalaniladi.\n\n### Riverpod\nRiverpod – bu zamonaviy, xavfsiz va xatolarsiz ishlaydigan holat boshqaruvchisi. U `Provider` ning vorisi hisoblanadi.\n\n**Asosiy tushunchalar:**\n- `Provider`: Faqat o'qish uchun mo'ljallangan ma'lumot.\n- `StateProvider`: Oddiy o'zgaruvchilarni boshqarish uchun.\n- `ConsumerWidget`: Providerdagi ma'lumotlarni o'qiy oladigan maxsus vidjet.",
+      "videoUrl": "Z111BWe_tAE",
+      "quiz":[
+        {
+          "id": "fl_q5",
+          "text": "Katta loyihalarda ma'lumotlarni boshqarish qanday ataladi?",
+          "options": ["Routing", "State Management", "Database", "API Integration"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "fl_q6",
+          "text": "Riverpodda provayder ma'lumotlarini o'qish uchun qaysi vidjetdan foydalaniladi?",
+          "options": ["StatelessWidget", "StatefulWidget", "ConsumerWidget", "ProviderWidget"],
+          "correctAnswerIndex": 2
+        }
+      ]
+    }
+  ]
+},
+  {
+    "id": "python_ai",
+    "title": "Python va Sun'iy Intellekt",
+    "description": "Python dasturlash tili va Machine Learning (Mashinali o'rganish) asoslari.",
+    "icon": "Code",
+    "color": "0xFFEAB308",
+    "lessons":[
+      {
+        "id": "py_1",
+        "title": "1-dars: Python tili asoslari",
+        "description": "Sintaksis, o'zgaruvchilar va ma'lumot turlari.",
+        "theory": "### Python tili\nPython – o'rganish uchun eng oson va o'qilishi qulay bo'lgan yuqori darajadagi dasturlash tilidir. U AI, Data Science va Backend dasturlashda keng qo'llaniladi.\n\n**O'zgaruvchilar:**\nPythonda o'zgaruvchi e'lon qilish uchun hech qanday kalit so'z kerak emas.\n`ism = \"Ali\"`\n`yosh = 20`\n\n**Ma'lumot turlari:**\n`int` (butun son), `float` (haqiqiy son), `str` (matn), `bool` (mantiqiy), `list` (massiv).",
+        "videoUrl": "rfscVS0vtbw",
+        "quiz":[
+          {
+            "id": "py_q1",
+            "text": "Pythonda matnli ma'lumot turi qanday ataladi?",
+            "options":["int", "str", "bool", "list"],
+            "correctAnswerIndex": 1
+          },
+          {
+            "id": "py_q2",
+            "text": "Pythonda ekranga ma'lumot chiqarish uchun qaysi funksiyadan foydalaniladi?",
+            "options":["echo()", "console.log()", "print()", "write()"],
+            "correctAnswerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "py_2",
+        "title": "2-dars: Sun'iy intellektga kirish",
+        "description": "Machine Learning va AI nima?",
+        "theory": "### Sun'iy Intellekt (AI)\nAI – bu kompyuter tizimlarining inson intellektiga xos bo'lgan vazifalarni bajara olish qobiliyatidir.\n\n### Machine Learning (ML)\nML – kompyuterlarga tajriba orqali o'rganish imkonini beruvchi AI yo'nalishi. Bunda tizim aniq dasturlanmaydi, balki ma'lumotlarni tahlil qilib, naqshlarni (patterns) topadi.\n\n**Kutubxonalar:**\n- `NumPy`: Matematik hisoblashlar uchun.\n- `Pandas`: Ma'lumotlarni tahlil qilish uchun.\n- `Scikit-Learn`: ML algoritmlari uchun.",
+        "videoUrl": "Gv9_4yMHFhI",
+        "quiz":[
+          {
+            "id": "py_q3",
+            "text": "Machine Learning nima?",
+            "options":["Web sayt yaratish texnologiyasi", "Ma'lumotlar asosida kompyuterni o'qitish", "Ma'lumotlar bazasi", "Dasturlash tili"],
+            "correctAnswerIndex": 1
+          },
+          {
+            "id": "py_q4",
+            "text": "Pythonda matematik hisoblashlar uchun asosan qaysi kutubxona ishlatiladi?",
+            "options":["Django", "Flask", "NumPy", "BeautifulSoup"],
+            "correctAnswerIndex": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "math",
+    "title": "Matematika",
+    "description": "Oliy matematika, algebra va geometriya asoslari.",
+    "icon": "Calculator",
+    "color": "0xFF10B981",
+    "lessons":[
+      {
+        "id": "math_1",
+        "title": "1-dars: Chiziqli tenglamalar",
+        "description": "Bir noma'lumli chiziqli tenglamalar va ularni yechish.",
+        "theory": "### Chiziqli tenglama\nChiziqli tenglama deb faqat birinchi darajali noma'lum qatnashgan tenglamaga aytiladi.\nUmumiy ko'rinishi: `ax + b = 0`\n\n**Yechish tartibi:**\n1. O'zgaruvchi qatnashgan hadlarni bir tomonga yig'ish.\n2. Ma'lum sonlarni tenglikning ikkinchi tomoniga o'tkazish (ishorasini qarama-qarshisiga o'zgartirib).\n3. `x = -b / a` formulasi orqali natijani topish.\n\n**Misol:** `2x - 8 = 0` -> `2x = 8` -> `x = 4`",
+        "videoUrl": "bAerID24QJ0",
+        "quiz":[
+          {
+            "id": "math_q1",
+            "text": "5x - 15 = 0 tenglamaning ildizini toping.",
+            "options":["5", "3", "-3", "10"],
+            "correctAnswerIndex": 1
+          },
+          {
+            "id": "math_q2",
+            "text": "Chiziqli tenglamaning umumiy ko'rinishi qanday?",
+            "options":["ax^2 + bx + c = 0", "y = kx + b", "ax + b = 0", "sin(x) = a"],
+            "correctAnswerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "math_2",
+        "title": "2-dars: Kvadrat tenglamalar",
+        "description": "Diskriminant va Viyet teoremasi.",
+        "theory": "### Kvadrat tenglama\nNoma'lumning eng yuqori darajasi 2 bo'lgan tenglama. `ax^2 + bx + c = 0` (a ≠ 0).\n\n**Diskriminant (D):**\nFormulasi: `D = b^2 - 4ac`\n- Agar D > 0, tenglama 2 ta turli haqiqiy ildizga ega.\n- Agar D = 0, tenglama 1 ta ildizga ega.\n- Agar D < 0, tenglamaning haqiqiy yechimi yo'q.\n\n**Ildizlarni topish formulasi:**\n`x = (-b ± √D) / 2a`",
+        "videoUrl": "SDe-OIGE78",
+        "quiz":[
+          {
+            "id": "math_q3",
+            "text": "Diskriminant qaysi formula orqali topiladi?",
+            "options":["D = b^2 + 4ac", "D = a^2 - 4bc", "D = b^2 - 4ac", "D = b - 4ac"],
+            "correctAnswerIndex": 2
+          },
+          {
+            "id": "math_q4",
+            "text": "Agar D < 0 bo'lsa, kvadrat tenglama nechta haqiqiy ildizga ega?",
+            "options":["Ildizga ega emas", "1 ta", "2 ta", "Cheksiz ko'p"],
+            "correctAnswerIndex": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "english",
+    "title": "Ingliz Tili",
+    "description": "Grammatika, so'z boyligi va IELTS asoslari.",
+    "icon": "Languages",
+    "color": "0xFFF43F5E",
+    "lessons":[
+      {
+        "id": "eng_1",
+        "title": "Lesson 1: Verb 'To be'",
+        "description": "Ingliz tilidagi eng muhim fe'l - To be.",
+        "theory": "### To be (Bo'lmoq)\nBu fe'l holatni, kasbni, yoshni yoki joylashuvni bildirish uchun ishlatiladi.\n\n**Hozirgi zamon (Present) shakllari:**\n- I **am** (Men ... man)\n- He / She / It **is** (U ... dir)\n- We / You / They **are** (Biz / Siz / Ular ... dirlar)\n\n**Misollar:**\n- I am a developer. (Men dasturchiman)\n- She is happy. (U xursand)\n- They are at school. (Ular maktabda)",
+        "videoUrl": "V72s5mK0o1Y",
+        "quiz":[
+          {
+            "id": "eng_q1",
+            "text": "'We' olmoshi bilan qaysi 'to be' shakli ishlatiladi?",
+            "options": ["am", "is", "are", "be"],
+            "correctAnswerIndex": 2
+          },
+          {
+            "id": "eng_q2",
+            "text": "Tarjima qiling: 'U shifokor' (o'g'il bolaga nisbatan)",
+            "options":["She is a doctor", "He is a doctor", "I am a doctor", "They are doctors"],
+            "correctAnswerIndex": 1
+          }
+        ]
+      },
+      {
+        "id": "eng_2",
+        "title": "Lesson 2: Present Simple",
+        "description": "Hozirgi oddiy zamonda gap tuzish qoidalari.",
+        "theory": "### Present Simple Tense\nBu zamon doimiy, takrorlanib turadigan harakatlarni, odatlarni yoki umumiy haqiqatlarni ifodalash uchun ishlatiladi.\n\n**Tasdiq gap:**\n`Ega + Fe'l (V1)`\n*Qoida:* Uchinchi shaxs birlik (He, She, It) uchun fe'lga **-s** yoki **-es** qo'shiladi.\nMisol: *I work.* / *She works.*\n\n**Inkor gap:**\n`Ega + do not (don't) / does not (doesn't) + Fe'l`\nMisol: *I don't sleep.* / *He doesn't read.*",
+        "videoUrl": "L9AWrJnhsRI",
+        "quiz":[
+          {
+            "id": "eng_q3",
+            "text": "Qaysi gap grammatik jihatdan to'g'ri?",
+            "options": ["He play tennis.", "He playing tennis.", "He plays tennis.", "He is play tennis."],
+            "correctAnswerIndex": 2
+          },
+          {
+            "id": "eng_q4",
+            "text": "Present Simple inkor gapini tuzishda qaysi ko'makchi fe'llardan foydalaniladi?",
+            "options":["am / is / are", "was / were", "have / has", "do / does"],
+            "correctAnswerIndex": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "history",
+    "title": "O'zbekiston Tarixi",
+    "description": "Qadimgi sivilizatsiyalardan tortib to mustaqillik davrigacha.",
+    "icon": "Atom",
+    "color": "0xFF8B5CF6",
+    "lessons":[
+      {
+        "id": "hist_1",
+        "title": "1-dars: Qadimgi sivilizatsiyalar",
+        "description": "Xorazm, Baqtriya va So'g'diyona davlatlari.",
+        "theory": "### Qadimgi davlatlar\nMarkaziy Osiyo hududida sivilizatsiya juda qadim zamonlarda shakllangan.\n\n**1. Qadimgi Xorazm:**\nMiloddan avvalgi I ming yillikning birinchi yarmida Amudaryoning quyi oqimida paydo bo'lgan. Zardushtiylik dinining muqaddas kitobi 'Avesto' shu hududda yaratilgan deb hisoblanadi.\n\n**2. Baqtriya:**\nSurxondaryo, Janubiy Tojikiston va Shimoliy Afg'oniston hududlarini o'z ichiga olgan. Markazi Baqtra (hozirgi Balx) shahri bo'lgan.",
+        "videoUrl": "",
+        "quiz":[
+          {
+            "id": "hist_q1",
+            "text": "Qadimgi Baqtriya davlatining poytaxti qaysi shahar bo'lgan?",
+            "options": ["Marokanda", "Baqtra (Balx)", "Buxoro", "Xiva"],
+            "correctAnswerIndex": 1
+          },
+          {
+            "id": "hist_q2",
+            "text": "Zardushtiylik dinining muqaddas kitobi qanday ataladi?",
+            "options": ["Qur'on", "Injil", "Avesto", "Veda"],
+            "correctAnswerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "hist_2",
+        "title": "2-dars: Amir Temur va Temuriylar",
+        "description": "Buyuk sarkarda Amir Temur va uning davlati tarixi.",
+        "theory": "### Amir Temur\nAmir Temur (1336-1405) ulug' o'zbek sarkardasi va davlat arbobi, Movarounnahrni birlashtirib, buyuk saltanatga asos solgan.\n\n**Asosiy ma'lumotlar:**\n- Tug'ilgan joyi: Kesh (hozirgi Shahrisabz) yaqinidagi Xo'ja Ilg'or qishlog'i.\n- Poytaxti: Samarqand.\n- Temur o'z yurishlari orqali Usmoniylar, Oltin O'rda va Dehli sultonligi kabi kuchli davlatlarni mag'lub etgan. U 'Tuzuklar' asari orqali davlat boshqaruvi qoidalarini yozib qoldirgan.",
+        "videoUrl": "",
+        "quiz":[
+          {
+            "id": "hist_q3",
+            "text": "Amir Temur qachon va qayerda tug'ilgan?",
+            "options":["1336-yil, Xo'ja Ilg'or qishlog'i", "1405-yil, Samarqand", "1441-yil, Hirot", "1370-yil, Buxoro"],
+            "correctAnswerIndex": 0
+          },
+          {
+            "id": "hist_q4",
+            "text": "Amir Temur asos solgan davlatning poytaxti qaysi shahar bo'lgan?",
+            "options": ["Toshkent", "Buxoro", "Samarqand", "Shahrisabz"],
+            "correctAnswerIndex": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "physics",
+    "title": "Fizika",
+    "description": "Koinot va moddiy olamning ishlash qonuniyatlari.",
+    "icon": "Atom",
+    "color": "0xFFEC4899",
+    "lessons":[
+      {
+        "id": "phys_1",
+        "title": "1-dars: Kinematika asoslari",
+        "description": "Harakat, tezlik va tezlanish tushunchalari.",
+        "theory": "### Kinematika\nFizikaning jismlar harakatini, uni keltirib chiqaruvchi sabablarni hisobga olmagan holda o'rganadigan bo'limi.\n\n**Tezlik (v):**\nJismning vaqt birligi ichida bosib o'tgan masofasi.\nFormula: `v = s / t` (Bu yerda s-masofa, t-vaqt)\nO'lchov birligi: m/s (metr taqsim sekund).\n\n**Tezlanish (a):**\nTezlikning vaqt birligi ichida o'zgarishi.\nFormula: `a = (v - v0) / t`",
+        "videoUrl": "",
+        "quiz":[
+          {
+            "id": "phys_q1",
+            "text": "Xalqaro birliklar sistemasida (SI) tezlik qanday o'lchanadi?",
+            "options":["km/soat", "m/s", "sm/min", "mil/soat"],
+            "correctAnswerIndex": 1
+          },
+          {
+            "id": "phys_q2",
+            "text": "Tezlanish nima?",
+            "options":["Jismning og'irligi", "Vaqt birligida masofaning o'zgarishi", "Vaqt birligida tezlikning o'zgarishi", "Kuch va massaning nisbati"],
+            "correctAnswerIndex": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cybersec",
+    "title": "Kiberxavfsizlik",
+    "description": "Axborot xavfsizligi va raqamli tahdidlardan himoyalanish.",
+    "icon": "Code",
+    "color": "0xFF6366F1",
+    "lessons":[
+      {
+        "id": "cyber_1",
+        "title": "1-dars: Axborot xavfsizligi tushunchasi",
+        "description": "Xavfsizlik uchburchagi (CIA Triad) nima?",
+        "theory": "### Kiberxavfsizlik nima?\nBu kompyuter tizimlari, tarmoqlar va ma'lumotlarni ruxsatsiz kirish, shikastlash yoki o'g'irlashdan himoya qilish jarayonidir.\n\n**CIA Uchburchagi (CIA Triad):**\nAxborot xavfsizligining 3 ta asosiy tamoyili:\n1. **C**onfidentiality (Maxfiylik): Ma'lumotlarni faqat ruxsati bor shaxslar ko'rishi.\n2. **I**ntegrity (Yaxlitlik): Ma'lumotlarning aniqligi va o'zgartirilmaganligi.\n3. **A**vailability (Ehtimollik): Ma'lumotlarga kerak paytda muammosiz kira olish.",
+        "videoUrl": "",
+        "quiz":[
+          {
+            "id": "cyber_q1",
+            "text": "Axborot xavfsizligining CIA triadasi qaysi tushunchalarni o'z ichiga oladi?",
+            "options":["Computer, Internet, Access", "Confidentiality, Integrity, Availability", "Code, Information, App", "Cyber, Intelligence, Attack"],
+            "correctAnswerIndex": 1
+          },
+          {
+            "id": "cyber_q2",
+            "text": "Ma'lumotni faqat ruxsati bor shaxslar o'qiy olishi qaysi tamoyilga misol?",
+            "options":["Maxfiylik (Confidentiality)", "Yaxlitlik (Integrity)", "Ehtimollik (Availability)", "Ochiqlik (Openness)"],
+            "correctAnswerIndex": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "finance",
+    "title": "Biznes va Moliya",
+    "description": "Moliyaviy savodxonlik, investitsiya va biznes boshqaruvi.",
+    "icon": "Calculator",
+    "color": "0xFF14B8A6",
+    "lessons":[
+      {
+        "id": "fin_1",
+        "title": "1-dars: Moliyaviy Savodxonlik",
+        "description": "Aktivlar va Passivlar (Daromad va Xarajat) tushunchasi.",
+        "theory": "### Moliyaviy savodxonlik\nBu insonning pul topish, uni saqlash, ko'paytirish va to'g'ri boshqarish qobiliyatidir.\n\n**Aktiv va Passiv:**\n- **Aktiv:** Cho'ntagingizga pul keltiradigan narsalar (ijaraga berilgan uy, bankdagi omonat, qimmatli qog'ozlar).\n- **Passiv:** Cho'ntagingizdan pul olib ketadigan narsalar (qimmatbaho mashina, keraksiz obunalar, iste'mol kreditlari).\n\nBoylik siri: Aktivlarni ko'paytirish va passivlarni kamaytirishdir.",
+        "videoUrl": "",
+        "quiz":[
+          {
+            "id": "fin_q1",
+            "text": "Cho'ntagingizga muntazam pul olib keladigan mol-mulk nima deb ataladi?",
+            "options":["Xarajat", "Passiv", "Aktiv", "Zarar"],
+            "correctAnswerIndex": 2
+          },
+          {
+            "id": "fin_q2",
+            "text": "Moliyaviy erkinlikka erishishning asosiy qoidasi nima?",
+            "options":["Ko'p kredit olish", "Aktivlarni ko'paytirib, passivlarni kamaytirish", "Faqat ko'p ishlash", "Qimmatbaho buyumlar sotib olish"],
+            "correctAnswerIndex": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "frontend",
+    "title": "Frontend (Web)",
+    "description": "Veb saytlarning vizual qismini yaratish.",
+    "icon": "Code",
+    "color": "0xFFF97316",
+    "lessons":[
+      {
+        "id": "front_1",
+        "title": "1-dars: HTML va CSS",
+        "description": "Internet sahifalarining suyak va terisi.",
+        "theory": "### HTML (HyperText Markup Language)\nHTML - bu veb-saytning strukturasini (suyagini) yaratadigan tilldir. U matn, rasm va havolalarni (links) brauzerga qanday ko'rsatishni bildiradi.\n\n### CSS (Cascading Style Sheets)\nCSS - bu veb-saytga chiroy (ranglar, o'lchamlar, animatsiyalar) qo'shadigan til. HTML suyak bo'lsa, CSS uning kiyimi hisoblanadi.\n\nMisol uchun, matnni qizil qilish uchun CSS'da `color: red;` buyrug'i yoziladi.",
+        "videoUrl": "",
+        "quiz":[
+          {
+            "id": "front_q1",
+            "text": "Veb-saytning strukturasini qaysi til belgilab beradi?",
+            "options": ["JavaScript", "Python", "HTML", "CSS"],
+            "correctAnswerIndex": 2
+          },
+          {
+            "id": "front_q2",
+            "text": "Veb-saytga rang va dizayn berish uchun qaysi tildan foydalaniladi?",
+            "options": ["HTML", "C++", "Java", "CSS"],
+            "correctAnswerIndex": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "native_lang",
+    "title": "Ona Tili",
+    "description": "O'zbek tili grammatikasi va imlo qoidalari.",
+    "icon": "Languages",
+    "color": "0xFF06B6D4",
+    "lessons":[
+      {
+        "id": "nat_1",
+        "title": "1-dars: So'z turkumlari",
+        "description": "Mustaqil so'z turkumlari haqida ma'lumot.",
+        "theory": "### So'z turkumlari\nO'zbek tilida so'zlar ma'nosi va so'roqlariga ko'ra turkumlarga bo'linadi.\n\n**Asosiy mustaqil so'z turkumlari:**\n1. **Ot:** Shaxs va narsaning nomini bildiradi (Kim? Nima? Qayer?). Misol: *kitob, o'quvchi, Toshkent*.\n2. **Sifat:** Shaxs va narsaning belgisi, rangi, maza-ta'mini bildiradi (Qanday? Qanaqa?). Misol: *qizil, katta, chiroyli*.\n3. **Fe'l:** Shaxs va narsaning harakati yoki holatini bildiradi (Nima qildi? Nima qilyapti?). Misol: *o'qidi, yozmoqda*.",
+        "videoUrl": "",
+        "quiz":[
+          {
+            "id": "nat_q1",
+            "text": "Shaxs va narsaning belgisini bildiruvchi so'z turkumi qanday ataladi?",
+            "options":["Ot", "Fe'l", "Sifat", "Son"],
+            "correctAnswerIndex": 2
+          },
+          {
+            "id": "nat_q2",
+            "text": "'O'qituvchi' so'zi qaysi so'z turkumiga kiradi?",
+            "options":["Fe'l", "Ot", "Olmosh", "Ravish"],
+            "correctAnswerIndex": 1
+          }
+        ]
+      }
+    ]
+  }
+]

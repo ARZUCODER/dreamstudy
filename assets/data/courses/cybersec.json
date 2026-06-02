@@ -1,0 +1,194 @@
+{
+  "lessons": [
+    {
+      "id": "cyb_1",
+      "title": "1-dars: Kiberxavfsizlik asoslari",
+      "description": "Axborot xavfsizligi va CIA Triad tamoyillari.",
+      "theory": "### Kiberxavfsizlik nima?\nKiberxavfsizlik — bu kompyuter tizimlari, tarmoqlar va qurilmalarni raqamli hujumlardan himoya qilish amaliyotidir.\n\n**CIA Uchburchagi (CIA Triad):**\nAxborot xavfsizligining 3 ta ustuni mavjud:\n1. **C**onfidentiality (Maxfiylik) - Faqat ruxsati borlar ko'ra olishi.\n2. **I**ntegrity (Yaxlitlik) - Ma'lumot o'zgartirilmasligi.\n3. **A**vailability (Mavjudlik) - Ma'lumot kerak paytda ochiq bo'lishi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "cyb_1_q1", "text": "Axborotning ruxsatsiz o'zgartirilishidan himoya qilinishi CIA Triad'ning qaysi qismiga kiradi?", "options": ["Maxfiylik (Confidentiality)", "Yaxlitlik (Integrity)", "Mavjudlik (Availability)", "Avtorizatsiya (Authorization)"], "correctAnswerIndex": 1 },
+        { "id": "cyb_1_q2", "text": "CIA qisqartmasi qanday so'zlardan tashkil topgan?", "options": ["Cyber, Internet, Access", "Confidentiality, Integrity, Availability", "Computer, Information, Analytics", "Control, Identity, Authentication"], "correctAnswerIndex": 1 },
+        { "id": "cyb_1_q3", "text": "Faqatgina ruxsati bor shaxslar ma'lumotni o'qiy olishi qaysi tamoyilga misol bo'ladi?", "options": ["Mavjudlik", "Maxfiylik", "Yaxlitlik", "Tasdiqlash"], "correctAnswerIndex": 1 },
+        { "id": "cyb_1_q4", "text": "Server ishlab turishi va ma'lumotlar kerakli vaqtda doim ochiq bo'lishi CIA'ning qaysi ustuni?", "options": ["Availability (Mavjudlik)", "Integrity (Yaxlitlik)", "Confidentiality (Maxfiylik)", "Non-repudiation"], "correctAnswerIndex": 0 },
+        { "id": "cyb_1_q5", "text": "Kiberxavfsizlikning asosiy maqsadi nima?", "options": ["Kompyuterlarni tezroq ishlashini ta'minlash", "Raqamli hujumlardan tizimlarni himoya qilish", "Foydalanuvchilarni kuzatish", "Internet tezligini oshirish"], "correctAnswerIndex": 1 },
+        { "id": "cyb_1_q6", "text": "Agar xaker bankdagi hisobingiz miqdorini o'zgartirib qo'ysa, CIA'ning qaysi qoidasi buzilgan bo'ladi?", "options": ["Maxfiylik", "Mavjudlik", "Yaxlitlik", "Ochiqlik"], "correctAnswerIndex": 2 },
+        { "id": "cyb_1_q7", "text": "Tizimga faqat login va parol orqali kirish asosan qaysi qoidani ta'minlaydi?", "options": ["Maxfiylik", "Mavjudlik", "Yaxlitlik", "Tezlik"], "correctAnswerIndex": 0 },
+        { "id": "cyb_1_q8", "text": "DDoS hujumi asosan CIA'ning qaysi tamoyiliga qarshi qaratilgan?", "options": ["Maxfiylik", "Yaxlitlik", "Mavjudlik", "Shifrlash"], "correctAnswerIndex": 2 },
+        { "id": "cyb_1_q9", "text": "Qaysi biri axborot xavfsizligining 3 ta ustuniga kirmaydi?", "options": ["Maxfiylik", "Yaxlitlik", "Mavjudlik", "Anonimlik"], "correctAnswerIndex": 3 },
+        { "id": "cyb_1_q10", "text": "Ma'lumot uzatish vaqtida uni hech kim o'zgartirmaganini kafolatlash nima deb ataladi?", "options": ["Integrity", "Confidentiality", "Availability", "Authentication"], "correctAnswerIndex": 0 }
+      ]
+    },
+    {
+      "id": "cyb_2",
+      "title": "2-dars: Parollar xavfsizligi",
+      "description": "Kuchli parol yaratish va Brute Force hujumlari.",
+      "theory": "### Parol xavfsizligi\nZaif parollar (masalan: `123456`, `qwerty`) hakerlar tomonidan soniyaning mingdan bir qismida buzilishi mumkin.\n\n**Brute Force (Qo'pol kuch) hujumi:**\nHaker maxsus dastur orqali barcha mumkin bo'lgan parol kombinatsiyalarini avtomatik terib ko'radi.\n\n**Kuchli parol qoidalari:**\n- Kamida 12 ta belgi.\n- Katta va kichik harflar (A-Z, a-z).\n- Raqamlar (0-9) va maxsus belgilar (!@#$%).",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "cyb_2_q1", "text": "Barcha mumkin bo'lgan harf va raqam kombinatsiyalarini avtomatik terib ko'rish orqali parolni buzish qanday ataladi?", "options": ["Phishing", "SQL Injection", "Brute Force", "DDoS hujumi"], "correctAnswerIndex": 2 },
+        { "id": "cyb_2_q2", "text": "Kuchli parol kamida necha belgidan iborat bo'lishi tavsiya etiladi?", "options": ["4 ta", "6 ta", "8 ta", "12 ta"], "correctAnswerIndex": 3 },
+        { "id": "cyb_2_q3", "text": "Qaysi parol eng ishonchli hisoblanadi?", "options": ["password123", "QweRty!2024#", "admin2023", "meningparolim"], "correctAnswerIndex": 1 },
+        { "id": "cyb_2_q4", "text": "Zaif parollarning asosiy kamchiligi nimada?", "options": ["Eslab qolish qiyin", "Hakerlar maxsus dasturlarda soniyalarda buzib kirishi mumkin", "Katta harflari yo'qligida", "Brauzer saqlay olmasligida"], "correctAnswerIndex": 1 },
+        { "id": "cyb_2_q5", "text": "Parolni kuchaytirish uchun unga nimalar qo'shish kerak?", "options": ["Faqat raqamlar", "Ismingiz va tug'ilgan yilingiz", "Katta-kichik harflar, raqamlar va maxsus belgilar", "Ketma-ket keluvchi harflar"], "correctAnswerIndex": 2 },
+        { "id": "cyb_2_q6", "text": "Parollar lug'ati (Dictionary attack) hujumi nima?", "options": ["Tarmoqni uzib qo'yish", "Lug'atdagi mavjud so'zlarni parol sifatida ishlatib ko'rish", "Fayllarni shifrlash", "Dastur kodini o'zgartirish"], "correctAnswerIndex": 1 },
+        { "id": "cyb_2_q7", "text": "Nima uchun turli xil saytlar uchun bitta paroldan foydalanish xavfli?", "options": ["Esdan chiqib qolishi mumkin", "Saytlar qabul qilmaydi", "Bitta sayt buzilsa, boshqa akkauntlaringiz ham xavf ostida qoladi", "Internet tezligi pasayadi"], "correctAnswerIndex": 2 },
+        { "id": "cyb_2_q8", "text": "Qaysi belgilar maxsus belgilar (!@#$%) sirasiga kiradi?", "options": ["A, B, C", "1, 2, 3", "!, @, #, $, %", "a, b, c"], "correctAnswerIndex": 2 },
+        { "id": "cyb_2_q9", "text": "Brute Force hujumidan himoyalanishning samarali usullaridan biri nima?", "options": ["Parolni har kuni almashtirish", "Saytga kirish urunishlari sonini cheklash", "Parolsiz kirishni yoqish", "Faqat raqamli parol qo'yish"], "correctAnswerIndex": 1 },
+        { "id": "cyb_2_q10", "text": "Parollarni xavfsiz saqlash uchun qanday dasturlardan foydalanish tavsiya etiladi?", "options": ["Word hujjatlari", "Telegram saqlangan xabarlari", "Password Manager (Parol menejerlari)", "Oddiy qog'oz"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "cyb_3",
+      "title": "3-dars: Ijtimoiy Muhandislik (Phishing)",
+      "description": "Inson psixologiyasidan foydalanib aldash usullari.",
+      "theory": "### Ijtimoiy muhandislik\nBu kompyuter tizimidagi zaiflikni emas, balki inson psixologiyasidagi zaiflikni (ishonuvchanlik, qo'rquv) ishga solib ma'lumot o'g'irlashdir.\n\n**Phishing (Fishing):**\nEng mashhur usul. Haker rasmiy tashkilot (masalan, bank yoki Telegram) nomidan o'xshash soxta havola (link) yuboradi. Foydalanuvchi u yerga login/parolini kiritgach, ma'lumotlar hakerga o'tib ketadi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "cyb_3_q1", "text": "Soxta veb-sayt havolasi orqali foydalanuvchining login va parolini o'g'irlash qanday ataladi?", "options": ["Malware", "Phishing", "Ransomware", "Keylogger"], "correctAnswerIndex": 1 },
+        { "id": "cyb_3_q2", "text": "Ijtimoiy muhandislik hujumlari asosan nimaga qaratilgan bo'ladi?", "options": ["Tizimdagi kod xatolariga", "Inson psixologiyasi va zaifligiga", "Internet provayderiga", "Antivirus dasturlariga"], "correctAnswerIndex": 1 },
+        { "id": "cyb_3_q3", "text": "Haker sizga 'Yutuq yutib oldingiz, ma'lumotlaringizni kiriting' deb yozsa, bu qanday hujum turi?", "options": ["DDoS", "Phishing / Ijtimoiy muhandislik", "SQL Injection", "Brute Force"], "correctAnswerIndex": 1 },
+        { "id": "cyb_3_q4", "text": "Phishing xabarini aniqlashning eng oson usuli nima?", "options": ["Xabarning rangiga qarash", "Yuboruvchining manzili va havolasini (URL) tekshirish", "Xabarni ochib ko'rish", "Faylni yuklab olish"], "correctAnswerIndex": 1 },
+        { "id": "cyb_3_q5", "text": "Nima uchun ijtimoiy muhandislik juda samarali hisoblanadi?", "options": ["Chunki odamlar ko'pincha ishonuvchan bo'ladi", "Chunki kompyuterlar juda sekin ishlaydi", "Chunki antiviruslar buni aniqlay olmaydi", "Tarmoq tezligi yuqoriligi uchun"], "correctAnswerIndex": 0 },
+        { "id": "cyb_3_q6", "text": "Telefon orqali bank xodimi bo'lib qo'ng'iroq qilib karta kodini so'rash qanday hujum?", "options": ["Vishing (Voice Phishing)", "DDoS", "Malware", "Hacking"], "correctAnswerIndex": 0 },
+        { "id": "cyb_3_q7", "text": "Phishing saytlar odatda nima maqsadda yaratiladi?", "options": ["Odamlarga yordam berish", "Shaxsiy ma'lumotlar va parollarni o'g'irlash", "Sayt dizaynini ko'rsatish", "Tizimni tezlashtirish"], "correctAnswerIndex": 1 },
+        { "id": "cyb_3_q8", "text": "Sms orqali kelgan shubhali havolalarni nima qilish kerak?", "options": ["Darhol ochib ko'rish", "Do'stlarga yuborish", "Hech qachon ochmaslik va o'chirib yuborish", "Havolaga kirib ma'lumotlarni kiritish"], "correctAnswerIndex": 2 },
+        { "id": "cyb_3_q9", "text": "Ijtimoiy muhandislikda haker qaysi hissiyotlardan ko'p foydalanadi?", "options": ["Qo'rquv, shoshilinchlik va qiziqish", "Quvonch va xotirjamlik", "Zerkish", "Jahldorlik"], "correctAnswerIndex": 0 },
+        { "id": "cyb_3_q10", "text": "Spear Phishing (Aniq fishing) nima bilan farqlanadi?", "options": ["Hammaga bir xil yuboriladi", "Aniq bir shaxs yoki tashkilotga moslashtirib qilinadi", "Faqat virus tarqatadi", "Internet ishlamaganda qilinadi"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "cyb_4",
+      "title": "4-dars: Zararli dasturlar (Malware)",
+      "description": "Viruslar, troyanlar va to'lov talab qiluvchi dasturlar.",
+      "theory": "### Malware (Malicious Software)\nTizimga zarar yetkazish uchun yozilgan dasturlarning umumiy nomi.\n\n- **Virus:** O'zini boshqa fayllarga yopishtirib, ko'payadigan dastur.\n- **Trojan (Troyan oti):** O'zini foydali dasturdek ko'rsatib, orqa fonda (backdoor) tizimga kirish yo'lini ochadigan dastur.\n- **Ransomware (To'lov talab qiluvchi):** Barcha fayllarni shifrlab qulflab qo'yadi va ularni ochish uchun kriptovalyutada pul talab qiladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "cyb_4_q1", "text": "Fayllarni qulflab qo'yib, ochish uchun pul (to'lov) talab qiladigan zararli dastur qanday ataladi?", "options": ["Virus", "Adware", "Ransomware", "Spyware"], "correctAnswerIndex": 2 },
+        { "id": "cyb_4_q2", "text": "Zararli dasturlarning umumiy inglizcha nomi nima?", "options": ["Software", "Hardware", "Malware", "Freeware"], "correctAnswerIndex": 2 },
+        { "id": "cyb_4_q3", "text": "O'zini boshqa toza fayllarga yopishtirib, o'z-o'zidan ko'payadigan dastur nima?", "options": ["Trojan", "Virus", "Ransomware", "Keylogger"], "correctAnswerIndex": 1 },
+        { "id": "cyb_4_q4", "text": "Foydali o'yin yoki dastur niqobi ostiga yashiringan xavfli dastur nima deb ataladi?", "options": ["Trojan (Troyan)", "Worm", "Adware", "Antivirus"], "correctAnswerIndex": 0 },
+        { "id": "cyb_4_q5", "text": "Ransomware hujumiga uchraganda hakerlar to'lovni odatda nima ko'rinishida talab qilishadi?", "options": ["Naqd pul", "Plastik karta", "Kriptovalyuta (masalan, Bitcoin)", "Bank o'tkazmasi"], "correctAnswerIndex": 2 },
+        { "id": "cyb_4_q6", "text": "Spyware qanday vazifani bajaradi?", "options": ["Fayllarni o'chiradi", "Foydalanuvchini yashirincha kuzatadi va ma'lumot yig'adi", "Kompyuterni tezlashtiradi", "Reklama ko'rsatadi"], "correctAnswerIndex": 1 },
+        { "id": "cyb_4_q7", "text": "Klaviatura orqali yozilgan barcha so'zlarni va parollarni yozib oluvchi dastur nima?", "options": ["Keylogger", "Ransomware", "DDoS", "VPN"], "correctAnswerIndex": 0 },
+        { "id": "cyb_4_q8", "text": "Zararli dasturlardan himoyalanishning eng yaxshi usuli nima?", "options": ["Internetni o'chirish", "Shubhali fayllarni ochmaslik va litsenziyali Antivirus ishlatish", "Kompyuterni o'chirib yoqish", "Har kuni parol almashtirish"], "correctAnswerIndex": 1 },
+        { "id": "cyb_4_q9", "text": "Adware dasturining maqsadi nima?", "options": ["Kompyuterni buzish", "Foydalanuvchiga majburiy tarzda reklamalar ko'rsatish", "Fayllarni shifrlash", "Dasturlarni o'chirish"], "correctAnswerIndex": 1 },
+        { "id": "cyb_4_q10", "text": "Worm (Qurt) viruslardan nimasi bilan farq qiladi?", "options": ["Faqat reklamadan iboratligi", "Hech qanday faylga yopishmasdan, tarmoq orqali mustaqil tarqala olishi", "Faqat telefonlarda ishlashi", "Zararsiz ekanligi"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "cyb_5",
+      "title": "5-dars: Tarmoq xavfsizligi va VPN",
+      "description": "Ochiq Wi-Fi xavflari va shifrlangan tarmoq.",
+      "theory": "### Ochiq Wi-Fi xavfi\nKafelar, aeroportlardagi parolsiz Wi-Fi tarmoqlarida sizning ma'lumotlaringizni ushlab qolish (Man-in-the-Middle) juda oson.\n\n### VPN (Virtual Private Network)\nVPN sizning qurilmangiz va internet o'rtasida shifrlangan maxfiy \"tunnel\" yaratadi. VPN yoniq bo'lsa, hatto provayder (yoki xaker) ham siz qanday ma'lumot jo'natayotganingizni o'qiy olmaydi. IP manzilingiz ham yashirinadi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "cyb_5_q1", "text": "Internet tarmog'ida shifrlangan tunnel yaratib, foydalanuvchi manzili va ma'lumotlarini yashiruvchi texnologiya nima?", "options": ["Firewall", "Antivirus", "VPN", "Proxy"], "correctAnswerIndex": 2 },
+        { "id": "cyb_5_q2", "text": "Kafelardagi parolsiz (ochiq) Wi-Fi nima uchun xavfli?", "options": ["Tezligi past bo'ladi", "Trafikni shifrlanmagan holda hakerlar osongina ushlab olishi mumkin", "Batareyani tez tugatadi", "Foydalanish pulli bo'lib qoladi"], "correctAnswerIndex": 1 },
+        { "id": "cyb_5_q3", "text": "Man-in-the-Middle (O'rtadagi odam) hujumi nima?", "options": ["Serverni o'chirib qo'yish", "Jo'natuvchi va qabul qiluvchi o'rtasidagi ma'lumotlarni yashirincha o'qib olish", "Kompyuterga virus tashlash", "Parolni qo'lda terib topish"], "correctAnswerIndex": 1 },
+        { "id": "cyb_5_q4", "text": "VPN qisqartmasining to'liq shakli qanday?", "options": ["Virtual Private Network", "Very Protected Network", "Virtual Public Node", "Verified Private Network"], "correctAnswerIndex": 0 },
+        { "id": "cyb_5_q5", "text": "VPN dan foydalanilganda Internet provayderi nimani ko'ra oladi?", "options": ["Kiritilgan parollarni", "Faqatgina VPN serveriga ulanganingizni, lekin ichidagi ma'lumotlarni emas", "Barcha yozishmalarni", "Rasm va videolarni"], "correctAnswerIndex": 1 },
+        { "id": "cyb_5_q6", "text": "VPN sizning qaysi ma'lumotingizni yashiradi (o'zgartiradi)?", "options": ["Kompyuter xotirasini", "IP manzilingizni", "MAC manzilingizni", "Brauzer tarixini"], "correctAnswerIndex": 1 },
+        { "id": "cyb_5_q7", "text": "Ochiq Wi-Fi tarmog'ida xavfsizlikni qanday ta'minlash mumkin?", "options": ["Brauzerda yashirin (Incognito) rejimga o'tish orqali", "VPN ilovasini yoqish orqali", "Tarmoq tezligini oshirish orqali", "Antivirusni o'chirish orqali"], "correctAnswerIndex": 1 },
+        { "id": "cyb_5_q8", "text": "Qaysi xizmat internet trafigini ruxsatsiz ulanishlardan ajratib turuvchi 'devor' vazifasini o'taydi?", "options": ["VPN", "Firewall", "Router", "Modem"], "correctAnswerIndex": 1 },
+        { "id": "cyb_5_q9", "text": "Nega bepul VPN xizmatlaridan foydalanish ba'zan xavfli bo'lishi mumkin?", "options": ["Tezligi sekinligi uchun", "Ular foydalanuvchi ma'lumotlarini to'plab uchinchi shaxslarga sotishi mumkinligi uchun", "Ular ishlamagani uchun", "Ular kompyuterni qizdirgani uchun"], "correctAnswerIndex": 1 },
+        { "id": "cyb_5_q10", "text": "HTTP va HTTPS o'rtasidagi farq nimada?", "options": ["HTTP shifrlangan, HTTPS ochiq", "HTTPS'dagi 'S' (Secure) ma'lumotlar shifrlangan holda uzatilishini bildiradi", "Farqi yo'q", "HTTP tezroq ishlaydi"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "cyb_6",
+      "title": "6-dars: Ikki bosqichli autentifikatsiya (2FA)",
+      "description": "Hisoblarni himoyalashning eng samarali usuli.",
+      "theory": "### 2FA (Two-Factor Authentication)\nParol buzilgan taqdirda ham profilingizga birov kirib ketmasligi uchun ishlatiladigan himoya qatlami. U ikkita omilga asoslanadi:\n1. Siz biladigan narsa (Parol)\n2. Sizga tegishli bo'lgan narsa (Telefoningizdagi SMS kod, Google Authenticator kodi yoki barmoq izi).\n\nAgar haker parolingizni bilsa ham, telefoningizdagi tasdiqlash kodisiz hisobingizga kira olmaydi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "cyb_6_q1", "text": "2FA (Ikki bosqichli tasdiqlash) tizimida ko'pincha qaysi omillar kombinatsiyasidan foydalaniladi?", "options": ["Ikki xil parol", "Parol + Telefon/SMS kod", "Email + IP manzil", "Login + Yashirin savol"], "correctAnswerIndex": 1 },
+        { "id": "cyb_6_q2", "text": "2FA ning asosiy maqsadi nima?", "options": ["Akkauntga kirishni tezlashtirish", "Parol o'g'irlangan taqdirda ham akkauntni himoyalash", "Parol qo'yishni bekor qilish", "Antivirus vazifasini bajarish"], "correctAnswerIndex": 1 },
+        { "id": "cyb_6_q3", "text": "Qaysi biri 2-omil (Tasdiqlash) ga misol bo'la olmaydi?", "options": ["SMS orqali kelgan kod", "Barmoq izi", "Yangi yaratilgan murakkab parol", "Google Authenticator kodi"], "correctAnswerIndex": 2 },
+        { "id": "cyb_6_q4", "text": "Agar haker profilingiz login va parolini bilsa, 2FA yoqilgan bo'lsa kirib keta oladimi?", "options": ["Ha, bemalol", "Yo'q, chunki ikkinchi bosqich kodi kerak bo'ladi", "Faqat kechasi kira oladi", "Internet tez bo'lsagina kira oladi"], "correctAnswerIndex": 1 },
+        { "id": "cyb_6_q5", "text": "SMS orqali 2FA tasdiqlashning qanday zaif tomoni bor?", "options": ["SMS tez keladi", "SIM-kartani almashtirish (SIM Swapping) orqali kodni o'g'irlash mumkin", "SMS pulli bo'ladi", "Telefon o'chib qolsa sms kelmaydi"], "correctAnswerIndex": 1 },
+        { "id": "cyb_6_q6", "text": "Google Authenticator qanday ishlaydi?", "options": ["Parolni avtomatik o'zgartiradi", "Har 30 soniyada o'zgarib turuvchi maxsus kod generatori vazifasini o'taydi", "Tizimni bloklaydi", "Faqat barmoq izini taniydi"], "correctAnswerIndex": 1 },
+        { "id": "cyb_6_q7", "text": "MFA qisqartmasi nimani anglatadi?", "options": ["Main Factor Access", "Multi-Factor Authentication (Ko'p bosqichli tasdiqlash)", "Mobile Fast Action", "Multiple Fake Accounts"], "correctAnswerIndex": 1 },
+        { "id": "cyb_6_q8", "text": "Biometrik tasdiqlashga nima kiradi?", "options": ["Parol yozish", "SMS kod yozish", "Barmoq izi yoki yuzni tanish (FaceID)", "Xavfsizlik savoli"], "correctAnswerIndex": 2 },
+        { "id": "cyb_6_q9", "text": "Telegram tarmog'ida 2-bosqichli parolni yoqish qanday foyda beradi?", "options": ["Faqat sms-kod bilan akkauntni o'g'irlab bo'lmaydi", "Telegram tezroq ishlaydi", "Guruhlarga odam qo'shish osonlashadi", "Premium ochib beradi"], "correctAnswerIndex": 0 },
+        { "id": "cyb_6_q10", "text": "'Siz biladigan', 'Sizda bor' va 'Siz o'zingiz' tushunchalari nimalarni bildiradi?", "options": ["Soliq turlarini", "Autentifikatsiya omillarini (Parol, Telefon, Biometrika)", "Kompyuter qismlarini", "Hujum turlarini"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "cyb_7",
+      "title": "7-dars: Xeshlash va Kriptografiya",
+      "description": "Ma'lumotlarni o'qib bo'lmas ko'rinishga keltirish.",
+      "theory": "### Kriptografiya\nMa'lumotni maxfiy kodlash san'ati. U orqali matn shifrlanadi (Cipher) va kalit orqali qayta ochiladi.\n\n### Xeshlash (Hashing)\nBu ma'lumotni qaytarib bo'lmaydigan kodga aylantirishdir. Masalan, siz saytga `123456` deb parol qo'ysangiz, bazada `e10adc...` kabi xesh saqlanadi. Agar baza buzilsa ham, xakerlar sizning asl parolingizni ko'ra olmaydi. MD5, SHA-256 mashhur xeshlash algoritmlaridir.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "cyb_7_q1", "text": "Parollarni bazada ochiq matn o'rniga, qaytarib bo'lmaydigan o'zgaruvchan kod ko'rinishida saqlash qanday ataladi?", "options": ["Zaxiralash", "Shifrlash (Encryption)", "Xeshlash (Hashing)", "Kompressiya"], "correctAnswerIndex": 2 },
+        { "id": "cyb_7_q2", "text": "Kriptografiya fani nimani o'rganadi?", "options": ["Xakerlik hujumlarini", "Ma'lumotlarni maxfiy kodlash va shifrlashni", "Tarmoq tezligini", "Kompyuter qismlarini"], "correctAnswerIndex": 1 },
+        { "id": "cyb_7_q3", "text": "Xeshlash va Shifrlash o'rtasidagi eng katta farq nimada?", "options": ["Farqi yo'q", "Shifrlangan narsani kalit bilan qayta ochish mumkin, xeshlangan narsani esa orqaga qaytarib bo'lmaydi", "Xeshlash faqat rasm uchun", "Shifrlash pullik"], "correctAnswerIndex": 1 },
+        { "id": "cyb_7_q4", "text": "MD5 va SHA-256 nima?", "options": ["Antivirus dasturlari", "Xeshlash algoritmlari", "Operatsion tizimlar", "Hujum turlari"], "correctAnswerIndex": 1 },
+        { "id": "cyb_7_q5", "text": "Bir xil matn har doim bir xil xesh hosil qiladimi?", "options": ["Yo'q, har doim har xil", "Ha, matn bir xil bo'lsa, xesh ham aynan bir xil chiqadi", "Faqat kichik harflarda ha", "Internetga bog'liq"], "correctAnswerIndex": 1 },
+        { "id": "cyb_7_q6", "text": "Saytlar bazasida foydalanuvchi parolini ochiq holda saqlash nima uchun xavfli?", "options": ["Joyni ko'p egallaydi", "Baza buzilgan taqdirda xaker barcha parollarni darhol ko'radi", "Sayt sekinlashadi", "Qonuniy taqiqlangan"], "correctAnswerIndex": 1 },
+        { "id": "cyb_7_q7", "text": "Shifrlashda (Encryption) ma'lumotni asliga qaytarish uchun nima talab qilinadi?", "options": ["Internet ulanishi", "Parol xeshi", "Maxsus shifrni ochish kaliti (Decryption key)", "VPN"], "correctAnswerIndex": 2 },
+        { "id": "cyb_7_q8", "text": "Agar faylning bitta harfi o'zgartirilsa, uning SHA-256 xeshi qanday o'zgaradi?", "options": ["Umuman o'zgarmaydi", "Faqat bitta harfi o'zgaradi", "Butunlay boshqacha xesh hosil bo'ladi", "Xesh nolga aylanadi"], "correctAnswerIndex": 2 },
+        { "id": "cyb_7_q9", "text": "Axborot xavfsizligida xeshlash ko'pincha nima maqsadda ishlatiladi?", "options": ["Fayl yaxlitligini tekshirish va parollarni saqlash", "Videolarni siqish", "Internetni tezlashtirish", "Reklamani bloklash"], "correctAnswerIndex": 0 },
+        { "id": "cyb_7_q10", "text": "End-to-End Encryption (Uchidan-uchigacha shifrlash) nima?", "options": ["Xabarni faqat yuboruvchi va qabul qiluvchi o'qiy oladi, hatto server ham o'qiy olmaydi", "Xabar shifrlanmaydi", "Barcha foydalanuvchilar o'qiy oladi", "Xabar tezroq yetib boradi"], "correctAnswerIndex": 0 }
+      ]
+    },
+    {
+      "id": "cyb_8",
+      "title": "8-dars: Veb Xavfsizlik (SQLi va XSS)",
+      "description": "Saytlarni buzib kirishda ishlatiladigan zaifliklar.",
+      "theory": "### SQL Injection (SQLi)\nHaker login yoki qidiruv maydoniga maxsus baza kodini yozish orqali bazani (Database) chalg'itib, ichidagi barcha ma'lumotlarni o'g'irlashi yoki o'chirib yuborishi mumkin bo'lgan hujum turi.\n\n### XSS (Cross-Site Scripting)\nSaytga kirgan boshqa foydalanuvchilar brauzerida zararli JavaScript kodini ishga tushirish. Ko'pincha saytdagi izohlar (comment) maydoni orqali yuboriladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "cyb_8_q1", "text": "Ma'lumotlar bazasiga (Database) login maydoni orqali zararli so'rov yuborish qanday hujum turi hisoblanadi?", "options": ["XSS", "DDoS", "SQL Injection", "Man-in-the-Middle"], "correctAnswerIndex": 2 },
+        { "id": "cyb_8_q2", "text": "XSS (Cross-Site Scripting) hujumida asosan qanday dasturlash tilidan foydalaniladi?", "options": ["Python", "JavaScript", "C++", "Java"], "correctAnswerIndex": 1 },
+        { "id": "cyb_8_q3", "text": "XSS hujumi kimga qaratilgan bo'ladi?", "options": ["Ma'lumotlar bazasiga", "Serverning operatsion tizimiga", "Saytga kirgan oddiy foydalanuvchilarga", "Provayderga"], "correctAnswerIndex": 2 },
+        { "id": "cyb_8_q4", "text": "SQL Injection qanday ishlaydi?", "options": ["Saytni sekinlashtiradi", "Baza so'rovlari (query) tizimiga mantiqiy xato kiritadi va maxfiy ma'lumotlarni oladi", "Foydalanuvchiga reklama yuboradi", "Klaviatura bosishlarini yozib oladi"], "correctAnswerIndex": 1 },
+        { "id": "cyb_8_q5", "text": "XSS hujumlari ko'pincha qaysi maydonlar orqali amalga oshiriladi?", "options": ["Faqat rasmlar orqali", "Izohlar (comment) yoki forum xabarlari maydoni orqali", "Sayt logotipi orqali", "Saytning URL manzili orqali emas"], "correctAnswerIndex": 1 },
+        { "id": "cyb_8_q6", "text": "Veb xavfsizlikda SQLi hujumining oldini olish uchun qanday amaliyot qo'llaniladi?", "options": ["Foydalanuvchi kiritgan ma'lumotlarni filtrlash (Sanitization)", "Saytni har kuni o'chirib yoqish", "Kodni ochiq saqlash", "Barcha foydalanuvchilarni bloklash"], "correctAnswerIndex": 0 },
+        { "id": "cyb_8_q7", "text": "Agar haker SQL Injection orqali 'DROP TABLE users' kodini bajarsa nima bo'ladi?", "options": ["Foydalanuvchilar ro'yxati bazadan butunlay o'chib ketadi", "Yangi foydalanuvchi qo'shiladi", "Sayt tezlashadi", "Hech narsa bo'lmaydi"], "correctAnswerIndex": 0 },
+        { "id": "cyb_8_q8", "text": "Zararli JavaScript kodi orqali foydalanuvchining Cookies (sessiya) ma'lumotlarini o'g'irlash qaysi hujumga tegishli?", "options": ["DDoS", "XSS", "Brute Force", "SQLi"], "correctAnswerIndex": 1 },
+        { "id": "cyb_8_q9", "text": "OWASP nima?", "options": ["Yangi xakerlik guruhi", "Veb dasturlar xavfsizligi standartlarini yaratuvchi ochiq loyiha", "Antivirus dasturi", "Dasturlash tili"], "correctAnswerIndex": 1 },
+        { "id": "cyb_8_q10", "text": "Nima uchun login va parol maydonlarida SQL belgilarini (') kiritishni cheklash kerak?", "options": ["Sayt dizayni buzilmasligi uchun", "SQL Injection hujumlariga yo'l qo'ymaslik uchun", "Matn uzun bo'lib ketmasligi uchun", "Parol chiroyli chiqishi uchun"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "cyb_9",
+      "title": "9-dars: Ma'lumotlarni Zaxiralash (Backup)",
+      "description": "Fayllar yo'qolishining oldini olish va 3-2-1 qoidasi.",
+      "theory": "### Zaxiralash (Backup)\nViruslar, apparat buzilishi yoki o'g'rilik oqibatida muhim fayllar yo'qolmasligi uchun doim nusxa olib qo'yish kerak.\n\n**3-2-1 Oltin qoidasi:**\n- Ma'lumotlarning **3** ta nusxasi bo'lishi kerak.\n- Ular **2** xil turdagi saqlash qurilmasida bo'lishi kerak (Masalan: kompyuter xotirasi va Fleshka).\n- Ulardan **1** tasi boshqa joyda (bulutli xotirada, Google Drive/Cloud) turishi shart.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "cyb_9_q1", "text": "Ma'lumotlar xavfsizligida 3-2-1 qoidasidagi '1' nimani anglatadi?", "options": ["1 marta oyiga zaxira qilish", "1 ta bulutli (boshqa joyda) nusxa saqlash", "1 ta fleshka sotib olish", "Faqat 1 ta asl nusxa bo'lishi"], "correctAnswerIndex": 1 },
+        { "id": "cyb_9_q2", "text": "Ma'lumotlarni zaxiralashning (Backup) asosiy sababi nima?", "options": ["Kompyuterni tezlashtirish", "Kutilmagan texnik nosozlik yoki viruslar sababli ma'lumotlar yo'qolishini oldini olish", "Joyni bo'shatish", "Internet trafigini tejash"], "correctAnswerIndex": 1 },
+        { "id": "cyb_9_q3", "text": "3-2-1 qoidasidagi '3' nimani anglatadi?", "options": ["3 xil bulutli xotira", "Fayllarning jami 3 ta nusxasi bo'lishi", "3 ta parol", "3 kun saqlash"], "correctAnswerIndex": 1 },
+        { "id": "cyb_9_q4", "text": "3-2-1 qoidasidagi '2' qaysi shartga to'g'ri keladi?", "options": ["2 xil fizik saqlash qurilmasida (masalan, HDD va USB) saqlash", "2 marta nusxalash", "2 oy saqlash", "2 ta virus yozish"], "correctAnswerIndex": 0 },
+        { "id": "cyb_9_q5", "text": "Bulutli xotira (Cloud Storage) xizmatlariga misol keltiring.", "options": ["MS Word, Excel", "Google Drive, Dropbox, OneDrive", "VLC, KMPlayer", "Notepad, Calculator"], "correctAnswerIndex": 1 },
+        { "id": "cyb_9_q6", "text": "Qaysi zararli dastur turida ma'lumotlarning 'Zaxira' nusxasi (Backup) bo'lishi sizni to'lov qilishdan qutqarib qoladi?", "options": ["Adware", "Spyware", "Ransomware", "Keylogger"], "correctAnswerIndex": 2 },
+        { "id": "cyb_9_q7", "text": "Nima uchun zaxira nusxalarini faqat bitta kompyuter ichida saqlash xavfli?", "options": ["Chunki kompyuterning qattiq diski buzilsa yoki o'g'irlansa, barcha nusxalar ham yo'qoladi", "Chunki ular kompyuterni sekinlashtiradi", "Chunki operatsion tizim ularni o'chiradi", "Hech qanday xavfi yo'q"], "correctAnswerIndex": 0 },
+        { "id": "cyb_9_q8", "text": "Avtomatik zaxiralash (Automated Backup) ning qanday ustunligi bor?", "options": ["Arzonligi", "Inson xotirasiga suyanmasligi va dastur o'zi belgilangan vaqtda nusxa olishi", "Internetsiz ishlashi", "Viruslardan tozalashi"], "correctAnswerIndex": 1 },
+        { "id": "cyb_9_q9", "text": "Muhim fayllarni bulutli xotiraga yuklashdan oldin qo'shimcha xavfsizlik uchun nima qilish mumkin?", "options": ["Fayl nomini o'zgartirish", "Fayllarni arxivlab, shifrlash (parol qo'yish)", "Fayllarni rasmini olish", "Umuman hech narsa"], "correctAnswerIndex": 1 },
+        { "id": "cyb_9_q10", "text": "Ma'lumotlar xavfsizligini ta'minlashda Backup nima deb hisoblanadi?", "options": ["Profilaktika emas, balki oxirgi qutqaruv halqasi", "Hech qanday foydasi yo'q jarayon", "Soliq turi", "Antivirusning bir qismi"], "correctAnswerIndex": 0 }
+      ]
+    },
+    {
+      "id": "cyb_10",
+      "title": "10-dars: DDoS hujumlar",
+      "description": "Saytlarni ishdan chiqarish usullari.",
+      "theory": "### DoS va DDoS\n**DoS (Denial of Service):** Bir kompyuterdan turib serverga juda ko'p so'rov yuborish, natijada server qotib, ishdan chiqadi.\n\n**DDoS (Distributed Denial of Service):** Bu hujum dunyo bo'ylab tarqalgan minglab zararlangan kompyuterlar (Botnet tarmog'i) orqali bir vaqtda bitta serverga qilinadi. Bunday hujum natijasida eng kuchli saytlar ham \"qulab tushadi\" va foydalanuvchilar kira olmaydi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "cyb_10_q1", "text": "Minglab zararlangan kompyuterlar yordamida bitta serverga haddan ortiq so'rov yuborib uni qotirib qo'yish nima deb ataladi?", "options": ["Phishing", "DDoS hujumi", "Ransomware", "Deface"], "correctAnswerIndex": 1 },
+        { "id": "cyb_10_q2", "text": "DoS va DDoS hujumlarining asosiy maqsadi nima?", "options": ["Parollarni o'g'irlash", "Tizim yoki serverni band qilib, uning faoliyatini to'xtatish", "Fayllarni shifrlash", "Kodni o'zgartirish"], "correctAnswerIndex": 1 },
+        { "id": "cyb_10_q3", "text": "DDoS so'zidagi 'Distributed' (Taqsimlangan) so'zi nimani anglatadi?", "options": ["Hujum faqat bitta joydan bo'layotganini", "Hujum dunyo bo'ylab turli xil kompyuterlardan bir vaqtda bo'layotganini", "Hujum qonuniy ekanligini", "Tarmoq tezligini"], "correctAnswerIndex": 1 },
+        { "id": "cyb_10_q4", "text": "Botnet tarmog'i nima?", "options": ["Zararli dastur orqali boshqariluvchi 'zombi' kompyuterlar tarmog'i", "Antiviruslar jamlanmasi", "Tarmoq protokoli", "Yangi internet turi"], "correctAnswerIndex": 0 },
+        { "id": "cyb_10_q5", "text": "Oddiy foydalanuvchining kompyuteri o'z egasiga sezdirmasdan DDoS hujumida qatnashishi mumkinmi?", "options": ["Yo'q, hech qachon", "Ha, agar kompyuter virus yoki trojan orqali Botnet tarmog'iga ulangan bo'lsa", "Faqat ruxsat so'rab qatnashadi", "Kompyuter faqat sekinlashadi xolos"], "correctAnswerIndex": 1 },
+        { "id": "cyb_10_q6", "text": "DDoS hujumi paytida server nima uchun qulab tushadi?", "options": ["Xotira to'lib qolgani uchun", "Haddan tashqari ko'p va soxta so'rovlarni qayta ishlashga resursi (CPU, RAM) yetmay qolgani uchun", "Internet o'chgani uchun", "Parol buzilgani uchun"], "correctAnswerIndex": 1 },
+        { "id": "cyb_10_q7", "text": "DDoS hujumlaridan himoyalanish uchun asosan qanday xizmatlardan foydalaniladi?", "options": ["Oddiy VPN", "Cloudflare kabi Anti-DDoS va Web Application Firewall xizmatlaridan", "MS Excel", "Brauzerni yangilash"], "correctAnswerIndex": 1 },
+        { "id": "cyb_10_q8", "text": "DoS hujumi DDoS dan qanday farq qiladi?", "options": ["DoS hujumi faqat bitta manbadan (kompyuterdan) amalga oshiriladi", "DoS xavfliroq", "Farqi yo'q", "DoS faqat telefonlarda qilinadi"], "correctAnswerIndex": 0 },
+        { "id": "cyb_10_q9", "text": "Hakerlar nima uchun saytlarga DDoS hujum uyushtiradilar?", "options": ["Raqobatchilarni obro'sizlantirish, pul undirish yoki qasos olish maqsadida", "Saytga yordam berish uchun", "Parollarni saqlash uchun", "Sayt dizaynini sinash uchun"], "correctAnswerIndex": 0 },
+        { "id": "cyb_10_q10", "text": "DDoS hujumlaridan yuzaga keladigan eng katta zarar qanday baholanadi?", "options": ["Mavjud bo'lmagan ma'lumotlar", "Xizmatning ishlamay qolishi natijasida yo'qotilgan mijozlar va moliyaviy zarar", "Antivirusni qayta sotib olish", "Kompyuter qizishi"], "correctAnswerIndex": 1 }
+      ]
+    }
+  ]
+}

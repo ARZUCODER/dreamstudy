@@ -1,0 +1,64 @@
+{
+  "videos": [
+    {
+      "id": "mat_v1",
+      "title": "Ko'rsatkichli tenglamalar va tengsizliklar",
+      "author": "Matematika va Fizika",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "mat_v2",
+      "title": "Logarifm va uning xossalari",
+      "author": "Matematika TV",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "mat_v3",
+      "title": "Trigonometriya: Boshlang'ich tushunchalar",
+      "author": "Oson Matematika",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "mat_v4",
+      "title": "HOSILA: Eng sodda tushuntirish",
+      "author": "PRO WEB",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "mat_v5",
+      "title": "Aniq integral va uning tatbiqlari",
+      "author": "Khan Academy O'zbek",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "mat_v6",
+      "title": "Kombinatorika asoslari",
+      "author": "Ilm Nuri",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "mat_v7",
+      "title": "To'g'ri chiziq va tekisliklar",
+      "author": "Matematika olami",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "mat_v8",
+      "title": "Protsentlar: A-dan Z-gacha",
+      "author": "Oson Matematika",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "mat_v9",
+      "title": "Vektorlar va ular ustida amallar",
+      "author": "Bilim Akademiya",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "mat_v10",
+      "title": "Ildizlar va darajalar",
+      "author": "Registon TV",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    }
+  ]
+}

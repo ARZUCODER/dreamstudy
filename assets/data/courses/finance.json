@@ -1,0 +1,194 @@
+{
+  "lessons": [
+    {
+      "id": "fin_1",
+      "title": "1-dars: Moliyaviy Savodxonlik asoslari",
+      "description": "Aktivlar va Passivlar (Daromad va Xarajat) tushunchasi.",
+      "theory": "### Moliyaviy savodxonlik\nBu insonning pul topish, uni saqlash, ko'paytirish va to'g'ri boshqarish qobiliyatidir.\n\n**Aktiv va Passiv:**\n- **Aktiv:** Cho'ntagingizga pul keltiradigan (qadrini yo'qotmaydigan) narsalar (ijaraga berilgan uy, omonat, aksiyalar, foydali bilim).\n- **Passiv:** Cho'ntagingizdan pul olib ketadigan narsalar (qimmat telefon, benzin yeydigan mashina, kreditlar).\n\nBoylik siri: Olingan maoshga darhol passivlar olmasdan, uni Aktivlarga aylantirishdir.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fin_1_q1", "text": "Cho'ntagingizga muntazam pul olib keladigan mol-mulk nima deb ataladi?", "options": ["Xarajat", "Passiv", "Aktiv", "Zarar"], "correctAnswerIndex": 2 },
+        { "id": "fin_1_q2", "text": "Moliyaviy savodxonlikning asosiy maqsadi nima?", "options": ["Katta kreditlar olish", "Pulni to'g'ri boshqarish, saqlash va ko'paytirish", "Faqat pul tejab qashshoq yashash", "Hamma pulni bankka berish"], "correctAnswerIndex": 1 },
+        { "id": "fin_1_q3", "text": "Passivga to'g'ri misol ko'rsatilgan qatorni toping.", "options": ["Aksiyalar", "Ijaraga berilgan do'kon", "Bankdagi omonat", "Siz minadigan, benzin va ta'mir talab mashina"], "correctAnswerIndex": 3 },
+        { "id": "fin_1_q4", "text": "Boy odamlarning moliyaviy odati asosan qanday bo'ladi?", "options": ["Pul topishi bilan qimmat kiyim oladi", "Daromadini avvalo Aktivlar sotib olishga sarflaydi", "Barcha pulni qarzga tarqatadi", "Uyda sandiqda saqlaydi"], "correctAnswerIndex": 1 },
+        { "id": "fin_1_q5", "text": "Qaysi biri Aktiv hisoblanadi?", "options": ["Yangi olingan iPhone kreditga", "Foyda keltiruvchi biznesga tikilgan sarmoya", "Qarz", "Shaxsiy xarajatlar"], "correctAnswerIndex": 1 },
+        { "id": "fin_1_q6", "text": "Pulni o'z ustingizda ishlashga, yangi til yoki kasb o'rganishga sarflash moliyaviy tilda nima hisoblanadi?", "options": ["O'zini oqlamaydigan xarajat", "Inson kapitaliga (Aktivga) investitsiya", "Passiv", "Zarar"], "correctAnswerIndex": 1 },
+        { "id": "fin_1_q7", "text": "Agar mashina taksi xizmati uchun olingan bo'lsa va u sizga oylik foyda keltirsa, bu nima?", "options": ["Passiv", "Zarar", "Aktiv", "Inflyatsiya"], "correctAnswerIndex": 2 },
+        { "id": "fin_1_q8", "text": "Qashshoqlik odati nimadan iborat?", "options": ["Oylik maoshga faqat passivlar va ko'ngilochar xarajatlar qilish", "Pulni tejash", "Aksiyalar olish", "Omonat ochish"], "correctAnswerIndex": 0 },
+        { "id": "fin_1_q9", "text": "Daromad va xarajatlar ro'yxatini yuritish nima deb ataladi?", "options": ["Shifrlash", "Shaxsiy byudjet yuritish", "Zaxiralash", "Buxgalterlik qarz"], "correctAnswerIndex": 1 },
+        { "id": "fin_1_q10", "text": "'Mening uyim eng katta aktivim' degan fikr qachon xato bo'lishi mumkin?", "options": ["Agar siz o'zingiz yashasangiz va u faqat xarajat (kommunal, ta'mir) talab qilsa", "Agar uni ijaraga bersangiz", "Agar u oyiga qimmatga sotsangiz", "Hech qachon xato bo'lmaydi"], "correctAnswerIndex": 0 }
+      ]
+    },
+    {
+      "id": "fin_2",
+      "title": "2-dars: 50/30/20 Byudjet qoidasi",
+      "description": "Olingan oylik maoshni to'g'ri taqsimlash.",
+      "theory": "### 50/30/20 Qoidasi\nMoliyaviy barqarorlik uchun oylik daromadni quyidagicha taqsimlash tavsiya etiladi:\n\n- **50% — Ehtiyojlar uchun:** Oziq-ovqat, ijara to'lovi, kommunal xizmatlar, yo'l haqi.\n- **30% — Xohishlar uchun:** Ko'ngilochar joylar, kiyim-kechak, restoran va sayohat.\n- **20% — Jamg'arma va Investitsiya:** Omonatga qo'yish, qarzlarni tezroq yopish yoki biznesga tikish uchun olib qo'yiladigan qism.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fin_2_q1", "text": "50/30/20 qoidasidagi 20% daromad nimaga yo'naltirilishi kerak?", "options": ["Kundalik oziq-ovqatga", "Jamg'arma va investitsiyalarga", "Kiyim-kechak va restoranga", "Soliqlarga"], "correctAnswerIndex": 1 },
+        { "id": "fin_2_q2", "text": "Daromadning 50% miqdori qoidaga ko'ra nimalarga sarflanishi kerak?", "options": ["Sayohatchilarga", "Asosiy va majburiy ehtiyojlarga (oziq-ovqat, kommunal, ijara)", "Investitsiya fondlariga", "Faqat kiyimlarga"], "correctAnswerIndex": 1 },
+        { "id": "fin_2_q3", "text": "50/30/20 qoidasidagi 30% nimani anglatadi?", "options": ["Xohishlar va ko'ngilochar xarajatlarni", "Soliqlarni", "Qarzni yopishni", "Aktivlarni"], "correctAnswerIndex": 0 },
+        { "id": "fin_2_q4", "text": "Agar inson 10 million so'm oylik olsa, qoidaga ko'ra uning xohishlariga qancha pul ajratilishi mumkin?", "options": ["5 million", "3 million", "2 million", "10 million"], "correctAnswerIndex": 1 },
+        { "id": "fin_2_q5", "text": "Qaysi biri 'Ehtiyoj' (Needs) ro'yxatiga kirmaydi?", "options": ["Ijara puli", "Kundalik non va choy", "Eng so'nggi rusumdagi telefon", "Uyning gaz va chiroq to'lovi"], "correctAnswerIndex": 2 },
+        { "id": "fin_2_q6", "text": "Jamg'arma (Savings) nima uchun kerak?", "options": ["Pulni qadrsizlantirish uchun", "Kelajakdagi maqsadlar va kutilmagan vaziyatlar xavfsizligi uchun", "Banklarga yordam berish uchun", "Kiyim olish uchun"], "correctAnswerIndex": 1 },
+        { "id": "fin_2_q7", "text": "Nima uchun maosh olingan zahoti birinchi bo'lib jamg'armani olib qo'yish ('O'zingga to'la' qoidasi) tavsiya etiladi?", "options": ["Pul ortib qolmasligi uchun", "Chunki hamma xarajatlarni qilib bo'lgach, jamg'armaga pul ortmay qolish ehtimoli juda katta", "Chunki banklar shuni xohlaydi", "Soliq to'lamaslik uchun"], "correctAnswerIndex": 1 },
+        { "id": "fin_2_q8", "text": "Byudjet qoidasiga to'g'ri amal qilish qanday natija beradi?", "options": ["Odamni qarzga botiradi", "Moliyaviy erkinlik va tartibni ta'minlaydi", "Do'stlar orasida obro'ni to'kadi", "Ishni yo'qotishga olib keladi"], "correctAnswerIndex": 1 },
+        { "id": "fin_2_q9", "text": "Restoran va kafelarga borish byudjetning qaysi qismiga kiradi?", "options": ["Majburiy ehtiyojlar (50%)", "Xohishlar (30%)", "Investitsiya (20%)", "Soliqlar"], "correctAnswerIndex": 1 },
+        { "id": "fin_2_q10", "text": "Agar daromadingiz kam bo'lsa va 50% majburiy ehtiyojlarga yetmasa, nima qilish eng to'g'ri hisoblanadi?", "options": ["Xohishlarni (30%) qisqartirib ehtiyojlarga yo'naltirish yoki daromadni oshirish ustida ishlash", "Qarzga botish", "Jamg'arma qilishni butunlay to'xtatish", "Ovqat yemay qo'yish"], "correctAnswerIndex": 0 }
+      ]
+    },
+    {
+      "id": "fin_3",
+      "title": "3-dars: Yaxshi qarz va Yomon qarz",
+      "description": "Kreditlarning qanday turlari mavjud?",
+      "theory": "### Yomon qarz\nQiymati tushib boradigan va sizga daromad keltirmaydigan narsalar uchun olingan qarz. Masalan: Yangi chiqqan iPhone uchun iste'mol krediti olish. Bu qarz sizni tobora qashshoqlashtiradi.\n\n### Yaxshi qarz\nKelajakda qarzning foizidan ko'ra ko'proq daromad keltiradigan narsalar uchun olingan qarz. Masalan: Ta'lim uchun kredit olish, ijaraga berish uchun kvartira yoki taksi uchun mashina kreditga olish.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fin_3_q1", "text": "Qaysi biri 'Yaxshi qarz' ga misol bo'lishi mumkin?", "options": ["To'yxona uchun olingan qarz", "Yangi modeldagi telefon uchun kredit", "Daromadli biznes boshlash uchun olingan kredit", "Qimmatbaho kiyim olish uchun qarz"], "correctAnswerIndex": 2 },
+        { "id": "fin_3_q2", "text": "Yomon qarzning asosiy xususiyati nima?", "options": ["Foizi kamligi", "Qiymati vaqt o'tishi bilan tushib boruvchi va daromad keltirmaydigan narsaga olinishi", "Davlatcha kafolatlanganligi", "Boyitishi"], "correctAnswerIndex": 1 },
+        { "id": "fin_3_q3", "text": "Ipoteka (Uy) krediti qachon yaxshi qarz hisoblanishi mumkin?", "options": ["Agar uy narxi o'sib borsa va uni ijaraga berib, ipoteka foizidan ko'p daromad topsangiz", "Agar uy juda qimmat bo'lsa", "Agar uyni remont qilsangiz", "Ipoteka doim yomon qarz"], "correctAnswerIndex": 0 },
+        { "id": "fin_3_q4", "text": "Nega to'y-hashamlar uchun kredit olish moliya mutaxassislari tomonidan yomon qarz deyiladi?", "options": ["Chunki to'ylar zerikarli", "Chunki bu xarajat sizga kelajakda pul (aktiv) qaytarib bermaydi va budjetingizni teshib qo'yadi", "Chunki banklar kredit bermaydi", "Chunki to'y arzon tushadi"], "correctAnswerIndex": 1 },
+        { "id": "fin_3_q5", "text": "Ta'lim uchun olingan qarz (Student loan) nima uchun asosan yaxshi qarz deyiladi?", "options": ["O'qish oson bo'lgani uchun", "Olingan bilim va kasb kelajakda shu qarzni ortig'i bilan qoplaydigan daromad keltirishi kutilgani uchun", "Diplom ko'rinishi uchun", "Universitetlar qarz tarqatgani uchun"], "correctAnswerIndex": 1 },
+        { "id": "fin_3_q6", "text": "Kredit karta (Credit Card) dan noto'g'ri foydalanish oqibati nima?", "options": ["Yuqori foizlar ustiga minib, insonni 'qarz qopqoniga' (debt trap) tushirishi", "Sog'liqni yaxshilashi", "Doim foyda keltirishi", "Oylikni oshirishi"], "correctAnswerIndex": 0 },
+        { "id": "fin_3_q7", "text": "Siz qarzga mashina oldingiz va u mashinada faqat uy-ishga qatnaysiz. Bu qanday qarz?", "options": ["Yaxshi qarz", "Yomon qarz (Mashina qadri tushadi va benzin/remont xarajati bor)", "Passiv daromad", "Investitsiya"], "correctAnswerIndex": 1 },
+        { "id": "fin_3_q8", "text": "Pulingiz yetmaydigan hashamatli buyumni muddatli to'lovga olish sizni kimga aylantiradi?", "options": ["Tadbirkorga", "Xarajatini daromadiga qarab qilmaydigan va qarzga qaram insonga", "Moliyaviy mustaqil insonga", "Aktivlar egasiga"], "correctAnswerIndex": 1 },
+        { "id": "fin_3_q9", "text": "Yaxshi qarzni qanday aniqlash mumkin?", "options": ["Bank uni taklif qilgani bilan", "Sotib olingan narsa qarzning bank foizidan ko'ra balandroq foizda foyda keltirsa", "Faqat pasport bilan berilsa", "Chet el valyutasida bo'lsa"], "correctAnswerIndex": 1 },
+        { "id": "fin_3_q10", "text": "Bir qarzni yopish uchun boshqa joydan foizli qarz olish qanday oqibatga olib keladi?", "options": ["Boyib ketishga", "Muammoni tez hal qiladi", "Moliyaviy jarlikka (qarz qor ko'chkisiga) olib keladi", "Aktivni oshiradi"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "fin_4",
+      "title": "4-dars: Favqulodda Fond",
+      "description": "Kutilmagan vaziyatlar uchun \"Xavfsizlik yostig'i\".",
+      "theory": "### Emergency Fund (Favqulodda fond)\nHar bir inson kutilmaganda kasal bo'lib qolishi yoki ishdan bo'shab ketishi mumkin. Shunday paytda birovdan qarz so'ramaslik uchun 'xavfsizlik yostig'i' kerak.\n\n**Qancha bo'lishi kerak?**\nSizning oylik majburiy xarajatlaringiz (oziq-ovqat, ijara, transport) ning kamida **3 oydan 6 oygacha** bo'lgan qismiga teng pul naqd yoki tez yechib olinadigan bank kartasida turishi kerak.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fin_4_q1", "text": "Favqulodda fond o'rtacha necha oylik xarajatingizni qoplashi tavsiya etiladi?", "options": ["1-2 hafta", "1-2 yil", "3 oydan 6 oygacha", "1 oylik maosh miqdorida"], "correctAnswerIndex": 2 },
+        { "id": "fin_4_q2", "text": "Favqulodda fond (Xavfsizlik yostig'i) qanday maqsadda ishlatiladi?", "options": ["Yangi mashina sotib olish uchun", "Sayohatcha borish uchun", "Kutilmagan kasallik, ish yo'qotish kabi og'ir holatlarda jon saqlash uchun", "Do'stlarga qarz berish uchun"], "correctAnswerIndex": 2 },
+        { "id": "fin_4_q3", "text": "Favqulodda fonddagi pullar qayerda saqlangani ma'qul?", "options": ["Ertaga sotsa bo'lmaydigan ko'chmas mulkda", "Tez va xarajatlarsiz yechib olish mumkin bo'lgan likvid holatda (masalan, bank kartasi yoki naqd)", "Kriptovalyutada", "Boshqa davlatda"], "correctAnswerIndex": 1 },
+        { "id": "fin_4_q4", "text": "Agar oylik majburiy xarajatingiz 3 million so'm bo'lsa, xavfsizlik yostig'ingiz kamida qancha bo'lishi kerak?", "options": ["3 million so'm", "6 million so'm", "9 million so'm (3 oylik)", "100 million so'm"], "correctAnswerIndex": 2 },
+        { "id": "fin_4_q5", "text": "Nima uchun Favqulodda fondni aksiyalarga (birjaga) tikib qo'yish xavfli?", "options": ["Chunki aksiyalar narxi pulingiz zudlik bilan kerak bo'lganda tushib ketgan bo'lishi mumkin", "Chunki aksiyalar ko'paymaydi", "Chunki birja yopilib qoladi", "Chunki bu qonunga xilof"], "correctAnswerIndex": 0 },
+        { "id": "fin_4_q6", "text": "Favqulodda fonddan qaysi holatda pul olish to'g'ri?", "options": ["Uyga yangi televizor kerak bo'lsa", "Tishingiz og'rib, shoshilinch davolanish talab etilsa", "Kiyimlar chegirmada bo'lsa", "Telefonga yangi model chiqsa"], "correctAnswerIndex": 1 },
+        { "id": "fin_4_q7", "text": "Xavfsizlik yostig'i inson psixologiyasiga qanday ta'sir qiladi?", "options": ["Xotirjamlik beradi va pul qidirib stressga tushishdan saqlaydi", "Qo'rquv paydo qiladi", "Kambag'allashtiradi", "Uxlashga qo'ymaydi"], "correctAnswerIndex": 0 },
+        { "id": "fin_4_q8", "text": "Agar favqulodda fondingizdan pul ishlatsangiz, keyingi qadamingiz nima bo'lishi kerak?", "options": ["Uni unutish", "Qarz olish", "Oylik daromaddan yana asta-sekin uni to'ldirib, asliga qaytarish", "Barcha qolgan pulni ham ishlatib yuborish"], "correctAnswerIndex": 2 },
+        { "id": "fin_4_q9", "text": "Investitsiya qilishdan oldin birinchi bo'lib qaysi fondni shakllantirish shart?", "options": ["Sayohat fondini", "Favqulodda vaziyatlar fondini", "Kino fondini", "To'y fondini"], "correctAnswerIndex": 1 },
+        { "id": "fin_4_q10", "text": "Xavfsizlik yostig'i 'maosh' miqdorida emas, aynan 'xarajat' miqdorida hisoblanishiga sabab nima?", "options": ["Chunki odam ishini yo'qotsa ham, yashash uchun xarajat qilishda davom etadi", "Chunki maosh hisoblash qiyin", "Chunki xarajatlar doim oshadi", "Chunki davlat shuni so'raydi"], "correctAnswerIndex": 0 }
+      ]
+    },
+    {
+      "id": "fin_5",
+      "title": "5-dars: Inflyatsiya",
+      "description": "Pulingiz nega qadrini yo'qotmoqda?",
+      "theory": "### Inflyatsiya nima?\nBu vaqt o'tishi bilan tovar va xizmatlar narxining oshishi va pulning xarid qobiliyati (qadri) tushishidir.\n\nTasavvur qiling, o'tgan yili 100 ming so'mga 10 kg go'sht olgan bo'lsangiz, bu yili shu pulga faqat 8 kg go'sht keladi. Bu inflyatsiya ta'siridir.\nShuning uchun pulni oddiy sandiqda (yoki yostiq ostida) saqlash - uning qadrini yo'qotishiga olib keladi. Pul inflyatsiyadan yuqori foizda ko'payadigan joyda (investitsiyada) turishi kerak.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fin_5_q1", "text": "Vaqt o'tishi bilan tovarlar narxining oshishi va pul qadrining tushishi nima deyiladi?", "options": ["Devalvatsiya", "Depressiya", "Investitsiya", "Inflyatsiya"], "correctAnswerIndex": 3 },
+        { "id": "fin_5_q2", "text": "Agar pulni yillar davomida uyda naqd holatda sandiqda saqlasangiz nima bo'ladi?", "options": ["Ko'payadi", "Inflyatsiya ta'sirida xarid qobiliyati (qadri) pasayadi", "Banklar mukofot beradi", "Hech narsa o'zgarmaydi"], "correctAnswerIndex": 1 },
+        { "id": "fin_5_q3", "text": "O'tgan yili 1000 so'm turgan non bu yili 1200 so'm bo'lsa, bu nima?", "options": ["Investitsiya", "Aktivning o'sishi", "Inflyatsiya oqibati", "Qarz"], "correctAnswerIndex": 2 },
+        { "id": "fin_5_q4", "text": "Pulni inflyatsiyadan himoya qilishning eng yaxshi usuli nima?", "options": ["Yostiq tagida saqlash", "Tezroq hammasini sarflab yuborish", "Pulni inflyatsiya darajasidan yuqori foyda keltiruvchi joylarga (bank omonatlari, biznes, mulk) investitsiya qilish", "Boshqa davlatga ko'chib ketish"], "correctAnswerIndex": 2 },
+        { "id": "fin_5_q5", "text": "Davlat tomonidan haddan tashqari ko'p pul bosib chiqarilishi odatda nimaga olib keladi?", "options": ["Boylikka", "Giyperinflyatsiyaga (pulning juda tez qadrsizlanishi)", "Narxlarning arzonlashishiga", "Eksportning to'xtashiga"], "correctAnswerIndex": 1 },
+        { "id": "fin_5_q6", "text": "Inflyatsiyaning aksi, ya'ni narxlarning doimiy ravishda pasayib borishi nima ataladi?", "options": ["Deflyatsiya", "Devalvatsiya", "Rivojlanish", "Evolyutsiya"], "correctAnswerIndex": 0 },
+        { "id": "fin_5_q7", "text": "Agar yillik inflyatsiya 10% bo'lsa, va bank omonati 15% foyda bersa, sizning real foydangiz necha foiz bo'ladi?", "options": ["25%", "15%", "5%", "0%"], "correctAnswerIndex": 2 },
+        { "id": "fin_5_q8", "text": "Oylik maoshingiz miqdori o'zgarmasdan tursa, lekin inflyatsiya bo'lsa, sizning turmush darajangiz qanday o'zgaradi?", "options": ["Yaxshilanadi", "O'zgarmaydi", "Pasayadi, chunki shu maoshga kamroq narsa sotib olasiz", "Boyiysiz"], "correctAnswerIndex": 2 },
+        { "id": "fin_5_q9", "text": "Pulning sotib olish qobiliyati (Purchasing power) nima?", "options": ["Bir birlik pul evaziga olinishi mumkin bo'lgan tovar yoki xizmat hajmi", "Bankdagi qarz", "Davlat solig'i", "Internet tezligi"], "correctAnswerIndex": 0 },
+        { "id": "fin_5_q10", "text": "Oltin tarixan nima sababdan mashhur sarmoya hisoblanadi?", "options": ["Rangi chiroyli bo'lgani uchun", "Inflyatsiyadan yaxshi himoya bo'lgani va qadrini uzoq vaqt saqlagani uchun", "Juda yengil bo'lgani uchun", "Davlatcha tekin berilgani uchun"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "fin_6",
+      "title": "6-dars: Investitsiya va Aksiyalar",
+      "description": "Pullar siz uchun ishlashini ta'minlash.",
+      "theory": "### Investitsiya nima?\nKelajakda foyda olish maqsadida pul yoki kapitalni biron bir sohaga (yoki qimmatli qog'ozga) kiritish.\n\n### Aksiya (Share)\nKatta kompaniyalarning (Apple, Tesla, UzAuto) egalik huquqining bir bo'lagi. Siz aksiya sotib olganingizda, shu kompaniyaning kichik hamkori bo'lasiz. Agar kompaniya rivojlanib, foyda qilsa, sizning aksiyangiz narxi ham oshadi va dividend (foydadan ulush) olasiz.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fin_6_q1", "text": "Kompaniyaning egalik huquqini beruvchi qimmatli qog'oz nima deb ataladi?", "options": ["Veksel", "Aksiya", "Chek", "Obligatsiya"], "correctAnswerIndex": 1 },
+        { "id": "fin_6_q2", "text": "Investitsiya qilishdan asosiy maqsad nima?", "options": ["Pulni hammaga ko'rsatish", "Pullar yordamida qo'shimcha daromad topish (pullar siz uchun ishlashi)", "Pulni yo'qotish", "Davlatga qarz berish"], "correctAnswerIndex": 1 },
+        { "id": "fin_6_q3", "text": "Agar siz sotib olgan aksiyalar kompaniyasi yil yakunida sof foyda ko'rsa, aksiyadorlarga bo'lib beriladigan foyda ulushi nima ataladi?", "options": ["Soliq", "Arenda", "Dividend", "Depozit"], "correctAnswerIndex": 2 },
+        { "id": "fin_6_q4", "text": "Obligatsiya (Bond) aksiya (Share) dan nimasi bilan farq qiladi?", "options": ["Farqi yo'q", "Obligatsiya bu qarz qog'ozi (siz kompaniyaga yoki davlatga foiz evaziga qarz berasiz), aksiya esa egalik huquqi", "Aksiya xavfsizroq", "Obligatsiya faqat tilla uchun ishlatiladi"], "correctAnswerIndex": 1 },
+        { "id": "fin_6_q5", "text": "Birja (Stock Exchange) nima vazifani bajaradi?", "options": ["Kiyim sotadi", "Aksiyalar va qimmatli qog'ozlar oldi-sotdisi bo'ladigan rasmiy bozor", "Faqat valyuta almashtiradi", "Oziq-ovqat yetkazadi"], "correctAnswerIndex": 1 },
+        { "id": "fin_6_q6", "text": "Nima uchun aksiyalar narxi har kuni o'zgarib turadi?", "options": ["Talab va taklif, kompaniyaning yangiliklari va jahon bozoridagi holatga ko'ra", "Birja xodimlari zerikkandan almashtiradi", "Internet tezligiga qarab", "Soliqlarga qarab"], "correctAnswerIndex": 0 },
+        { "id": "fin_6_q7", "text": "Agar kompaniya bankrot bo'lsa, aksiyador qanday xavfga duch keladi?", "options": ["Kompaniyani sotib oladi", "Aksiya uchun kiritgan pulini butunlay yo'qotishi mumkin (Risk)", "Hech narsa bo'lmaydi, bank qaytaradi", "Daromadi oshadi"], "correctAnswerIndex": 1 },
+        { "id": "fin_6_q8", "text": "Broker kim?", "options": ["Faqat qarz beruvchi tashkilot", "Bozordagi xaridor va sotuvchi (birja va investor) o'rtasidagi rasmiy vositachi", "Aksiyalarni bosib chiqaruvchi xodim", "Politsiyachi"], "correctAnswerIndex": 1 },
+        { "id": "fin_6_q9", "text": "Portfolio (Portfel) investitsiya olamida nimani anglatadi?", "options": ["Maktab sumkasi", "Investor egalik qiladigan barcha aktivlar (aksiyalar, obligatsiyalar, mulk) jamlanmasi", "Faqat bitta kompaniya aksiyasi", "Bank hisobraqami"], "correctAnswerIndex": 1 },
+        { "id": "fin_6_q10", "text": "Uzoq muddatli investitsiya (Long-term investing) nima uchun mashhur?", "options": ["Har kuni kompyuterga qarab o'tirish kerakligi uchun", "Qisqa muddatli tebranishlarga qaramay, tarixan iqtisodiyot va yaxshi kompaniyalar o'sib borgani uchun", "Chunki uni sotish mumkin emas", "Faqat boylar qila olgani uchun"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "fin_7",
+      "title": "7-dars: Murakkab Foiz",
+      "description": "Albert Eynshteyn: 'Dunyodagi 8-mo'jiza'.",
+      "theory": "### Murakkab foiz (Compound Interest)\nMurakkab foizda nafaqat kiritgan asosiy pulingiz, balki avvalgi yillarda qo'shilgan foiz foydalari ham foiz keltirishni boshlaydi. Bu pulning vaqt o'tishi bilan qor ko'chkisi kabi ulkanlashishini ta'minlaydi.\n\nMasalan: 1,000,000 so'm pulingiz 10% yillik foyda keltirsa, 1-yili 1,100,000 bo'ladi. 2-yili 1,000,000 dan emas, balki 1,100,000 dan 10% foyda hisoblanadi. Vaqt – investitsiyadagi eng katta quroldir.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fin_7_q1", "text": "Foydaning ustiga yana foyda hisoblanib, kapitalning qor ko'chkisi kabi o'sishi qaysi moliyaviy tushunchaga mos keladi?", "options": ["Oddiy foiz", "Inflyatsiya", "Murakkab foiz (Compound interest)", "Diversifikatsiya"], "correctAnswerIndex": 2 },
+        { "id": "fin_7_q2", "text": "Oddiy foiz va Murakkab foizning farqi nimada?", "options": ["Farqi yo'q", "Oddiy foiz faqat asosiy summaga hisoblanadi, murakkab foiz esa asosiy summa va olingan foydalarga ham qo'shib hisoblanadi", "Murakkab foiz doim kam daromad keltiradi", "Oddiy foiz inflyatsiya demakdir"], "correctAnswerIndex": 1 },
+        { "id": "fin_7_q3", "text": "Murakkab foizning eng yaqin do'sti (asosiy kuchi) nima?", "options": ["Katta xarajatlar", "Qisqa vaqt", "Uzoq Vaqt (Time)", "Bank direktori"], "correctAnswerIndex": 2 },
+        { "id": "fin_7_q4", "text": "Albert Eynshteyn 'Dunyodagi 8-mo'jiza' deb nimani atagan deyiladi?", "options": ["Oltinni", "Murakkab foizni", "Elektrni", "Internetni"], "correctAnswerIndex": 1 },
+        { "id": "fin_7_q5", "text": "Agar 100$ pulingiz yillik 10% murakkab foiz bilan turgan bo'lsa, 2-yilning oxirida jami qancha pulingiz bo'ladi?", "options": ["110$", "120$", "121$", "130$"], "correctAnswerIndex": 2 },
+        { "id": "fin_7_q6", "text": "Erta yoshdan investitsiya qilishning afzalligi nimada?", "options": ["Yoshlar ko'p pul topadi", "Murakkab foiz ko'proq yillar davomida ishlashi uchun vaqt katta bo'ladi", "Banklar yoshlarga ko'p foiz beradi", "Foydasi yo'q"], "correctAnswerIndex": 1 },
+        { "id": "fin_7_q7", "text": "Investitsiyadan tushgan daromadni yechib olib ishlatib yuborish qanday oqibatga olib keladi?", "options": ["Tezroq boyishga", "Murakkab foiz zanjirini uzib qo'yishga (qor ko'chkisi to'xtaydi)", "Kapitalning tez o'sishiga", "Inflyatsiyani to'xtatishga"], "correctAnswerIndex": 1 },
+        { "id": "fin_7_q8", "text": "72-qoidasi (Rule of 72) nima uchun ishlatiladi?", "options": ["Soliqni hisoblash uchun", "Pul qancha vaqtda ikki barobar ko'payishini taxminiy hisoblash uchun (72 / yillik foiz = yillar)", "Oylikni hisoblash uchun", "Qarz muddatini topish uchun"], "correctAnswerIndex": 1 },
+        { "id": "fin_7_q9", "text": "Agar yillik daromad foizi 8% bo'lsa, 72-qoidasiga ko'ra pul necha yilda 2 barobar bo'ladi?", "options": ["7 yilda", "8 yilda", "9 yilda (72/8)", "10 yilda"], "correctAnswerIndex": 2 },
+        { "id": "fin_7_q10", "text": "Murakkab foiz yomon qarz (masalan, kredit karta qarzlari) uchun ishlaganda qanday oqibat olib keladi?", "options": ["Qarz tez yopiladi", "Bankka zarar bo'ladi", "Qarz miqdori xuddi shunday juda tez va yomon tarzda o'sib, insonni qashshoqlashtiradi", "Hech qanday o'zgarish bo'lmaydi"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "fin_8",
+      "title": "8-dars: Diversifikatsiya",
+      "description": "Tuxumlarni bitta savatga solmaslik siri.",
+      "theory": "### Diversifikatsiya nima?\nBu xatarlarni (risklarni) kamaytirish maqsadida investitsiyalarni turli xil aktivlarga (oltin, ko'chmas mulk, IT kompaniyalar, tibbiyot sohalari) bo'lib tashlashdir.\n\n\"Barcha tuxumlarni bitta savatga solmang!\" Agar bir sohaga inqiroz kelsa, boshqa sohaga tikilgan pullaringiz sizni qutqarib qoladi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fin_8_q1", "text": "Risklarni kamaytirish maqsadida pulni turli xil sohalarga bo'lib sarmoya qilish nima deb ataladi?", "options": ["Inflyatsiya", "Diversifikatsiya", "Kapitalizatsiya", "Akkumulyatsiya"], "correctAnswerIndex": 1 },
+        { "id": "fin_8_q2", "text": "'Barcha tuxumlarni bitta savatga solmang' maqoli moliya olamida nimani bildiradi?", "options": ["Qishloq xo'jaligiga sarmoya kiritishni", "Faqat bitta kompaniya yoki sohaga hamma pulni tikish xavfliligini", "Doim qarz olishni", "Pullarni sandiqda saqlashni"], "correctAnswerIndex": 1 },
+        { "id": "fin_8_q3", "text": "Agar investor o'z pulini faqat restoranlar tarmog'i aksiyalariga tiksa qanday xavf tug'iladi?", "options": ["U tezda boyib ketadi", "Agar karantin yoki oziq-ovqat inqirozi bo'lsa, u butunlay kasodga uchrashi mumkin", "Soliqlar bekor qilinadi", "Restoranlar ishlamay qoladi"], "correctAnswerIndex": 1 },
+        { "id": "fin_8_q4", "text": "Qaysi portfel ko'proq diversifikatsiya qilingan hisoblanadi?", "options": ["Faqat 10 ta IT kompaniya aksiyasi", "Oltin, Ko'chmas mulk, IT va Tibbiyot sohalaridagi aksiyalar", "Faqat bir dona bank aksiyasi", "Faqat Bitcoin kriptovalyutasi"], "correctAnswerIndex": 1 },
+        { "id": "fin_8_q5", "text": "Diversifikatsiyaning asosiy maqsadi daromadni ko'paytirishmi?", "options": ["Ha, eng katta maqsad shu", "Yo'q, asosiy maqsad kutilmagan yo'qotishlar (risklarni) kamaytirish va barqarorlikni ushlash", "Ha, daromadni 10 barobar oshiradi", "Yo'q, soliqdan qochish"], "correctAnswerIndex": 1 },
+        { "id": "fin_8_q6", "text": "Indeks fondlari (masalan, S&P 500) nima uchun mashhur?", "options": ["Chunki ular juda arzon", "Chunki bitta indeksni olish orqali bir vaqtning o'zida 500 ta eng katta kompaniyaga diversifikatsiya qilingan holda sarmoya kiritasiz", "Chunki ular qarz beradi", "Chunki davlat majbur qiladi"], "correctAnswerIndex": 1 },
+        { "id": "fin_8_q7", "text": "Aksiyalar narxi tushib ketganda odatda qaysi aktiv narxi xavfsiz bandargoh sifatida ko'tarilish tendensiyasiga ega?", "options": ["Yangi telefonlar", "Oltin", "Eski mashinalar", "Oziq-ovqat"], "correctAnswerIndex": 1 },
+        { "id": "fin_8_q8", "text": "Vaqt bo'yicha diversifikatsiya nima?", "options": ["Barcha pulni bir kunda bitta narxda emas, balki oyma-oy yoki yilma-yil qismlarga bo'lib investitsiya qilib borish", "Soat sotib olish", "Vaqtni boy berish", "Faqat ertalab aksiya olish"], "correctAnswerIndex": 0 },
+        { "id": "fin_8_q9", "text": "Nega butun pulingizni o'zingiz ishlaydigan kompaniya aksiyalariga kiritish tavsiya etilmaydi?", "options": ["Soliq ko'p bo'ladi", "Chunki kompaniya bankrot bo'lsa, siz ham ishsiz qolasiz, ham sarmoyasiz (ikkita katta zarba)", "Boshlig'ingiz xafa bo'ladi", "Bu qonunbuzarlik"], "correctAnswerIndex": 1 },
+        { "id": "fin_8_q10", "text": "Geografik diversifikatsiya qanday amalga oshiriladi?", "options": ["Faqat o'z shahringizdagi mulkni olish", "Turli qit'a yoki davlatlarning (AQSh, Yevropa, Osiyo) aktivlariga pul tikish", "Sayohatcha ko'p borish", "Boshqa davlat valyutasini yoqish"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "fin_9",
+      "title": "9-dars: Tadbirkorlik Asoslari",
+      "description": "O'z biznesingizni boshlash qoidalari.",
+      "theory": "### Biznesni nima qutqaradi?\nKo'pchilik biznes boshlash uchun ajoyib g'oya va katta pul yetarli deb o'ylaydi. Aslida esa:\n1. **Muammoni hal qilish:** Sizning maxsulotingiz yoki xizmatingiz odamlarning qanday muammosini hal qiladi? Odamlar o'z muammolari yechimi uchungina pul to'laydilar.\n2. **Maqsadli auditoriya (Target Audience):** Maxsulotingiz hammaga emas, aniq bir qatlamga (yoshlar, ayollar yoki biznesmenlar) qaratilgan bo'lishi kerak.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fin_9_q1", "text": "Muvaffaqiyatli biznes boshlashning eng muhim sharti nima?", "options": ["Juda katta sarmoya (pul)", "Faqat reklamani kuchaytirish", "Odamlarning aniq bir muammosini hal qilish va unga yechim berish", "Boshqa davlatdan mol olib kelish"], "correctAnswerIndex": 2 },
+        { "id": "fin_9_q2", "text": "Maqsadli auditoriya (Target Audience) degani nima?", "options": ["Kino tomoshabinlari", "Sizning mahsulotingiz asosan qaratilgan va uni sotib olish ehtimoli eng yuqori bo'lgan mijozlar qatlami", "Bank xodimlari", "Davlat soliqchilari"], "correctAnswerIndex": 1 },
+        { "id": "fin_9_q3", "text": "'Barchaga sotishga urinish - bu ...'", "options": ["Eng to'g'ri yo'l", "Katta daromad olib keladi", "Hech kimga sotolmaslik bilan barobar (target yo'qligi sababli)", "Marketing yutug'i"], "correctAnswerIndex": 2 },
+        { "id": "fin_9_q4", "text": "Start-up (Startap) nima?", "options": ["Eski avtomobil turi", "Innavatsion g'oya asosida yaratilgan, tez o'sish potensialiga ega bo'lgan yangi loyiha (biznes)", "Faqat oziq-ovqat do'koni", "Bankrot bo'lgan korxona"], "correctAnswerIndex": 1 },
+        { "id": "fin_9_q5", "text": "Sof foyda (Net Profit) qanday hisoblanadi?", "options": ["Barcha tushumlar - Barcha xarajatlar va soliqlar", "Faqat soliqlar yig'indisi", "Umumiy tushumning o'zi", "Xodimlar maoshi"], "correctAnswerIndex": 0 },
+        { "id": "fin_9_q6", "text": "Nima uchun biznesda Raqobat (Competition) foydali hisoblanadi?", "options": ["U kompaniyalarni tinch qo'ymaydi", "Mahsulot sifati oshishiga, innovatsiyalarga va narxlar mo'tadillashishiga olib keladi (iste'molchi uchun foyda)", "Soliqlarni bekor qiladi", "Bozorni yo'q qiladi"], "correctAnswerIndex": 1 },
+        { "id": "fin_9_q7", "text": "Marketingning asosiy vazifasi nima?", "options": ["Faqat chiroyli rasmlar qo'yish", "Mahsulot/xizmat haqida mijozga to'g'ri xabar berish va ularda ehtiyoj/xohish uyg'otish", "Soliq to'lash", "Xarajatlarni qisqartirish"], "correctAnswerIndex": 1 },
+        { "id": "fin_9_q8", "text": "Biznes reja (Business Plan) nima uchun yoziladi?", "options": ["Universitetga topshirish uchun", "Biznesning maqsadlari, bozori, xarajatlari va qanday foyda ko'rishi haqida aniq yo'l xaritasi bo'lishi uchun", "Kitob qilib chiqarish uchun", "Shunchaki odat"], "correctAnswerIndex": 1 },
+        { "id": "fin_9_q9", "text": "Cash Flow (Pul oqimi) nega ko'pincha foydadan ham muhimroq hisoblanadi?", "options": ["Chunki bu nom chiroyli", "Qog'ozda foyda ko'rayotgan biznes ham kassada naqd puli qolmasa, ijara va oylik to'lolmay kasodga uchrashi mumkin", "Pul oqimi umuman muhim emas", "Chunki soliqchilar shuni so'raydi"], "correctAnswerIndex": 1 },
+        { "id": "fin_9_q10", "text": "ROA, ROI kabi atamalar nimani anglatadi?", "options": ["Dasturlash tillari", "Investitsiya va aktivlarning qanchalik samarali (qancha foyda) ishlayotganini ko'rsatuvchi ko'rsatkichlar", "Davlat tashkilotlari", "Zararni yashirish yo'llari"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "fin_10",
+      "title": "10-dars: Soliqlar va Buxgalteriya",
+      "description": "Daromadni to'g'ri legallashtirish.",
+      "theory": "### Nega soliq to'laymiz?\nSoliqlar davlatning eng asosiy daromad manbai bo'lib, ular ta'lim, mudofaa, yo'llar qurilishi va nafaqalar uchun ishlatiladi.\n\n### QQS (Qo'shilgan Qiymat Solig'i)\nKo'p davlatlarda, shu jumladan O'zbekistonda ham xaridor magazin yoki xizmat ko'rsatuvchidan tovar olganda, ushbu tovar narxi ichida QQS (NDS) ham bo'ladi (masalan 12%). Bu soliq aslida iste'molchi yonidan to'lanadi, tadbirkor uni shunchaki davlatga o'tkazib beradi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "fin_10_q1", "text": "O'zbekiston Respublikasida QQS (NDS) stavkasi qancha foiz qilib belgilangan?", "options": ["15%", "12%", "20%", "5%"], "correctAnswerIndex": 1 },
+        { "id": "fin_10_q2", "text": "Davlat soliqlarni asosan qanday maqsadlarda ishlatadi?", "options": ["Faqat chet elga jo'natish uchun", "Ta'lim, sog'liqni saqlash, mudofaa va infratuzilmani moliyalashtirish uchun", "Banklarni boyitish uchun", "Keraksiz xarajatlarga"], "correctAnswerIndex": 1 },
+        { "id": "fin_10_q3", "text": "QQS (Qo'shilgan Qiymat Solig'i) ni aslida kim to'laydi?", "options": ["Davlat o'zi", "Oxirgi iste'molchi (xaridor) maxsulot narxi ichida to'laydi", "Faqatgina zavod egasi", "Importyorlar"], "correctAnswerIndex": 1 },
+        { "id": "fin_10_q4", "text": "Daromad solig'i (Income tax) qanday soliq?", "options": ["Faqat uy sotib olganda to'lanadi", "Jismoniy yoki yuridik shaxslarning topgan oylik maoshi yoki foydasidan ushlab qolinadigan soliq", "Faqat jarima", "Sayohat uchun soliq"], "correctAnswerIndex": 1 },
+        { "id": "fin_10_q5", "text": "Buxgalteriyaning asosiy vazifasi nima?", "options": ["Soliqdan qochish yo'llarini topish", "Korxonaning moliyaviy hisobotlari, kirim-chiqimlari va soliqlarni aniq qonuniy yuritish", "Faqat pul sanash", "Reklama qilish"], "correctAnswerIndex": 1 },
+        { "id": "fin_10_q6", "text": "Aktivlar = Passivlar + Kapital. Ushbu formula nima deb ataladi?", "options": ["Fizika qonuni", "Buxgalteriya balansi tenglamasi", "Inflyatsiya formulasi", "Targeting usuli"], "correctAnswerIndex": 1 },
+        { "id": "fin_10_q7", "text": "Nima uchun norasmiy (qora) iqtisodiyot davlat uchun zararli?", "options": ["Odamlar boyib ketgani uchun", "Soliqlar tushmaydi va davlat ta'lim/tibbiyot kabi sohalarga pul ajrata olmaydi", "Hamma puli bankda saqlangani uchun", "Qog'oz ko'p isroflangani uchun"], "correctAnswerIndex": 1 },
+        { "id": "fin_10_q8", "text": "Soliqdan qochish (Tax evasion) qonunda qanday baholanadi?", "options": ["Rag'batlantiriladi", "Aqlli biznes usuli sanaladi", "Qonunbuzarlik (jinoyat) hisoblanadi va jarima/qamoq bilan jazolanadi", "Hech qanday e'tibor berilmaydi"], "correctAnswerIndex": 2 },
+        { "id": "fin_10_q9", "text": "Sof oylik (Net Salary) nima?", "options": ["Barcha soliqlar va ushlanmalar olib qolingandan keyin qo'lingizga tegadigan pul", "Soliq to'lashdan oldingi qog'ozdagi summa (Gross)", "Bonuslar", "Qarzlar"], "correctAnswerIndex": 0 },
+        { "id": "fin_10_q10", "text": "Kassa cheki nima uchun beriladi?", "options": ["Qog'oz isrofi uchun", "Savdo rasmiylashtirilganligi, soliq hisobga olinganligi va iste'molchi huquqi himoyasi uchun", "Faqat mijoz ismini yozish uchun", "Kassirning oyligini hisoblash uchun"], "correctAnswerIndex": 1 }
+      ]
+    }
+  ]
+}

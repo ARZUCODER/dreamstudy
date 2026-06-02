@@ -1,0 +1,219 @@
+{
+  "id": "ot_3",
+  "category_id": "ona_tili",
+  "title": "Majburiy fan: Ona tili (3-variant)",
+  "description": "O'zbekiston oliygohlariga kirish darajasidagi majburiy ona tili savollari. Oson, o'rta va qiyin darajalarga ajratilgan to'plam.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "ot_3_1",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda omonim (shakldosh) so'zlar berilgan?",
+      "options":[
+        "Yoz, tut",
+        "Katta, kichik",
+        "G'am, qayg'u",
+        "Oq, qora"
+      ],
+      "correct_index": 0,
+      "explanation": "Omonimlar yozilishi va aytilishi bir xil, lekin ma'nosi har xil so'zlar. Yoz (fasl, fe'l), tut (daraxt, fe'l) omonimlardir.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_3_2",
+      "category_id": "ona_tili",
+      "question": "Faqat jarangsiz undoshlardan tashkil topgan so'zni toping.",
+      "options":[
+        "Po'st",
+        "Qalam",
+        "Davlat",
+        "Osmon"
+      ],
+      "correct_index": 0,
+      "explanation": "Po'st so'zidagi barcha undoshlar ('p', 's', 't') jarangsizdir.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_3_3",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'z o'zak va so'z yasovchi qo'shimchadan iborat?",
+      "options":[
+        "Bog'bon",
+        "Kitobim",
+        "Bolalar",
+        "Uka"
+      ],
+      "correct_index": 0,
+      "explanation": "Bog'bon so'zida 'bog'' - o'zak, '-bon' - kasb-hunar otini yasovchi qo'shimcha. Qolgan javoblarda tub so'zlar yoki shakl yasovchi qo'shimchalar qatnashgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_3_4",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda antonimlar (zid ma'noli so'zlar) berilgan?",
+      "options":[
+        "Erta - kech",
+        "Baland - yuksak",
+        "Chiroyli - go'zal",
+        "Tez - chaqqon"
+      ],
+      "correct_index": 0,
+      "explanation": "Antonimlar bir-biriga zid ma'noni anglatuvchi so'zlar bo'lib, erta va kech bunga misoldir.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_3_5",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'zda tovush tushishi hodisasi yuz bergan?",
+      "options":[
+        "Shahrim",
+        "Guli",
+        "O'tloq",
+        "Suvchi"
+      ],
+      "correct_index": 0,
+      "explanation": "Shahar so'ziga egalik qo'shimchasi qo'shilganda (shahar + im), o'zakdagi ikkinchi bo'g'in unlisi 'a' tushib qoladi (shahrim).",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_3_6",
+      "category_id": "ona_tili",
+      "question": "Otga bog'lanib, shaxs va narsaning belgisi yoki xususiyatini bildiradigan so'z turkumi qaysi?",
+      "options":[
+        "Sifat",
+        "Fe'l",
+        "Ravish",
+        "Son"
+      ],
+      "correct_index": 0,
+      "explanation": "Sifat narsa va shaxslarning belgisi, rangi, mazasi, shakl-shamoyili kabi xususiyatlarini bildiradi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_3_7",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda qiyosiy darajadagi sifat berilgan?",
+      "options":[
+        "Kichikroq",
+        "Eng chiroyli",
+        "Qip-qizil",
+        "Yaxshigina"
+      ],
+      "correct_index": 0,
+      "explanation": "Sifatning qiyosiy darajasi odatda '-roq' qo'shimchasi orqali yasaladi va bitta belgining boshqasidan ortiq yoki kamligini qiyoslaydi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_3_8",
+      "category_id": "ona_tili",
+      "question": "\"Hamma bugungi darsni diqqat bilan eshitdi.\" Gapdagi \"hamma\" so'zi olmoshning qaysi turiga kiradi?",
+      "options": [
+        "Belgilash olmoshi",
+        "Ko'rsatish olmoshi",
+        "Shaxs olmoshi",
+        "O'zlik olmoshi"
+      ],
+      "correct_index": 0,
+      "explanation": "Hamma, barcha, har kim kabi olmoshlar shaxs yoki narsani umumlashtirib ko'rsatuvchi belgilash olmoshlariga kiradi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_3_9",
+      "category_id": "ona_tili",
+      "question": "Quyidagi gaplardan qaysi birida ega qatnashmagan?",
+      "options":[
+        "Yozda tog'larga dam olishga boramiz.",
+        "Akam o'qishga kirdi.",
+        "Bugun ob-havo juda yaxshi.",
+        "Shamol kuchli esmoqda."
+      ],
+      "correct_index": 0,
+      "explanation": "Birinchi gapda \"boramiz\" kesimi qatnashgan, gapdagi ega (biz) matnda qatnashmagan bo'lsa-da, kesimdan kimligi ma'lum.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_3_10",
+      "category_id": "ona_tili",
+      "question": "Qaysi bog'lovchi ergashgan qo'shma gaplarni bog'lash vazifasini bajaradi?",
+      "options": [
+        "Chunki",
+        "Va",
+        "Ham",
+        "Lekin"
+      ],
+      "correct_index": 0,
+      "explanation": "Ergashtiruvchi bog'lovchilar bosh gap va ergash gapni bog'lash uchun ishlatiladi. \"Chunki\" sabab ergash gapni bog'laydi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_3_11",
+      "category_id": "ona_tili",
+      "question": "Majhul nisbatdagi fe'l qatnashgan gapni toping.",
+      "options":[
+        "Keng dalalarga chigit ekildi.",
+        "Bolalar suvda cho'milishdi.",
+        "U ko'ylagini o'zi yuvdi.",
+        "Onam ukamga ovqat yedirdi."
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ekildi\" fe'li majhul nisbatda turibdi (-il qo'shimchasi bilan yasalgan), chunki bu gapda ish-harakatni bajargan shaxs noma'lum.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_3_12",
+      "category_id": "ona_tili",
+      "question": "\"Ular to'satdan paydo bo'lishdi.\" Ushbu gapdagi ravish turini aniqlang.",
+      "options":[
+        "Holat ravishi",
+        "Payt ravishi",
+        "O'rin ravishi",
+        "Sabab ravishi"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To'satdan\" so'zi qanday, qanday holatda so'roqlariga javob bo'lib, harakatning qanday tarzda amalga oshganini ko'rsatadi (holat ravishi).",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_3_13",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'zda egalik va o'rin-payt kelishigi qo'shimchalari ketma-ket qo'llangan?",
+      "options":[
+        "Kitobimda",
+        "Ukamning",
+        "Maktabga",
+        "Daftarimni"
+      ],
+      "correct_index": 0,
+      "explanation": "Kitob+im (1-shaxs egalik) + da (o'rin-payt kelishigi). Qolganlarida boshqa kelishiklar ishlatilgan.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_3_14",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda so'z ma'nosini noto'g'ri qo'llash (uslubiy xatolik) kuzatilgan?",
+      "options":[
+        "U erishgan yutuqlaridan mudhish faxrlandi.",
+        "Sportchilarimiz musobaqani g'alaba bilan yakunladi.",
+        "Qishloq havosi insonga huzur bag'ishlaydi.",
+        "Bahor kelishi bilan tabiat uyg'ondi."
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mudhish\" so'zi qo'rqinchli, salbiy hodisalarga nisbatan ishlatiladi. Yutuqdan faxrlanish bilan uni qo'llash mantiqiy va uslubiy xatodir.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_3_15",
+      "category_id": "ona_tili",
+      "question": "(O'ta murakkab) \"O'zlashtirilgan\" so'zining morfemik tarkibi qaysi qatorda to'g'ri izohlangan?",
+      "options":[
+        "1 ta o'zak, 1 ta so'z yasovchi, 3 ta shakl yasovchi",
+        "1 ta o'zak, 2 ta so'z yasovchi, 2 ta shakl yasovchi",
+        "1 ta o'zak, 3 ta so'z yasovchi, 1 ta shakl yasovchi",
+        "1 ta o'zak, 1 ta so'z yasovchi, 2 ta shakl yasovchi"
+      ],
+      "correct_index": 0,
+      "explanation": "Tahlil: o'z (o'zak) + lash (so'z yasovchi, fe'l yasaydi) + tir (nisbat, shakl yasovchi) + il (nisbat, shakl yasovchi) + gan (sifatdosh, shakl yasovchi). Jami 1 ta o'zak, 1 ta yasovchi, 3 ta shakl yasovchi mavjud.",
+      "time_limit_sec": 45
+    }
+  ]
+}

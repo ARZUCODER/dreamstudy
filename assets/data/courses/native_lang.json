@@ -1,0 +1,694 @@
+{
+  "lessons": [
+    {
+      "id": "nat_1",
+      "title": "1-dars: Fonetika va Tovushlar",
+      "description": "O'zbek tilidagi unli va undosh tovushlar.",
+      "theory": "### Fonetika\nFonetika tilshunoslikning tovushlar haqidagi bo'limidir. O'zbek tilida 6 ta unli va 24 ta undosh tovush bor.\n\n**Unlilar:** `a, e, i, o, u, o'`.\nUnli tovushlar og'iz bo'shlig'ida to'siqqa uchramasdan talaffuz qilinadi. Undosh tovushlar esa to'siqqa uchrab talaffuz qilinadi.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "nat_q1_1",
+          "text": "O'zbek tilida nechta unli tovush bor?",
+          "options": ["5 ta", "6 ta", "24 ta", "10 ta"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q1_2",
+          "text": "Fonetika tilshunoslikning qaysi bo'limi hisoblanadi?",
+          "options": ["So'z turkumlarini o'rganadi", "Gap tuzilishini o'rganadi", "Tovushlar haqidagi bo'lim", "Lug'at boyligini o'rganadi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q1_3",
+          "text": "O'zbek tilida jami nechta undosh tovush bor?",
+          "options": ["23 ta", "24 ta", "25 ta", "6 ta"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q1_4",
+          "text": "Og'iz bo'shlig'ida to'siqqa uchramasdan talaffuz qilinadigan tovushlar nima deyiladi?",
+          "options": ["Undoshlar", "Unlilar", "Bo'g'inlar", "Harflar"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q1_5",
+          "text": "Og'iz bo'shlig'ida to'siqqa uchrab talaffuz qilinadigan tovushlar qanday ataladi?",
+          "options": ["Unlilar", "Undoshlar", "Urg'u", "Tutuk belgisi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q1_6",
+          "text": "Quyidagilardan qaysi biri unli tovushlar qatoriga kiradi?",
+          "options": ["b, d, g", "a, e, i", "m, n, l", "s, z, sh"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q1_7",
+          "text": "Qaysi qatorda faqat unli tovushlar berilgan?",
+          "options": ["a, o, k", "u, i, o'", "e, m, n", "sh, ch, ng"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q1_8",
+          "text": "Tovushlarning yozuvdagi ifodasi nima deb ataladi?",
+          "options": ["Bo'g'in", "Urg'u", "Harf", "So'z"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q1_9",
+          "text": "Fonetika so'zi qaysi tildan olingan va ma'nosi nima?",
+          "options": ["Lotincha 'tovush'", "Yunoncha 'tovush'", "Arabcha 'so'z'", "Forscha 'harf'"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q1_10",
+          "text": "Qaysi tovushlar talaffuzida o'pka orqali kelayotgan havo erkin chiqadi?",
+          "options": ["Jarangli undoshlar", "Jarangsiz undoshlar", "Unli tovushlar", "Portlovchi tovushlar"],
+          "correctAnswerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "nat_2",
+      "title": "2-dars: Leksikologiya",
+      "description": "So'zlarning lug'aviy ma'nosi va atamalar.",
+      "theory": "### Leksikologiya\nTilning lug'at tarkibi (barcha so'zlari) leksikologiyada o'rganiladi.\n\n- **Omonimlar:** Shakli bir xil, ma'nosi har xil so'zlar (Masalan: *yoz* - fasl, *yoz* - fe'l).\n- **Sinonimlar:** Shakli har xil, ma'nosi bir xil yoki yaqin so'zlar (Masalan: *chiroyli - go'zal*).\n- **Antonimlar:** Ma'nosi bir-biriga qarama-qarshi so'zlar (Masalan: *oq - qora*).",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "nat_q2_1",
+          "text": "'Katta - kichik' so'zlari o'zaro qanday munosabatda?",
+          "options": ["Omonim", "Antonim", "Sinonim", "Paronim"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q2_2",
+          "text": "Tilning lug'at tarkibi tilshunoslikning qaysi bo'limida o'rganiladi?",
+          "options": ["Fonetika", "Morfologiya", "Sintaksis", "Leksikologiya"],
+          "correctAnswerIndex": 3
+        },
+        {
+          "id": "nat_q2_3",
+          "text": "Shakli (yozilishi va aytilishi) bir xil, lekin ma'nosi har xil so'zlar nima deyiladi?",
+          "options": ["Sinonim", "Antonim", "Omonim", "Paronim"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q2_4",
+          "text": "Shakli har xil, lekin ma'nosi bir xil yoki bir-biriga juda yaqin bo'lgan so'zlar qanday ataladi?",
+          "options": ["Sinonim", "Omonim", "Antonim", "Kasbga oid so'zlar"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "nat_q2_5",
+          "text": "Qaysi qatorda omonim so'zlar berilgan?",
+          "options": ["Oq - qora", "Yaxshi - yomon", "Osh - ovqat", "Yoz (fasl) - Yoz (harakat)"],
+          "correctAnswerIndex": 3
+        },
+        {
+          "id": "nat_q2_6",
+          "text": "Qaysi qatorda sinonim so'zlar keltirilgan?",
+          "options": ["Osmon - falak", "Uzun - qisqa", "Ot (hayvon) - Ot (ism)", "Kun - tun"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "nat_q2_7",
+          "text": "Antonimlar qanday so'zlar hisoblanadi?",
+          "options": ["Ma'nosi yaqin so'zlar", "Ma'nosi bir-biriga qarama-qarshi so'zlar", "Bir xil yoziladigan so'zlar", "Tarixiy so'zlar"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q2_8",
+          "text": "Qaysi javobda antonimlar juftligi xato berilgan?",
+          "options": ["Issiq - sovuq", "Yaxshi - yomon", "Baland - past", "Katta - bahaybat"],
+          "correctAnswerIndex": 3
+        },
+        {
+          "id": "nat_q2_9",
+          "text": "'Chiroyli' so'zining sinonimi qaysi?",
+          "options": ["Xunuk", "Go'zal", "Katta", "Kichik"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q2_10",
+          "text": "O'zbek tilidagi barcha so'zlar yig'indisi nima deyiladi?",
+          "options": ["Alifbo", "Lug'at tarkibi (Leksika)", "Imlo", "Fonetika"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "nat_3",
+      "title": "3-dars: So'z turkumlari (Ot)",
+      "description": "Shaxs, narsa yoki joy nomini bildiruvchi so'zlar.",
+      "theory": "### Ot so'z turkumi\nOtlar narsa va shaxslarning nomini bildiradi va Kim? Nima? Qayer? so'roqlariga javob bo'ladi.\n\n**Turlari:**\n- Atoqli otlar: Katta harf bilan yoziladi (Kishilar ismi, joy nomlari: *Toshkent, Alisher*).\n- Turdosh otlar: Bir turdagi narsalarning umumiy nomi (*kitob, shahar, daraxt*).",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "nat_q3_1",
+          "text": "Qaysi biri atoqli ot hisoblanadi?",
+          "options": ["Daraxt", "Samarqand", "Kitob", "Uy"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q3_2",
+          "text": "Ot qaysi so'roqlarga javob bo'ladi?",
+          "options": ["Qanday? Qanaqa?", "Necha? Nechanchi?", "Kim? Nima? Qayer?", "Nima qildi? Nima qilyapti?"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q3_3",
+          "text": "Shaxs, narsa yoki joy nomini bildiruvchi mustaqil so'z turkumi nima deyiladi?",
+          "options": ["Sifat", "Fe'l", "Ot", "Olmosh"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q3_4",
+          "text": "Kishilarning ismlari, joy nomlari, hayvonlarga berilgan laqablar qanday otlar deyiladi?",
+          "options": ["Turdosh otlar", "Atoqli otlar", "Mavhum otlar", "Aniq otlar"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q3_5",
+          "text": "Atoqli otlar gapning qayerida kelsa ham qanday yoziladi?",
+          "options": ["Kichik harf bilan", "Katta harf bilan", "Qo'shtirnoq ichida", "Chiziqcha bilan"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q3_6",
+          "text": "Bir turdagi shaxs yoki narsalarning umumiy nomi qanday ataladi?",
+          "options": ["Atoqli otlar", "Turdosh otlar", "Mavhum otlar", "Fe'llar"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q3_7",
+          "text": "Qaysi qatorda faqat turdosh otlar berilgan?",
+          "options": ["Odam, kitob, daryo", "Toshkent, Buxoro", "Alisher, ruchka", "Maktab, Sirdaryo"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "nat_q3_8",
+          "text": "Otning ko'plik shakli qaysi qo'shimcha yordamida yasaladi?",
+          "options": ["-roq", "-lar", "-chi", "-siz"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q3_9",
+          "text": "Kim? so'rog'i asosan nimalarga nisbatan ishlatiladi?",
+          "options": ["Jonsiz narsalarga", "Hayvonlarga", "Odamlarga (shaxslarga)", "O'simliklarga"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q3_10",
+          "text": "'Kitoblar' so'zi qaysi so'z turkumiga oid va qanday shaklda?",
+          "options": ["Ot, ko'plikda", "Sifat, birlikda", "Fe'l, ko'plikda", "Ot, birlikda"],
+          "correctAnswerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "nat_4",
+      "title": "4-dars: Sifat",
+      "description": "Belgi, xususiyat, holatni ifodalovchi so'zlar.",
+      "theory": "### Sifat so'z turkumi\nSifatlar narsa va shaxslarning belgisini (rangi, shakli, maza-ta'mi, hajmi) bildiradi. Qanday? Qanaqa? so'roqlariga javob bo'ladi.\n\n**Darajalari:**\n- Oddiy daraja: qizil, katta.\n- Qiyosiy daraja (-roq): qizilroq, kattaroq.\n- Orttirma daraja (eng, juda): eng qizil, juda katta.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "nat_q4_1",
+          "text": "Sifatning qiyosiy darajasi qaysi qo'shimcha yordamida yasaladi?",
+          "options": ["-lar", "-siz", "-roq", "-chi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q4_2",
+          "text": "Sifat qanday so'roqlarga javob bo'ladi?",
+          "options": ["Kim? Nima?", "Qanday? Qanaqa?", "Nima qildi?", "Necha? Qancha?"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q4_3",
+          "text": "Narsa va shaxslarning belgisini bildiruvchi so'z turkumi qaysi?",
+          "options": ["Ot", "Son", "Sifat", "Fe'l"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q4_4",
+          "text": "'Qizil, shirin, uzun' so'zlari qaysi so'z turkumiga kiradi?",
+          "options": ["Sifat", "Ot", "Fe'l", "Olmosh"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "nat_q4_5",
+          "text": "'Eng chiroyli' qaysi darajadagi sifat hisoblanadi?",
+          "options": ["Oddiy daraja", "Qiyosiy daraja", "Orttirma daraja", "Kichraytirma daraja"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q4_6",
+          "text": "'Kattaroq' so'zi sifatning qaysi darajasiga misol bo'ladi?",
+          "options": ["Oddiy daraja", "Qiyosiy daraja", "Orttirma daraja", "Belgisiz daraja"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q4_7",
+          "text": "Qaysi qatorda sifat narsaning maza-ta'mini bildirmoqda?",
+          "options": ["Katta uy", "Yashil olma", "Shirin qovun", "Kvadrat stol"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q4_8",
+          "text": "Sifatning orttirma darajasini yasashda qanday so'zlar ishtirok etishi mumkin?",
+          "options": ["-lar, -da", "eng, juda, g'irt", "-roq, -mtir", "-siz, -lik"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q4_9",
+          "text": "Qaysi javobda faqat sifatlar berilgan?",
+          "options": ["Daraxt, quyosh, osmon", "Oq, aqlli, semiz", "O'qidi, keldi, ketdi", "Bir, besh, o'nta"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q4_10",
+          "text": "Belgining odatdagidan kamligini bildiruvchi sifatlar qanday qo'shimchalar yordamida yasaladi?",
+          "options": ["-roq", "-mtir, -ish (qoramtir, ko'kish)", "-lar", "eng, juda"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "nat_5",
+      "title": "5-dars: Son",
+      "description": "Narsalarning miqdori va tartibini bildiruvchi so'zlar.",
+      "theory": "### Son so'z turkumi\nNarsaning miqdorini yoki sanashdagi tartibini bildiradi. Necha? Nechanchi? Qancha? so'roqlariga javob bo'ladi.\n\n**Turlari:**\n- Miqdor sonlar: bir, besh, o'n.\n- Tartib sonlar (-nchi): birinchi, beshinchi.\n- Dona sonlar (-ta): ikkita, o'nta.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "nat_q5_1",
+          "text": "'Yettinchi' so'zi sonning qaysi turiga kiradi?",
+          "options": ["Miqdor son", "Dona son", "Tartib son", "Chama son"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q5_2",
+          "text": "Narsaning miqdori yoki tartibini bildiradigan so'z turkumi qaysi?",
+          "options": ["Ot", "Sifat", "Son", "Olmosh"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q5_3",
+          "text": "Son qanday so'roqlarga javob bo'ladi?",
+          "options": ["Kim? Nima?", "Necha? Nechanchi? Qancha?", "Qanday? Qanaqa?", "Nima qildi?"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q5_4",
+          "text": "Tartib son yasovchi qo'shimcha qaysi?",
+          "options": ["-lar", "-ta", "-nchi (-inchi)", "-roq"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q5_5",
+          "text": "Dona son yasovchi qo'shimcha qaysi?",
+          "options": ["-ta", "-nchi", "-tacha", "-lar"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "nat_q5_6",
+          "text": "Miqdor sonlar narsaning nimasi haqida ma'lumot beradi?",
+          "options": ["Rangi haqida", "Harakat tartibi", "Aniq adadi va miqdori haqida", "Shakli haqida"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q5_7",
+          "text": "'O'ntacha, yuzlab' kabi sonlar sonning qaysi turiga misol bo'ladi?",
+          "options": ["Tartib sonlar", "Chama sonlar", "Kasr sonlar", "Dona sonlar"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q5_8",
+          "text": "Qaysi javobda tartib son ishtirok etgan?",
+          "options": ["Uchta olma qoldi", "Ikki soatdan so'ng kelaman", "Men beshinchi sinfda o'qiyman", "Minglab yulduzlar charaqlaydi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q5_9",
+          "text": "Yarim, chorak, uchdan bir qanday sonlar turiga kiradi?",
+          "options": ["Butun sonlar", "Kasr sonlar", "Dona sonlar", "Tartib sonlar"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q5_10",
+          "text": "Arab va Rim raqamlarida yozilgan ifodalar qaysi so'z turkumiga kiradi?",
+          "options": ["Harflarga", "Sifatga", "Otga", "Songa"],
+          "correctAnswerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "nat_6",
+      "title": "6-dars: Fe'l",
+      "description": "Harakat yoki holatni bildiruvchi so'zlar.",
+      "theory": "### Fe'l so'z turkumi\nShaxs yoki narsaning harakatini yoki holatini bildiradi. Nima qildi? Nima qilyapti? so'roqlariga javob bo'ladi.\n\nFe'llar **Zamonlariga** ko'ra uchtaga bo'linadi:\n1. O'tgan zamon: *o'qidi, borgan*.\n2. Hozirgi zamon: *o'qiyapti, yozmoqda*.\n3. Kelasi zamon: *o'qiydi, borajak*.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "nat_q6_1",
+          "text": "Qaysi so'z kelasi zamon fe'li hisoblanadi?",
+          "options": ["Yozdi", "Yozadi", "Yozyapti", "Yozilgan"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q6_2",
+          "text": "Harakat yoki holatni bildiruvchi so'z turkumi nima deyiladi?",
+          "options": ["Ot", "Sifat", "Fe'l", "Olmosh"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q6_3",
+          "text": "Fe'l qanday so'roqlarga javob bo'ladi?",
+          "options": ["Kim? Nima?", "Qanday? Qanaqa?", "Nima qildi? Nima qilyapti?", "Necha? Qancha?"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q6_4",
+          "text": "Fe'l zamonlari nechta?",
+          "options": ["2 ta", "3 ta", "4 ta", "Zamonlari yo'q"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q6_5",
+          "text": "'O'qiyapti, yozmoqda' so'zlari qaysi zamon fe'llaridir?",
+          "options": ["O'tgan zamon", "Hozirgi zamon", "Kelasi zamon", "Doimiy zamon"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q6_6",
+          "text": "Harakatning nutq so'zlanib turgan vaqtdan oldin bajarilganini qaysi zamon bildiradi?",
+          "options": ["O'tgan zamon", "Hozirgi zamon", "Kelasi zamon", "Barchasi"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "nat_q6_7",
+          "text": "Qaysi qatorda faqat fe'llar berilgan?",
+          "options": ["Kitob, daftar, ruchka", "Yugurdi, kuldi, uxlayapti", "Yaxshi, yomon, baland", "Men, sen, u"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q6_8",
+          "text": "Fe'lning bo'lishsizlik shakli qaysi qo'shimcha orqali yasaladi?",
+          "options": ["-lar", "-siz", "-ma", "-chi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q6_9",
+          "text": "'Bormadi' fe'li qanday shaklda?",
+          "options": ["Bo'lishli", "Bo'lishsiz", "Buyruq", "Kelasi zamon"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q6_10",
+          "text": "Fe'l gapda ko'pincha qaysi gap bo'lagi vazifasida keladi?",
+          "options": ["Ega", "To'ldiruvchi", "Kesim", "Hol"],
+          "correctAnswerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "nat_7",
+      "title": "7-dars: Olmosh",
+      "description": "Ot, sifat, son o'rnida ishlatiladigan so'zlar.",
+      "theory": "### Olmosh so'z turkumi\nOlmosh o'zidan oldin aytilgan mustaqil so'z turkumlarining o'rnida qo'llaniladi va ularga ishora qiladi.\n\n**Turlari:**\n- Kishilik olmoshlari: men, sen, u, biz, siz, ular.\n- Ko'rsatish olmoshlari: bu, shu, o'sha, anovi.\n- So'roq olmoshlari: kim?, nima?, qayer?.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "nat_q7_1",
+          "text": "Kishilik olmoshlari qaysi qatorda to'g'ri ko'rsatilgan?",
+          "options": ["Bu, shu, o'sha", "Men, sen, u", "Hech kim, hamma", "Necha, qancha"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q7_2",
+          "text": "Ot, sifat, son o'rnida qo'llanilib, ularga ishora qiladigan so'z turkumi nima?",
+          "options": ["Fe'l", "Ko'makchi", "Olmosh", "Son"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q7_3",
+          "text": "Qaysi qatorda ko'rsatish olmoshlari berilgan?",
+          "options": ["Kim?, Nima?", "Men, biz, ular", "Bu, shu, o'sha", "Hamma, barcha"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q7_4",
+          "text": "So'roq olmoshlari qatorini toping.",
+          "options": ["Kim, nima, qancha", "U, ular, biz", "O'z, o'zim", "Shu, ushbu"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "nat_q7_5",
+          "text": "Olmoshlar qanday vazifani bajaradi?",
+          "options": ["Harakatni bildiradi", "Mustaqil so'z turkumlari o'rnida kelib takrorlanishni oldini oladi", "Gaplarni bog'laydi", "Narsaning harakatini bildiradi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q7_6",
+          "text": "'Biz ertaga boramiz' gapidagi 'biz' so'zi qaysi so'z turkumiga oid?",
+          "options": ["Ot", "Sifat", "Olmosh", "Fe'l"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q7_7",
+          "text": "'Hamma, barcha, butun' so'zlari qanday olmoshlar hisoblanadi?",
+          "options": ["Kishilik olmoshlari", "Belgilash olmoshlari", "Bo'lishsizlik olmoshlari", "Gumon olmoshlari"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q7_8",
+          "text": "Bo'lishsizlik olmoshlari qaysi qatorda berilgan?",
+          "options": ["Kimdir, nimadir", "Hech kim, hech nima", "Shu, o'sha", "Men, sen"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q7_9",
+          "text": "Gumon olmoshlari asosan qaysi qo'shimchani qo'shish bilan yasaladi?",
+          "options": ["-lar", "-siz", "-dir", "-chi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q7_10",
+          "text": "'O'z' so'zi olmoshning qaysi turiga kiradi?",
+          "options": ["O'zlik olmoshi", "So'roq olmoshi", "Ko'rsatish olmoshi", "Kishilik olmoshi"],
+          "correctAnswerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "nat_8",
+      "title": "8-dars: Yordamchi so'z turkumlari",
+      "description": "Ko'makchi, bog'lovchi va yuklamalar.",
+      "theory": "### Yordamchi so'zlar\nBu so'zlarning lug'aviy ma'nosi bo'lmaydi va gap bo'laklari vazifasida kelmaydi. Ular so'zlar va gaplarni bog'lash uchun ishlatiladi.\n\n1. **Ko'makchi:** *bilan, uchun, sari, qadar*. (Men mashina *bilan* keldim)\n2. **Bog'lovchi:** *va, ham, yoki, ammo, chunki*. (Olma *va* anor)\n3. **Yuklama:** *faqat, -mi, -chi*. (Sen*chi*?)",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "nat_q8_1",
+          "text": "Bog'lovchilar qaysi javobda to'g'ri berilgan?",
+          "options": ["Bilan, uchun", "Faqat, axir", "Va, ammo, lekin", "Kim, nima"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q8_2",
+          "text": "Yordamchi so'z turkumlari nechta turga bo'linadi?",
+          "options": ["2 ta", "3 ta", "4 ta", "Bo'linmaydi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q8_3",
+          "text": "Ko'makchilar qaysi qatorda to'g'ri ko'rsatilgan?",
+          "options": ["Va, ammo", "Faqat, hatto", "Bilan, uchun, qadar", "-mi, -chi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q8_4",
+          "text": "Yordamchi so'zlarning asosiy xususiyati nima?",
+          "options": ["Mustaqil lug'aviy ma'noga ega emas va gap bo'lagi bo'la olmaydi", "Faqat otlarga qo'shiladi", "Har doim ega vazifasida keladi", "Gapni tugallaydi"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "nat_q8_5",
+          "text": "'Men mashina bilan keldim' gapida ko'makchi qaysi?",
+          "options": ["Men", "Mashina", "Bilan", "Keldim"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q8_6",
+          "text": "Yuklamalar qatorini toping.",
+          "options": ["Va, lekin", "Bilan, uchun", "Faqat, hatto, -mi", "Men, sen"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q8_7",
+          "text": "Gaplarni va uyushiq bo'laklarni bir-biriga bog'lash uchun nima ishlatiladi?",
+          "options": ["Ko'makchi", "Yuklama", "Bog'lovchi", "Olmosh"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q8_8",
+          "text": "So'z yoki gapga qo'shimcha ma'no (masalan, so'roq, ayiruvchi) yuklaydigan yordamchi so'zlar nima deyiladi?",
+          "options": ["Bog'lovchi", "Ko'makchi", "Yuklama", "Harakat nomi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q8_9",
+          "text": "'Sen-chi? Bormaysanmi?' gapidagi '-chi' va '-mi' nima?",
+          "options": ["Ko'makchi", "Bog'lovchi", "Yuklama", "O'zak"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q8_10",
+          "text": "'Olma va anor' dagi 'va' so'zi qaysi yordamchi so'z turkumiga kiradi?",
+          "options": ["Yuklama", "Bog'lovchi", "Ko'makchi", "Kelishik"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "nat_9",
+      "title": "9-dars: Sintaksis va Gap bo'laklari",
+      "description": "Gap tarkibi, ega va kesim tushunchasi.",
+      "theory": "### Sintaksis\nGaplarni va ularning o'zaro bog'lanish qoidalarini o'rganadi.\n\n**Bosh bo'laklar:**\n- **Ega:** Gapda bajarilayotgan harakatning egasini bildiradi (Kim? Nima?). Ega tagiga bir chiziq chiziladi.\n- **Kesim:** Ega tomonidan bajarilayotgan ish-harakatni bildiradi (Nima qildi?). Kesim tagiga ikki chiziq chiziladi.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "nat_q9_1",
+          "text": "Gapning qaysi bosh bo'lagi harakatni bajaruvchini (asosiy shaxs/narsani) ko'rsatadi?",
+          "options": ["Kesim", "To'ldiruvchi", "Ega", "Hol"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q9_2",
+          "text": "Sintaksis tilshunoslikning qaysi qismini o'rganadi?",
+          "options": ["Tovushlarni", "So'zlarning ma'nosini", "Gaplarni va ularning tuzilishini", "Harflarni"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q9_3",
+          "text": "Gapning bosh bo'laklari qaysilar?",
+          "options": ["Ega va to'ldiruvchi", "Ega va kesim", "Hol va aniqlovchi", "Aniqlovchi va kesim"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q9_4",
+          "text": "Eganing tagiga qanday chiziladi?",
+          "options": ["Bir to'g'ri chiziq", "Ikki to'g'ri chiziq", "To'lqinli chiziq", "Uzun-qisqa chiziqlar"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "nat_q9_5",
+          "text": "Gapda harakatni, holatni va xususiyatni bildiradigan bosh bo'lak nima?",
+          "options": ["Ega", "Kesim", "Hol", "To'ldiruvchi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q9_6",
+          "text": "Kesimning tagiga qanday chiziladi?",
+          "options": ["Bir chiziq", "To'lqinli chiziq", "Ikki chiziq", "Siniq chiziq"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q9_7",
+          "text": "'Bolalar bog'da o'ynashyapti.' Ushbu gapda ega qaysi so'z?",
+          "options": ["Bolalar", "Bog'da", "O'ynashyapti", "Gapda ega yo'q"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "nat_q9_8",
+          "text": "'Quyosh charaqlab nur sochmoqda.' Gapdagi kesimni toping.",
+          "options": ["Quyosh", "Charaqlab", "Nur", "Sochmoqda"],
+          "correctAnswerIndex": 3
+        },
+        {
+          "id": "nat_q9_9",
+          "text": "Quyidagilardan qaysi biri gapning ikkinchi darajali bo'lagi hisoblanadi?",
+          "options": ["Ega", "Kesim", "To'ldiruvchi", "So'z"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q9_10",
+          "text": "Ega ko'pincha qaysi so'z turkumi orqali ifodalanadi?",
+          "options": ["Fe'l", "Ot", "Ko'makchi", "Yuklama"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "nat_10",
+      "title": "10-dars: Imlo qoidalari",
+      "description": "Xatosiz yozish qoidalari.",
+      "theory": "### O'zbek tili imlosi\nImlo qoidalari so'zlarni xatosiz yozishga o'rgatadi.\n\n- O' va G' harflari: Ular o'zbek tiliga xos bo'lib, xato qilib oddiy O yoki G yozish jiddiy xato hisoblanadi (Misol: To'g'ri - G'olib, Xato - Golib).\n- Tutuq belgisi ('): U unlilarni alohida talaffuz qilish uchun (sa'y-harakat, ne'mat) yoki a'lo, me'yor kabi so'zlarda ishlatiladi.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "nat_q10_1",
+          "text": "Qaysi so'zning yozilishi imlo jihatdan to'g'ri?",
+          "options": ["Nemat", "Ne'mat", "Niy'mat", "Neymat"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q10_2",
+          "text": "Imlo lug'ati nima vazifani bajaradi?",
+          "options": ["So'zlarning ma'nosini tushuntiradi", "So'zlarni chet tiliga tarjima qiladi", "So'zlarning xatosiz to'g'ri yozilishini ko'rsatadi", "So'zlarning tarixini o'rganadi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q10_3",
+          "text": "Qaysi qatordagi so'zlar to'g'ri yozilgan?",
+          "options": ["Golib, to'gri", "G'olib, to'g'ri", "G'olib, tog'ri", "Golib, to'g'ri"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q10_4",
+          "text": "Tutuq belgisi qanday holatlarda ishlatiladi?",
+          "options": ["Gapni tugatish uchun", "Unlilarni ajratib, alohida talaffuz qilish uchun", "Tinish belgisi o'rnida", "Urg'u qo'yish uchun"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q10_5",
+          "text": "Qaysi so'zda tutuq belgisi noto'g'ri ishlatilgan?",
+          "options": ["A'lo", "Sa'y-harakat", "She'r", "Qalam'"],
+          "correctAnswerIndex": 3
+        },
+        {
+          "id": "nat_q10_6",
+          "text": "Imlo qoidalariga ko'ra qaysi so'z xato yozilgan?",
+          "options": ["Muzey", "Teatr", "Radiyo", "Stadion"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "nat_q10_7",
+          "text": "Tarixiy obidalar nomlari qanday harfda yoziladi?",
+          "options": ["Kichik harfda", "Katta harfda", "Barchasi bosh harfda", "Qo'shtirnoq ichida kichik harfda"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q10_8",
+          "text": "Qaysi javobdagi so'zlar ajratib yozilishi kerak?",
+          "options": ["Muzqaymoq", "Beshburchak", "Ochiqko'ngil", "Hech kim"],
+          "correctAnswerIndex": 3
+        },
+        {
+          "id": "nat_q10_9",
+          "text": "Chiziqcha (-) orqali yoziladigan so'zni toping.",
+          "options": ["Kasalxona", "Oqish-sariq", "Qahramon", "Toshkent"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "nat_q10_10",
+          "text": "Familiya va ismlar qanday harfda boshlanadi?",
+          "options": ["Faqat ismlar katta harfda", "Faqat familiyalar katta harfda", "Ikkalasi ham katta harfda", "Kichik harfda"],
+          "correctAnswerIndex": 2
+        }
+      ]
+    }
+  ]
+}

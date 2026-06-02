@@ -1,0 +1,149 @@
+{
+  "id": "mat_majburiy_10",
+  "category_id": "matematika",
+  "title": "Majburiy matematika: 10-variant",
+  "description": "Oliy o'quv yurtlariga kirish uchun majburiy fan blokiga tushadigan aralash qiyinlikdagi testlar to'plami. 10 ta savol.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "m10_1",
+      "category_id": "matematika",
+      "question": "(7,2 / 0,9) - 3,5 * 2 = ?",
+      "options":[
+        "1",
+        "2",
+        "0,5",
+        "0"
+      ],
+      "correct_index": 0,
+      "explanation": "Avval qavs ichidagi bo'lish amali: 7,2 / 0,9 = 8. Keyin ko'paytirish: 3,5 * 2 = 7. Ayiramiz: 8 - 7 = 1.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m10_2",
+      "category_id": "matematika",
+      "question": "450 sonining 20% ini toping.",
+      "options":[
+        "80",
+        "90",
+        "100",
+        "75"
+      ],
+      "correct_index": 1,
+      "explanation": "20 foiz bu sonning beshdan bir qismiga teng. 450 * 0,20 = 90.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m10_3",
+      "category_id": "matematika",
+      "question": "Kvadratning perimetri 64 sm ga teng bo'lsa, uning yuzini toping.",
+      "options":[
+        "256",
+        "128",
+        "324",
+        "196"
+      ],
+      "correct_index": 0,
+      "explanation": "Kvadrat tomoni a = 64 / 4 = 16 sm. Uning yuzi S = 16^2 = 256 sm².",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m10_4",
+      "category_id": "matematika",
+      "question": "6(x - 4) = 3x + 12 tenglamani yeching.",
+      "options":[
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correct_index": 2,
+      "explanation": "Qavslarni ochamiz: 6x - 24 = 3x + 12. Noma'lumlarni bir tomonga o'tkazamiz: 6x - 3x = 12 + 24. Shunda 3x = 36, x = 12.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m10_5",
+      "category_id": "matematika",
+      "question": "Kitob va qalam birgalikda 42 000 so'm turadi. Agar kitob qalamdan 6 marta qimmat bo'lsa, qalam necha so'm turadi?",
+      "options":[
+        "5000",
+        "6000",
+        "7000",
+        "8000"
+      ],
+      "correct_index": 1,
+      "explanation": "Qalam narxi x, kitobniki 6x bo'lsin. x + 6x = 42000 => 7x = 42000 => x = 6000 so'm.",
+      "time_limit_sec": 35
+    },
+    {
+      "id": "m10_6",
+      "category_id": "matematika",
+      "question": "(5^7 * 5^4) / 5^9 ifodaning qiymatini hisoblang.",
+      "options":[
+        "5",
+        "25",
+        "125",
+        "1"
+      ],
+      "correct_index": 1,
+      "explanation": "Asoslari bir xil bo'lgan darajalarni ko'paytirishda darajalar qo'shiladi: 5^(7+4) = 5^11. Bo'lishda ayiriladi: 5^(11-9) = 5^2 = 25.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "m10_7",
+      "category_id": "matematika",
+      "question": "Arifmetik progressiyada a4 = 15 va a6 = 23 ga teng. Uning beshinchi hadini (a5) toping.",
+      "options": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "correct_index": 1,
+      "explanation": "Arifmetik progressiya xossasiga ko'ra: a5 = (a4 + a6) / 2 = (15 + 23) / 2 = 38 / 2 = 19.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m10_8",
+      "category_id": "matematika",
+      "question": "To'g'ri burchakli uchburchakning katetlari 9 va 12 ga teng. Shu uchburchakning gipotenuzasiga tushirilgan medianasi uzunligini toping.",
+      "options":[
+        "7,5",
+        "15",
+        "6",
+        "9"
+      ],
+      "correct_index": 0,
+      "explanation": "Gipotenuzani Pifagor teoremasi orqali topamiz: c = √(9² + 12²) = √(81 + 144) = √225 = 15. To'g'ri burchakli uchburchakda gipotenuzaga tushirilgan mediana gipotenuzaning yarmiga teng: m = c / 2 = 15 / 2 = 7,5.",
+      "time_limit_sec": 40
+    },
+    {
+      "id": "m10_9",
+      "category_id": "matematika",
+      "question": "Ikki sonning yig'indisi 72 ga, ularning nisbati esa 3:5 ga teng. Shu sonlardan kattasini toping.",
+      "options":[
+        "27",
+        "40",
+        "45",
+        "50"
+      ],
+      "correct_index": 2,
+      "explanation": "Sonlar 3x va 5x bo'lsin. Ularning yig'indisi: 3x + 5x = 72 => 8x = 72 => x = 9. Katta son 5x = 5 * 9 = 45.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m10_10",
+      "category_id": "matematika",
+      "question": "Ikkita quvur hovuzni birgalikda 6 soatda to'ldiradi. Birinchi quvurning o'zi hovuzni ikkinchisiga qaraganda 5 soat tezroq to'ldiradi. Birinchi quvur hovuzni o'zi necha soatda to'ldiradi? (O'ta murakkab)",
+      "options":[
+        "10",
+        "12",
+        "15",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "1-quvur vaqti x, 2-quvur x+5. 1/x + 1/(x+5) = 1/6. Umumiy maxrajga keltiramiz: 6(x + 5) + 6x = x(x + 5) => 12x + 30 = x² + 5x => x² - 7x - 30 = 0. Viyet teoremasiga ko'ra ildizlar x=10 va x=-3. Vaqt musbat bo'lishi kerak, demak x = 10 soat.",
+      "time_limit_sec": 90
+    }
+  ]
+}

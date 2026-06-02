@@ -1,0 +1,149 @@
+{
+  "id": "tar_majburiy_8",
+  "category_id": "tarix",
+  "title": "O'zbekiston Tarixi - Majburiy blok (8-qism)",
+  "description": "Oliy o'quv yurtlariga kirish uchun 10 ta maxsus test (oson, o'rtacha, qiyin va o'ta qiyin daraja mezonlari asosida tuzilgan)",
+  "author": "Dreamstudy AI",
+  "tests":[
+    {
+      "id": "tm8_1",
+      "category_id": "tarix",
+      "question": "O'zbekiston Respublikasi Qurolli Kuchlari qachon tashkil etilgan?",
+      "options":[
+        "1992-yil 14-yanvar",
+        "1991-yil 31-avgust",
+        "1993-yil 1-sentyabr",
+        "1992-yil 2-iyul"
+      ],
+      "correct_index": 0,
+      "explanation": "1992-yil 14-yanvarda O'zbekiston Respublikasi hududidagi barcha harbiy qismlar va o'quv muassasalari davlat yurisdiksiyasiga o'tkazilib, Qurolli Kuchlar tashkil etildi.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm8_2",
+      "category_id": "tarix",
+      "question": "Zahiriddin Muhammad Boburning mashhur «Boburnoma» asarining birinchi qismi qaysi hududning tabiati, iqtisodi va tarixiga bag'ishlangan?",
+      "options":[
+        "Farg'ona vodiysi",
+        "Hirot",
+        "Samarqand",
+        "Kobul"
+      ],
+      "correct_index": 0,
+      "explanation": "«Boburnoma» asari uch qismdan iborat bo'lib, uning birinchi qismi Boburning vatani - Farg'ona vodiysi va Andijon ta'rifiga bag'ishlangan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm8_3",
+      "category_id": "tarix",
+      "question": "Qadimgi yunon va rim manbalarida O'rta Osiyoning ikki buyuk daryosi - Amudaryo va Sirdaryo qanday atalgan?",
+      "options":[
+        "Oks va Yaksart",
+        "Efrat va Dajla",
+        "Nil va Hind",
+        "Volga va Don"
+      ],
+      "correct_index": 0,
+      "explanation": "Antik manbalarda, xususan, Arrian va Strabon asarlarida Amudaryo - Oks, Sirdaryo esa Yaksart nomi bilan tilga olingan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm8_4",
+      "category_id": "tarix",
+      "question": "X asrda Movarounnahr va Xurosonda hukmronlik qilgan Somoniylar davlatining poytaxti qaysi shahar bo'lgan?",
+      "options": [
+        "Buxoro",
+        "Samarqand",
+        "Toshkent",
+        "Marv"
+      ],
+      "correct_index": 0,
+      "explanation": "Ismoil Somoniy tomonidan asos solingan markazlashgan Somoniylar davlatining poytaxti Buxoro shahri bo'lgan. Bu davrda Buxoro ilm-fan va madaniyat markaziga aylandi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm8_5",
+      "category_id": "tarix",
+      "question": "751-yilda arablarning O'rta Osiyodagi hukmronligini mustahkamlagan va Xitoyning Tan sulolasi qo'shinlari tor-mor etilgan tarixiy jang qayerda bo'lib o'tgan?",
+      "options":[
+        "Talas daryosi bo'yida",
+        "Zarafshon daryosi bo'yida",
+        "O'tror yaqinida",
+        "Chirchiq daryosi bo'yida"
+      ],
+      "correct_index": 0,
+      "explanation": "751-yilda Talas jangi (hozirgi Qozog'iston hududi) da arablar va mahalliy xalqlar birlashib, Xitoy (Tan) qo'shinlarini tor-mor keltirgan va Xitoyning O'rta Osiyoga yurishlarini to'xtatgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm8_6",
+      "category_id": "tarix",
+      "question": "Amir Temur 1395-yilda qaysi daryo bo'yida Oltin O'rda xoni To'xtamish qo'shinlarini uzil-kesil mag'lubiyatga uchratgan?",
+      "options":[
+        "Terek daryosi",
+        "Volga (Idil) daryosi",
+        "Kondurcha daryosi",
+        "Sirdaryo"
+      ],
+      "correct_index": 0,
+      "explanation": "1391-yildagi Kondurcha (Qunduzcha) jangidan so'ng ham tinchib qolmagan To'xtamishxonga qarshi ikkinchi yirik yurish qilinadi va 1395-yil 15-aprelda Kavkazdagi Terek daryosi bo'yida hal qiluvchi jangda Amir Temur g'alaba qozonadi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm8_7",
+      "category_id": "tarix",
+      "question": "1920-yilda Buxoro amirligi qanday kuchlar tomonidan ag'darib tashlandi?",
+      "options":[
+        "M. Frunze qo'mondonligidagi qizil armiya va yosh buxoroliklar",
+        "Oq gvardiyachilar va mahalliy aholi isyoni",
+        "Turkiston Muxtoriyati harbiylari",
+        "Mustaqil jadidlar armiyasi"
+      ],
+      "correct_index": 0,
+      "explanation": "1920-yilning avgust-sentyabr oylarida Mixail Frunze boshchiligidagi bolsheviklarning Qizil armiyasi va ularga ittifoqchi bo'lgan \"yosh buxoroliklar\" hujumi natijasida Buxoro amirligi tugatilgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm8_8",
+      "category_id": "tarix",
+      "question": "Rossiya imperiyasining O'rta Osiyoni bosib olishi jarayonida, 1853-yilda Qo'qon xonligiga qarashli qaysi muhim strategik qal'a ruslar tomonidan egallandi?",
+      "options":[
+        "Oqmachit",
+        "Avliyoota",
+        "Pishpak",
+        "Turkiston"
+      ],
+      "correct_index": 0,
+      "explanation": "Sirdaryoning quyi oqimida joylashgan muhim istehkom – Oqmachit qal'asi (hozirgi Qizilo'rda) general Perovskiy qo'shinlari tomonidan 1853-yilda qonli janglardan so'ng bosib olingan.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm8_9",
+      "category_id": "tarix",
+      "question": "Xiva xonligining Rossiya protektoratiga aylanishidan so'ng, mamlakatni boshqargan va 1920-yilda taxtdan voz kechgan so'nggi Xiva xoni kim edi?",
+      "options":[
+        "Sayyid Abdullaxon",
+        "Asfandiyorxon",
+        "Muhammad Rahimxon II (Feruz)",
+        "Abulg'ozixon"
+      ],
+      "correct_index": 0,
+      "explanation": "1918-yilda Asfandiyorxon o'ldirilgach, taxtga Sayyid Abdullaxon o'tqaziladi. 1920-yil fevralida qizil armiya bosimi ostida Sayyid Abdullaxon taxtdan voz kechganini e'lon qiladi.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm8_10",
+      "category_id": "tarix",
+      "question": "Zardushtiylikning muqaddas kitobi «Avesto»da tilga olingan «Gava» o'lkasi qadimgi O'rta Osiyoning qaysi hududiga to'g'ri keladi?",
+      "options":[
+        "So'g'diyona (Zarafshon va Qashqadaryo vohasi)",
+        "Marg'iyona (Murg'ob vohasi)",
+        "Xorazm (Amudaryo quyi oqimi)",
+        "Baqtriya (Surxondaryo va Shimoliy Afg'oniston)"
+      ],
+      "correct_index": 0,
+      "explanation": "«Avesto»da eslatib o'tilgan eng qadimgi o'lkalardan biri «Gava» (yoki Gava Sug'da) bo'lib, bu so'z sug'diylarning qadimgi vatani – Zarafshon va Qashqadaryo vohalariga nisbatan ishlatilgan.",
+      "time_limit_sec": 30
+    }
+  ]
+}

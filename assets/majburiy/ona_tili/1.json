@@ -1,0 +1,149 @@
+{
+  "id": "ot_1",
+  "category_id": "ona_tili",
+  "title": "Majburiy fan: Ona tili (1-variant)",
+  "description": "Oliygohlarga kirish imtihonlari uchun mo'ljallangan majburiy ona tili savollari. Oson, o'rta va o'ta murakkab darajali 10 ta test.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "ot_1_1",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'zda urg'u oxirgi bo'g'inga tushmaydi?",
+      "options":[
+        "Hamma",
+        "Bahor",
+        "Qishloq",
+        "Kitob"
+      ],
+      "correct_index": 0,
+      "explanation": "O'zbek tilida asosan urg'u so'zning oxirgi bo'g'iniga tushadi. Lekin 'hamma', 'barcha', 'doimo', 'hozir' kabi ayrim so'zlarda urg'u birinchi bo'g'inga tushadi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_1_2",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda imlo xatosiga yo'l qo'yilgan so'z berilgan?",
+      "options":[
+        "Xikoya",
+        "Taraqqiyot",
+        "Taajjub",
+        "Hayajon"
+      ],
+      "correct_index": 0,
+      "explanation": "Imlo qoidalariga ko'ra bu so'z qattiq 'x' bilan emas, yumshoq 'h' harfi bilan, ya'ni 'Hikoya' ko'rinishida yozilishi kerak.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_1_3",
+      "category_id": "ona_tili",
+      "question": "Antonimlar (zid ma'noli so'zlar) juftligi xato berilgan qatorni toping.",
+      "options":[
+        "Katta - ulkan",
+        "Yaxshi - yomon",
+        "Keng - tor",
+        "Yosh - qari"
+      ],
+      "correct_index": 0,
+      "explanation": "'Katta' va 'ulkan' so'zlari antonim emas, balki bir-biriga yaqin ma'noni anglatuvchi sinonim (ma'nodosh) so'zlardir.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_1_4",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'z birikmasida qaratqich kelishigi belgisiz (qo'shimchasiz) qo'llangan?",
+      "options":[
+        "Maktab bog'i",
+        "Ukamning kitobi",
+        "Daraxtning bargi",
+        "Bizning Vatan"
+      ],
+      "correct_index": 0,
+      "explanation": "'Maktab bog'i' birikmasida 'maktab' so'zi qaratqich kelishigida turibdi (maktabning bog'i), lekin uning qo'shimchasi (-ning) tushirib qoldirilgan (belgisiz qaratqich kelishigi).",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_1_5",
+      "category_id": "ona_tili",
+      "question": "\"Tishi tishiga tegmaydi\" iborasining ma'nosi qaysi qatorda to'g'ri ko'rsatilgan?",
+      "options":[
+        "Qattiq sovuqqotib, qaltiramoq",
+        "Ko'p va tinimsiz gapirmoq",
+        "Biror kimsaga qattiq g'azablanmoq",
+        "Ovqatni chaynay olmaslik"
+      ],
+      "correct_index": 0,
+      "explanation": "Bu ibora odatda qattiq sovuq qotish natijasida jag'lar qaltirashi va tishlarning bir-biriga tegib takillashi holatini bildiradi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_1_6",
+      "category_id": "ona_tili",
+      "question": "Undalma ishtirok etgan gapni belgilang.",
+      "options":[
+        "Do'stim, senga bir sirni aytaman.",
+        "U do'stini ko'rib xursand bo'ldi.",
+        "Mening eng yaxshi do'stim kirib keldi.",
+        "Do'stlik abadiy va mustahkam bo'lishi kerak."
+      ],
+      "correct_index": 0,
+      "explanation": "Undalma - so'zlovchining nutqi qaratilgan shaxs yoki narsa. Birinchi gapda nutq 'Do'stim'ga qaratilgan va u undalma vazifasini bajarmoqda.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_1_7",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda fe'lning o'zlik nisbati qatnashgan?",
+      "options":[
+        "Kiyindi",
+        "Kiyintirdi",
+        "Kiyildi",
+        "Kiyishdi"
+      ],
+      "correct_index": 0,
+      "explanation": "O'zlik nisbati harakatning bajaruvchining o'zida bajarilishini anglatadi va '-in' qo'shimchasi yordamida yasaladi (kiy+in+di).",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_1_8",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda to'ldiruvchi ergash gapli qo'shma gap berilgan? (Murakkab)",
+      "options":[
+        "Shuni bilgilki, vaqt g'animatdir.",
+        "Qor yog'di va havo sovuqlashdi.",
+        "Kim yaxshi ishlasa, shu mukofot oladi.",
+        "Agar bahor kelsa, dalalar yashnaydi."
+      ],
+      "correct_index": 0,
+      "explanation": "'Shuni bilgilki' qismi bosh gap, unga ergashtiruvchi '-ki' bog'lovchisi yordamida bog'langan qism ('vaqt g'animatdir') esa to'ldiruvchi ergash gapdir (nimani bilgil? - vaqt g'animatligini).",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_1_9",
+      "category_id": "ona_tili",
+      "question": "\"Alisher - a'lochi o'quvchi.\" Ushbu gapda kesim vazifasini bajargan so'zni toping. (Murakkab)",
+      "options":[
+        "O'quvchi",
+        "A'lochi",
+        "Alisher",
+        "A'lochi o'quvchi"
+      ],
+      "correct_index": 0,
+      "explanation": "Gapning kesimi - kim?, nima? (ayrim hollarda) yoki qanday?, qandaydir? kabi so'roqlarga javob bo'lib keluvchi ot-kesimdir. Alisher kim? - o'quvchi. 'A'lochi' esa o'quvchining belgisini bildirib, aniqlovchi bo'lib kelmoqda.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_1_10",
+      "category_id": "ona_tili",
+      "question": "\"Qiziqishlarimizdan\" so'zidagi qo'shimchalar turini va ularning sonini aniqlang. (O'ta murakkab)",
+      "options":[
+        "1 ta so'z yasovchi, 3 ta shakl yasovchi",
+        "2 ta so'z yasovchi, 2 ta shakl yasovchi",
+        "3 ta so'z yasovchi, 1 ta shakl yasovchi",
+        "1 ta so'z yasovchi, 2 ta shakl yasovchi"
+      ],
+      "correct_index": 0,
+      "explanation": "Morfemik tahlil: qiziq (fe'l, o'zak) + ish (so'z yasovchi, harakat nomi yoki ot yasaydi) = qiziqish; qiziqish + lar (ko'plik) + imiz (egalik) + dan (chiqish kelishigi). Bunda -lar, -imiz, -dan qo'shimchalari shakl yasovchilardir. Jami: 1 ta so'z yasovchi, 3 ta shakl yasovchi.",
+      "time_limit_sec": 45
+    }
+  ]
+}

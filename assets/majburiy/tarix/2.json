@@ -1,0 +1,219 @@
+{
+  "id": "tar_majburiy_2",
+  "category_id": "tarix",
+  "title": "O'zbekiston Tarixi - Majburiy blok (2-qism)",
+  "description": "Oliy ta'lim muassasalariga kirish uchun turli qiyinlikdagi (oson, o'rtacha, murakkab) savollar",
+  "author": "Dreamstudy AI",
+  "tests":[
+    {
+      "id": "tm2_1",
+      "category_id": "tarix",
+      "question": "O'zbekiston Respublikasining Konstitutsiyasi qachon qabul qilingan?",
+      "options":[
+        "1992-yil 8-dekabr",
+        "1991-yil 31-avgust",
+        "1992-yil 2-iyul",
+        "1993-yil 8-dekabr"
+      ],
+      "correct_index": 0,
+      "explanation": "O'zbekiston Respublikasining Asosiy qonuni — Konstitutsiya 1992-yil 8-dekabrda qabul qilingan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm2_2",
+      "category_id": "tarix",
+      "question": "O'rta Osiyoda ilk bor qog'oz ishlab chiqarish qaysi shaharda yo'lga qo'yilgan?",
+      "options":[
+        "Samarqand",
+        "Buxoro",
+        "Toshkent",
+        "Xiva"
+      ],
+      "correct_index": 0,
+      "explanation": "VIII asrda arablarning Xitoy qo'shinlarini mag'lub etishi natijasida xitoylik asirlardan qog'oz ishlab chiqarish siri o'rganilib, Samarqandda qog'oz ishlab chiqarish boshlangan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm2_3",
+      "category_id": "tarix",
+      "question": "Zahiriddin Muhammad Bobur qaysi yili Hindistonda o'z davlatiga (Boburiylar sulolasiga) asos soldi?",
+      "options":[
+        "1526-yil",
+        "1504-yil",
+        "1494-yil",
+        "1530-yil"
+      ],
+      "correct_index": 0,
+      "explanation": "1526-yilda Panipat jangida Ibrohim Lo'diyni yenggan Bobur Hindistonda Boburiylar imperiyasiga asos soldi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm2_4",
+      "category_id": "tarix",
+      "question": "Turkiy adabiyotning yirik yodgorligi - 'Qutadg'u bilig' asarining muallifi kim?",
+      "options":[
+        "Yusuf Xos Hojib",
+        "Mahmud Qoshg'ariy",
+        "Ahmad Yugnakiy",
+        "Ahmad Yassaviy"
+      ],
+      "correct_index": 0,
+      "explanation": "'Qutadg'u bilig' (Saodatga yo'llovchi bilim) asari XI asrda Yusuf Xos Hojib tomonidan yozilgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm2_5",
+      "category_id": "tarix",
+      "question": "Buyuk astronomik asar — 'Ziji Ko'ragoniy' qaysi alloma qalamiga mansub?",
+      "options":[
+        "Mirzo Ulug'bek",
+        "Abu Rayhon Beruniy",
+        "Al-Xorazmiy",
+        "Ahmad Farg'oniy"
+      ],
+      "correct_index": 0,
+      "explanation": "Samarqand rasadxonasida olib borilgan ko'p yillik kuzatishlar natijasi bo'lgan bu asar Mirzo Ulug'bek tomonidan yaratilgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm2_6",
+      "category_id": "tarix",
+      "question": "Buxoro amirligi qachon Rossiya imperiyasining protektoratiga (qaram davlatiga) aylandi?",
+      "options":[
+        "1868-yil",
+        "1873-yil",
+        "1876-yil",
+        "1865-yil"
+      ],
+      "correct_index": 0,
+      "explanation": "1868-yil iyun oyida Zirabuloq jangidagi mag'lubiyatdan so'ng, Buxoro amirligi va Rossiya imperiyasi o'rtasida shartnoma imzolanib, qaram davlatga aylandi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm2_7",
+      "category_id": "tarix",
+      "question": "Turk xoqonligi qachon va kim tomonidan tashkil etilgan?",
+      "options":[
+        "552-yil, Bumin xoqon",
+        "560-yil, Istami yobg'u",
+        "545-yil, Mug'on xoqon",
+        "603-yil, To'nyuquq"
+      ],
+      "correct_index": 0,
+      "explanation": "552-yilda jujanlarga qarshi isyondan so'ng Bumin xonligini e'lon qilib, Turk xoqonligiga asos soldi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm2_8",
+      "category_id": "tarix",
+      "question": "Qo'qon xonligi qachon M. Skobelev boshchiligidagi rus qo'shinlari tomonidan butunlay tugatildi?",
+      "options":[
+        "1876-yil 19-fevral",
+        "1873-yil 12-avgust",
+        "1868-yil 23-iyun",
+        "1865-yil 15-iyun"
+      ],
+      "correct_index": 0,
+      "explanation": "1876-yil 19-fevralda Qo'qon xonligi rasman tugatildi va o'rnida Farg'ona viloyati tashkil etildi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm2_9",
+      "category_id": "tarix",
+      "question": "1898-yilda Chor Rossiyasi mustamlakachiligiga qarshi ko'tarilgan Andijon qo'zg'oloniga kim rahbarlik qilgan?",
+      "options":[
+        "Dukchi Eshon (Muhammadali xalfa Sobir o'g'li)",
+        "Namoz Pirimqul o'g'li",
+        "Madaminbek",
+        "Ergash Shermuhammad o'g'li"
+      ],
+      "correct_index": 0,
+      "explanation": "1898-yil may oyidagi Andijon qo'zg'olonining asosiy tashkilotchisi va rahbari Mingtepalik Dukchi Eshon bo'lgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm2_10",
+      "category_id": "tarix",
+      "question": "Amir Temur To'xtamishxonga qarshi qaysi yilda 'Qunduzcha jangi'da yirik g'alabani qo'lga kiritgan?",
+      "options":[
+        "1391-yil",
+        "1395-yil",
+        "1389-yil",
+        "1398-yil"
+      ],
+      "correct_index": 0,
+      "explanation": "1391-yil 18-iyunda Qunduzcha (Kondurcha) daryosi bo'yidagi ayovsiz jangda Sohibqiron Oltin O'rda xoni To'xtamishni mag'lub etgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm2_11",
+      "category_id": "tarix",
+      "question": "Xorazmda 305-995-yillarda hukmronlik qilgan sulola nima deb atalgan?",
+      "options":[
+        "Afrig'iylar",
+        "Xorazmshohlar (Anushteginiylar)",
+        "Ma'muniylar",
+        "Eftaliylar"
+      ],
+      "correct_index": 0,
+      "explanation": "Afrig'iylar sulolasi Xorazmda eng uzoq (305-995-yillar) hukmronlik qilgan qadimgi mahalliylashgan sulolalardan biridir.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm2_12",
+      "category_id": "tarix",
+      "question": "VIII asrning 70-yillarida (776-783-yillarda) Movarounnahrda arab xalifaligiga qarshi ko'tarilgan 'Muqanna qo'zg'oloni' (Oq kiyimlilar) asosan qaysi hududlarda keng quloch yoydi?",
+      "options":[
+        "Qashqadaryo va Samarqand vohalarida",
+        "Farg'ona va Shosh viloyatlarida",
+        "Xorazm va Urganchda",
+        "Termiz va Xuttalonda"
+      ],
+      "correct_index": 0,
+      "explanation": "Qo'zg'olonning asosiy tayanch nuqtasi Naxshab (Qashqadaryo) yaqinidagi Som tog'idagi qal'a va Samarqand hududlari bo'lgan.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm2_13",
+      "category_id": "tarix",
+      "question": "Turkiston general-gubernatorligi qachon va kimning farmoni bilan tashkil etilgan?",
+      "options":[
+        "1867-yil, imperator Aleksandr II",
+        "1865-yil, M. Chernyayev",
+        "1868-yil, K. Kaufman",
+        "1876-yil, M. Skobelev"
+      ],
+      "correct_index": 0,
+      "explanation": "1867-yil 11-iyuldagi Rossiya imperatori Aleksandr II farmoni bilan Orenburg general-gubernatorligidan ajratib olingan holda Turkiston general-gubernatorligi tashkil etilgan.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm2_14",
+      "category_id": "tarix",
+      "question": "Aleksandr Makedonskiy bosqiniga qahramonlarcha qarshilik ko'rsatgan Spitamen mil. avv. 328-yilda qanday halok bo'ldi?",
+      "options":[
+        "Ko'chmanchi massagetlar tomonidan xiyonatkorona o'ldirildi",
+        "Yunon-makedon jangchilariga asir tushib, qatl etildi",
+        "O'zining yaqin safdoshi Datafarn tomonidan zaharlandi",
+        "Marokanda qamalida jarohatlanib vafot etdi"
+      ],
+      "correct_index": 0,
+      "explanation": "Spitamen o'ziga ittifoqchi bo'lgan ko'chmanchilar (massagetlar) boshliqlari tomonidan xiyonat tufayli o'ldirilgan va uning boshi Makedonskiyga yuborilgan.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "tm2_15",
+      "category_id": "tarix",
+      "question": "Qadimgi Xorazmning dastlabki yozuv yodgorliklari (mil. avv. IV-III asrlarga oid oromiy yozuvi asosida yozilgan jom parchalari) qaysi yodgorlikdan topilgan?",
+      "options":[
+        "Qo'yqirilganqal'a",
+        "Tuproqqal'a",
+        "Jonbosqal'a",
+        "Ayozqal'a"
+      ],
+      "correct_index": 0,
+      "explanation": "Miloddan avvalgi IV-III asrlarga doir sopol idish qisqichlaridagi eng qadimgi xorazmiy yozuvi Qo'yqirilganqal'a xarobalaridan topilgan. Tuproqqal'a yozuvlari esa ancha keyinroq (milodiy III asr) yozilgan.",
+      "time_limit_sec": 30
+    }
+  ]
+}

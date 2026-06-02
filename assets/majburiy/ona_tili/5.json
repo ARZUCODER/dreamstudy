@@ -1,0 +1,149 @@
+{
+  "id": "ot_5",
+  "category_id": "ona_tili",
+  "title": "Majburiy fan: Ona tili (5-variant)",
+  "description": "Oliygohlarga kirish uchun 10 ta maxsus ona tili savollari. Oson, o'rta va murakkab darajalarni o'z ichiga oladi.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "ot_5_1",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'z imlo qoidalariga ko'ra to'g'ri yozilgan?",
+      "options":[
+        "Tarraqiyot",
+        "Taraqqiyot",
+        "Taraqiyot",
+        "Tarraqqiyot"
+      ],
+      "correct_index": 1,
+      "explanation": "Taraqqiyot so'zi bir dona 'r' va ikkita 'q' undoshi bilan yoziladi. Bu imlo lug'atida qat'iy belgilangan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_5_2",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda faqat tub so'zlar berilgan?",
+      "options":[
+        "Suvchi, toshloq, guli",
+        "Gulzor, kitob, daftar",
+        "Suv, tosh, gul",
+        "Qalam, daftarlar, maktab"
+      ],
+      "correct_index": 2,
+      "explanation": "Tub so'zlar tarkibida so'z yasovchi qo'shimcha bo'lmagan, asosiy ma'no anglatuvchi eng kichik qismdir. Suv, tosh, gul aynan shunday so'zlar.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_5_3",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatordagi barcha so'zlar faqat jarangsiz undoshlardan tashkil topgan?",
+      "options":[
+        "Bahor, yoz, kuz",
+        "Qish, cho'p, pat",
+        "Osmon, quyosh, havo",
+        "Kitob, daftar, qalam"
+      ],
+      "correct_index": 1,
+      "explanation": "Qish (q, sh), cho'p (ch, p), pat (p, t) so'zlaridagi barcha undoshlar talaffuz paytida un paychalari titramaydigan jarangsiz undoshlardir.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_5_4",
+      "category_id": "ona_tili",
+      "question": "Qaysi gapda ko'rsatish olmoshi qatnashgan?",
+      "options":[
+        "Kimdir eshikni taqillatdi.",
+        "Hamma o'z ishini qilsin.",
+        "Ular ertaga yetib kelishadi.",
+        "Ana shu kitobni kecha o'qib chiqdim."
+      ],
+      "correct_index": 3,
+      "explanation": "U, bu, shu, o'sha, ana shu, mana bu kabi olmoshlar shaxs yoki narsani ko'rsatish uchun ishlatiluvchi ko'rsatish olmoshlari hisoblanadi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_5_5",
+      "category_id": "ona_tili",
+      "question": "Kesimi ot bilan ifodalangan gapni toping.",
+      "options":[
+        "Uning eng katta maqsadi - a'lochi bo'lish.",
+        "Mening akam - mohir usta.",
+        "Biz kechqurun yetib keldik.",
+        "Bugun havo birdaniga isib ketdi."
+      ],
+      "correct_index": 1,
+      "explanation": "'Usta' so'zi shaxsni bildiruvchi otdir va u 'Mening akam kim?' degan so'roqqa javob bo'lib ot-kesim vazifasini bajarmoqda.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_5_6",
+      "category_id": "ona_tili",
+      "question": "\"Qo'y og'zidan cho'p olmagan\" iborasining ma'nosi qaysi qatorda to'g'ri izohlangan?",
+      "options":[
+        "Ko'p gapiradigan, sermahmad",
+        "Ishyoqmas, dangasa",
+        "Juda yuvosh, yuposh",
+        "O'ta ayyor, quv"
+      ],
+      "correct_index": 2,
+      "explanation": "Bu ibora odatda hech kimga ozori yetmaydigan, juda beozor, yuvosh insonlarni ta'riflash uchun ishlatiladi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_5_7",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda nisbiy sifat ishtirok etgan?",
+      "options":[
+        "Bog'da qip-qizil olmalar g'arq pishgan.",
+        "Keng xonada faqat bitta stol turardi.",
+        "Uzun bo'yli yigit xonaga kirdi.",
+        "Akam kecha devoriy kalendar xarid qildi."
+      ],
+      "correct_index": 3,
+      "explanation": "Nisbiy sifat belgini boshqa bir narsa orqali ifodalaydi va ularni darajalab bo'lmaydi (eng devoriy, devoriyroq deb bo'lmaydi). Devoriy - devorga oid ma'nosidagi nisbiy sifat.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_5_8",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda payt ergash gapli qo'shma gap berilgan?",
+      "options":[
+        "Bahor kelgach, butun tabiat o'zgardi.",
+        "U shunday tez yugurdiki, changi chiqib ketdi.",
+        "Kim birinchi yetib kelsa, shu mukofotni oladi.",
+        "Men bilamanki, sen yaxshi inson bo'lasan."
+      ],
+      "correct_index": 0,
+      "explanation": "'-gach' qo'shimchasi orqali ergash gap bosh gapga tobe qilib bog'lanmoqda va qachon? (bahor kelgach) so'rog'iga javob bo'lmoqda.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_5_9",
+      "category_id": "ona_tili",
+      "question": "Nutq uslublaridan ilmiy uslubga xos bo'lgan belgi qaysi qatorda to'g'ri ko'rsatilgan? (Murakkab)",
+      "options":[
+        "His-hayajon, obrazlilik va ta'sirchanlik",
+        "Rasmiylik, qoliplashganlik va xolislik",
+        "Mantiqiylik, aniqlik va atamalarning faolligi",
+        "Oddiylik, erkinlik va shevaga xoslik"
+      ],
+      "correct_index": 2,
+      "explanation": "Ilmiy uslub aniq faktlarga, mantiqiy xulosalarga tayanadi. Unda so'zlar faqat o'z ma'nosida ishlatiladi va terminlar (atamalar) faol qatnashadi.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_5_10",
+      "category_id": "ona_tili",
+      "question": "\"Tinimsiz\" so'zining yasalish asosi qaysi so'z turkumiga oid? (O'ta murakkab)",
+      "options": [
+        "Fe'l",
+        "Sifat",
+        "Ot",
+        "Ravish"
+      ],
+      "correct_index": 2,
+      "explanation": "Yasalish asosi - so'zning oxirgi yasovchisi qo'shilishidan oldingi holati. Tinimsiz so'zi 'tinim' so'ziga '-siz' qo'shish orqali yasalgan. O'zak 'tin' fe'li bo'lsa-da, yasalish asosi 'tinim' otdir.",
+      "time_limit_sec": 45
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "lessons": [
+    {
+      "id": "phys_1",
+      "title": "1-dars: Kinematikaga kirish",
+      "description": "Fizika nima va u qanday o'lchamlar bilan ishlaydi.",
+      "theory": "### Fizika nima?\nFizika - tabiat sirlari, modda tuzilishi va undagi o'zgarishlarni o'rganuvchi asosiy fan.\n\n**Xalqaro Birliklar Sistemasi (SI):**\n- Uzunlik: metr (m)\n- Massa: kilogramm (kg)\n- Vaqt: soniya (s)\n- Harorat: Kelvin (K)\n- Tok kuchi: Amper (A)",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "phys_q1_1",
+          "text": "SI sistemasida vaqtning o'lchov birligi nima?",
+          "options": ["Minut", "Soniya (Sekund)", "Soat", "Kun"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q1_2",
+          "text": "Fizika fani nimani o'rganadi?",
+          "options": ["Tirik mavjudotlarni", "O'simliklar tuzilishini", "Tabiat sirlari, modda tuzilishi va qonuniyatlarini", "Til qoidalarini"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q1_3",
+          "text": "Xalqaro Birliklar Sistemasi qisqacha qanday belgilanadi?",
+          "options": ["XBS", "SI (Systeme International)", "GOST", "ISO"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q1_4",
+          "text": "Uzunlikning SI sistemasidagi asosiy o'lchov birligi nima?",
+          "options": ["Kilometr", "Santimetr", "Metr", "Millimetr"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q1_5",
+          "text": "Massa SI sistemasida qanday birlikda o'lchanadi?",
+          "options": ["Gramm", "Tonna", "Kilogramm (kg)", "Punt"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q1_6",
+          "text": "Xalqaro sistemada harorat qanday birlikda hisoblanadi?",
+          "options": ["Selsiy (C)", "Farengeyt (F)", "Kelvin (K)", "Joul (J)"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q1_7",
+          "text": "Elektr tok kuchi qaysi birlikda o'lchanadi?",
+          "options": ["Volt", "Vatt", "Amper", "Om"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q1_8",
+          "text": "Fizika so'zi qaysi tildan olingan va qanday ma'noni bildiradi?",
+          "options": ["Lotincha 'kuch'", "Yunoncha 'tabiat' (physis)", "Inglizcha 'jism'", "Arabcha 'ilm'"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q1_9",
+          "text": "Kinematika bo'limi nimani o'rganadi?",
+          "options": ["Harorat o'zgarishini", "Yorug'likni", "Harakatni keltirib chiqaruvchi sabablarni hisobga olmasdan jism harakatini", "Magnit maydonini"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q1_10",
+          "text": "1 metr necha santimetrga teng?",
+          "options": ["10", "100", "1000", "10000"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "phys_2",
+      "title": "2-dars: Tekis harakat va tezlik",
+      "description": "Jismning bir xil tezlikdagi harakati qonuniyati.",
+      "theory": "### Tekis harakat\nJism har qanday teng vaqt oraliqlarida bir xil masofani bosib o'tsa, bu tekis harakat deyiladi.\n\n**Tezlik (v):** \nJismning 1 soniyada bosib o'tgan masofasidir. Formula: `v = S / t` (bu yerda S - masofa, t - vaqt).\n\nMisol: Avtomobil 2 soatda 100 km yursa, uning tezligi 50 km/soat bo'ladi.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "phys_q2_1",
+          "text": "Tezlikni topish formulasi qaysi?",
+          "options": ["v = S * t", "v = S / t", "v = t / S", "v = S + t"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q2_2",
+          "text": "Tezlik qaysi harf bilan belgilanadi?",
+          "options": ["S", "t", "v", "a"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q2_3",
+          "text": "Agar jism teng vaqt oraliqlarida bir xil masofa bosib o'tsa, bu qanday harakat deyiladi?",
+          "options": ["Aylanma harakat", "Tekis harakat", "Tezlanuvchan harakat", "Erkin tushish"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q2_4",
+          "text": "Masofa (Yo'l) odatda qaysi harf bilan belgilanadi?",
+          "options": ["v", "t", "S (yoki l)", "m"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q2_5",
+          "text": "Vaqt qaysi harf bilan belgilanadi?",
+          "options": ["t", "S", "v", "F"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "phys_q2_6",
+          "text": "Jism 3 soatda 150 km yo'l yurdi. Uning tezligi qancha?",
+          "options": ["153 km/soat", "50 km/soat", "450 km/soat", "147 km/soat"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q2_7",
+          "text": "Tezlikning SI sistemasidagi asosiy o'lchov birligi nima?",
+          "options": ["km/soat", "metr/soniya (m/s)", "m/minut", "sm/soat"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q2_8",
+          "text": "S = v * t formulasi yordamida nimani topish mumkin?",
+          "options": ["Tezlikni", "Vaqtni", "Bosib o'tilgan masofani", "Tezlanishni"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q2_9",
+          "text": "Vaqtni topish formulasi qaysi?",
+          "options": ["t = S / v", "t = S * v", "t = v / S", "t = S + v"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "phys_q2_10",
+          "text": "Velosipedchi 5 m/s tezlik bilan 10 soniya harakatlandi. U qancha masofa bosib o'tgan?",
+          "options": ["2 metr", "50 metr", "15 metr", "0.5 metr"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "phys_3",
+      "title": "3-dars: Tezlanish",
+      "description": "Tezlikning vaqt o'tishi bilan o'zgarishi.",
+      "theory": "### Tezlanish nima?\nAgar jism tekis harakat qilmasa (tezlashsa yoki sekinlashsa), uning tezlanishi bo'ladi. U `a` harfi bilan belgilanadi.\n\nFormula: `a = (v - v0) / t` (Bu yerda v - oxirgi tezlik, v0 - boshlang'ich tezlik).\n\n**Erkin tushish tezlanishi (g):** Yerdagi barcha jismlar tortishish kuchi sababli 9.8 m/s² tezlanish bilan tushadi.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "phys_q3_1",
+          "text": "Yerda erkin tushish tezlanishi qanchaga teng?",
+          "options": ["10 m/s", "8.9 m/s²", "9.8 m/s²", "98 m/s"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q3_2",
+          "text": "Tezlanish qaysi harf bilan belgilanadi?",
+          "options": ["t", "a", "v", "g"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q3_3",
+          "text": "Tezlanishning o'lchov birligi nima?",
+          "options": ["m/s", "m*s", "m/s²", "m²/s"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q3_4",
+          "text": "Tezlikning bir soniya ichida qanchaga o'zgarishi nima deb ataladi?",
+          "options": ["Bosib o'tilgan yo'l", "Vaqt", "Tezlanish", "Kuch"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q3_5",
+          "text": "a = (v - v0) / t formulada v0 nimani anglatadi?",
+          "options": ["Oxirgi tezlikni", "Boshlang'ich tezlikni", "Tezlanishni", "Vaqtni"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q3_6",
+          "text": "Avtomobil joyidan (v0=0) qo'zg'alib, 5 soniyada tezligini 20 m/s ga yetkazdi. Uning tezlanishi qancha?",
+          "options": ["4 m/s²", "100 m/s²", "15 m/s²", "25 m/s²"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "phys_q3_7",
+          "text": "Agar jismning tezligi o'zgarmasdan qolsa, uning tezlanishi nechaga teng bo'ladi?",
+          "options": ["1 ga", "Jism tezligiga teng", "0 ga", "9.8 ga"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q3_8",
+          "text": "Erkin tushish tezlanishi odatda qaysi harf bilan belgilanadi?",
+          "options": ["a", "f", "g", "v"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q3_9",
+          "text": "Tormozlanish jarayonida tezlanishning ishorasi qanday bo'ladi?",
+          "options": ["Musbat (+)", "Manfiy (-)", "Nol", "Cheksiz"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q3_10",
+          "text": "Jism vakuumda erkin tushganda uning massasi tushish tezligiga ta'sir qiladimi?",
+          "options": ["Ha, og'ir jism tezroq tushadi", "Yo'q, barcha jismlar bir xil tezlanish bilan tushadi", "Ha, yengil jism tezroq tushadi", "Faqat shamol bo'lmasa ta'sir qiladi"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "phys_4",
+      "title": "4-dars: Nyutonning 1-qonuni",
+      "description": "Inersiya qonuni va uning hayotdagi ahamiyati.",
+      "theory": "### Nyutonning 1-qonuni (Inersiya qonuni)\nAgar jismga boshqa jismlar ta'sir etmasa yoki ularning ta'siri o'zaro muvozanatlashgan bo'lsa, jism o'zining tinch holatini yoki to'g'ri chiziqli tekis harakatini saqlab qoladi.\n\nBu qoida hayotimizda xavfsizlik kamari qanday ishlashini tushuntiradi. Mashina tormoz berganda inson tanasi inersiya sababli oldinga qarab harakatlanishda davom etadi.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "phys_q4_1",
+          "text": "Nyutonning 1-qonuni fanda qanday nom bilan mashhur?",
+          "options": ["Tortishish qonuni", "Inersiya qonuni", "Ta'sir va aks ta'sir", "Tezlanish qonuni"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q4_2",
+          "text": "Inersiya nima?",
+          "options": ["Jismning og'irligi", "Jismning o'z tezligi va holatini saqlab qolish xususiyati", "Tezlanish bilan harakatlanish", "Yerga tortilish kuchi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q4_3",
+          "text": "Agar jismga hech qanday kuch ta'sir etmasa, u qanday harakat qiladi?",
+          "options": ["Sekinlashadi va to'xtaydi", "Tinch turadi yoki tekis to'g'ri chiziqli harakatlanadi", "Aylanma harakat qiladi", "Tezlanish oladi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q4_4",
+          "text": "Avtomobil keskin tormozlanganda, ichidagi odam qaysi tomonga harakatlanadi?",
+          "options": ["Orqaga", "Oldinga", "Yon tomonga", "Joyida qoladi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q4_5",
+          "text": "Avtomobil joyidan keskin qo'zg'alganda, odam qaysi tomonga egiladi?",
+          "options": ["Oldinga", "Orqaga", "Tepaga", "O'zgarmaydi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q4_6",
+          "text": "Xavfsizlik kamari asosan qaysi qonun sababli hayotimizni saqlab qoladi?",
+          "options": ["Nyutonning 2-qonuni", "Arximed qonuni", "Nyutonning 1-qonuni (Inersiya)", "Paskal qonuni"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q4_7",
+          "text": "Inersiya qonuni birinchi bo'lib qaysi olim tomonidan kashf qilingan (Nyutondan oldin)?",
+          "options": ["Albert Eynshteyn", "Galileo Galiley", "Arximed", "Nikola Tesla"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q4_8",
+          "text": "Jismning inersiyasini miqdoriy jihatdan qaysi kattalik belgilaydi?",
+          "options": ["Hajm", "Tezlik", "Massa", "Harorat"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q4_9",
+          "text": "Muz ustida sirpanayotgan shayba nima uchun uzoq vaqt to'xtamaydi?",
+          "options": ["Chunki unga kuch ta'sir qilmaydi", "Chunki ishqalanish kuchi juda kam bo'lib, inersiya tufayli harakatini saqlaydi", "Chunki massasi yo'q", "Chunki u yerga tortilmaydi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q4_10",
+          "text": "Nyuton mexanikasi qanday tezlikdagi jismlar uchun o'rinli?",
+          "options": ["Yorug'lik tezligidagi jismlar uchun", "Yorug'lik tezligidan ancha kichik tezlikdagi oddiy jismlar uchun", "Faqat kosmik jismlar uchun", "Atom va elektronlar uchun"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "phys_5",
+      "title": "5-dars: Nyutonning 2-qonuni",
+      "description": "Kuch, massa va tezlanish bog'liqligi.",
+      "theory": "### Nyutonning 2-qonuni\nJism oladigan tezlanish unga ta'sir etuvchi kuchga to'g'ri proporsional, uning massasiga esa teskari proporsional.\n\n**Formula:** `F = m * a` (Bu yerda F - kuch, m - massa, a - tezlanish).\nKuchning SI dagi o'lchov birligi Nyuton (N) deb ataladi. 1 N bu 1 kg massali jismga 1 m/s² tezlanish bera oladigan kuchdir.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "phys_q5_1",
+          "text": "Kuchning formulasi qaysi javobda to'g'ri ko'rsatilgan?",
+          "options": ["F = m / a", "F = m + a", "F = m * a", "F = a / m"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q5_2",
+          "text": "Kuch qaysi harf bilan belgilanadi?",
+          "options": ["m", "a", "F", "P"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q5_3",
+          "text": "Kuchning SI sistemasidagi o'lchov birligi nima?",
+          "options": ["Kilogramm", "Joul", "Vatt", "Nyuton (N)"],
+          "correctAnswerIndex": 3
+        },
+        {
+          "id": "phys_q5_4",
+          "text": "Massa ortishi bilan bir xil kuch ostida jism oladigan tezlanish qanday o'zgaradi?",
+          "options": ["Kattalashadi", "Kichrayadi", "O'zgarmaydi", "Nol bo'lib qoladi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q5_5",
+          "text": "Tezlanishni topish formulasi qaysi? (Nyutonning 2-qonunidan kelib chiqib)",
+          "options": ["a = F * m", "a = F / m", "a = m / F", "a = F - m"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q5_6",
+          "text": "Massasi 2 kg bo'lgan jismga 10 N kuch ta'sir qildi. U qanday tezlanish oladi?",
+          "options": ["20 m/s²", "12 m/s²", "5 m/s²", "8 m/s²"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q5_7",
+          "text": "Massani topish uchun qaysi formuladan foydalanish kerak?",
+          "options": ["m = F / a", "m = F * a", "m = a / F", "m = F - a"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "phys_q5_8",
+          "text": "1 Nyuton (1 N) nimaga teng?",
+          "options": ["1 kg * 1 m/s²", "1 kg / 1 m", "1 joul * 1 soniya", "1 gramm * 1 sm"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "phys_q5_9",
+          "text": "Avtomobilga beriladigan itaruvchi kuch 2 marta ortsa, uning tezlanishi qanday o'zgaradi (massasi doimiy)?",
+          "options": ["2 marta kamayadi", "O'zgarmaydi", "2 marta ortadi", "4 marta ortadi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q5_10",
+          "text": "Nyutonning 2-qonuni asosan nimalar o'rtasidagi bog'liqlikni ifodalaydi?",
+          "options": ["Tezlik, vaqt, masofa", "Kuch, massa, tezlanish", "Ish, quvvat, energiya", "Zichlik, hajm, bosim"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "phys_6",
+      "title": "6-dars: Nyutonning 3-qonuni",
+      "description": "Ta'sir va aks ta'sir.",
+      "theory": "### Nyutonning 3-qonuni\nJismlarning o'zaro ta'sir kuchlari miqdor jihatdan doimo teng, lekin yo'nalish jihatdan qarama-qarshidir.\n\n**Formula:** `F1 = -F2`\n\nMisol: Siz devorni 50 N kuch bilan itarsangiz, devor ham sizni aniq 50 N kuch bilan orqaga itaradi. Raketalarning koinotga uchishi aynan shu qonun asosida ishlaydi (gazni orqaga otadi, raketa oldinga uchadi).",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "phys_q6_1",
+          "text": "Jismlarning o'zaro ta'sir kuchi... (Qoidani davom ettiring)",
+          "options": ["Faqat bir tomonga yo'nalgan", "Massaga qarab farq qiladi", "Miqdor jihatdan teng, yo'nalish jihatdan qarama-qarshi", "Nolga teng bo'ladi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q6_2",
+          "text": "Nyutonning 3-qonuni odatda qanday nomlanadi?",
+          "options": ["Ta'sir va aks ta'sir qonuni", "Inersiya qonuni", "Butun olam tortishish qonuni", "Energiya saqlanish qonuni"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "phys_q6_3",
+          "text": "Nyutonning 3-qonuni formulasi qaysi?",
+          "options": ["F = ma", "F1 = F2", "F1 = -F2", "F = mg"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q6_4",
+          "text": "Siz stulni 20 N kuch bilan itarsangiz, stul sizni qanday kuch bilan itaradi?",
+          "options": ["0 N", "10 N", "20 N", "40 N"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q6_5",
+          "text": "F1 = -F2 formulasidagi minus (-) ishorasi nimani anglatadi?",
+          "options": ["Kuchning manfiy ekanligini", "Kuchning kamayishini", "Yo'nalishlarning qarama-qarshiligini", "Xatoni bildiradi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q6_6",
+          "text": "Raketalarning koinotga uchishi qaysi qonunga asoslanadi?",
+          "options": ["Nyutonning 1-qonuni", "Arximed qonuni", "Nyutonning 3-qonuni", "Termodinamika qonunlari"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q6_7",
+          "text": "Qush qanotlari bilan havoni pastga ursa, havo qushni qaysi tomonga ko'taradi?",
+          "options": ["Pastga", "Tepaga", "Oldinga", "Orqaga"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q6_8",
+          "text": "Agar ta'sir kuchlari teng bo'lsa, nima uchun kichik jism uzoqroqqa uchib ketadi?",
+          "options": ["Chunki unga kuch ko'proq ta'sir qiladi", "Kuch teng, lekin massasi kichik bo'lgani uchun tezlanishi katta bo'ladi", "Chunki 3-qonun ishlamaydi", "Bu tasodif"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q6_9",
+          "text": "Yer olmani qanday kuch bilan tortsa, olma Yerni qanday kuch bilan tortadi?",
+          "options": ["Olma tortmaydi", "Xuddi shunday kuch bilan tortadi", "Juda kam kuch bilan tortadi", "Ikkisining kuchi har xil"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q6_10",
+          "text": "Reaktiv harakat mexanizmi asosan qaysi hodisaga tayanadi?",
+          "options": ["Gazlarning yopiq joyda yonishiga", "Gazni kuch bilan orqaga otib, korpusni oldinga siljitishga", "Elektr magnit maydoniga", "Quyosh nurlariga"],
+          "correctAnswerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "phys_7",
+      "title": "7-dars: Og'irlik kuchi va Massa",
+      "description": "Og'irlik va massa orasidagi farqlar.",
+      "theory": "### Massa\nMassa (`m`) bu modda miqdori o'lchovidir va u koinotning hech bir joyida o'zgarmaydi. U kg da o'lchanadi.\n\n### Og'irlik kuchi\nOg'irlik (`P`) bu jismning yer (yoki sayyora) tomonidan tortilish kuchi ta'sirida tayanchga yoki osmaga ko'rsatadigan kuchidir. \n**Formula:** `P = m * g`\nOg'irlik kuch bo'lgani uchun Nyuton (N) da o'lchanadi va u qaysi sayyoradaligiga qarab o'zgaradi (Masalan Oydagi og'irlik Yerdagidan 6 marta kam).",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "phys_q7_1",
+          "text": "Massa qaysi birlikda o'lchanadi?",
+          "options": ["Nyuton (N)", "Kilogramm (kg)", "Djoule (J)", "Metr (m)"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q7_2",
+          "text": "Og'irlik nima?",
+          "options": ["Jismning tarkibidagi modda miqdori", "Jismning tayanchga yoki osmaga ko'rsatadigan kuchi", "Jismning hajmi", "Jismning zichligi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q7_3",
+          "text": "Og'irlik kuchi qaysi birlikda o'lchanadi?",
+          "options": ["Kilogramm", "Nyuton (N)", "Paskal", "Litr"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q7_4",
+          "text": "Og'irlikni topish formulasi qaysi?",
+          "options": ["P = m / g", "P = m * v", "P = m * g", "P = m + g"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q7_5",
+          "text": "Massasi 10 kg bo'lgan jismning yerdagi og'irligi taxminan qancha? (g=9.8 N/kg deb oling)",
+          "options": ["10 N", "100 N (aniqrog'i 98 N)", "1 N", "9.8 N"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q7_6",
+          "text": "Jism kosmosga (vaznsizlik holatiga) olib chiqilganda uning massasi qanday o'zgaradi?",
+          "options": ["Nolga aylanadi", "Kamayadi", "O'zgarmaydi", "Ortadi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q7_7",
+          "text": "Kosmonavt Oyga borganda uning og'irligi (P) va massasi (m) qanday o'zgaradi?",
+          "options": ["Ikkalasi ham o'zgarmaydi", "Massa o'zgaradi, og'irlik o'zgarmaydi", "Massa o'zgarmaydi, og'irlik taxminan 6 marta kamayadi", "Ikkalasi ham kamayadi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q7_8",
+          "text": "Vaznsizlik holati qachon yuz beradi?",
+          "options": ["Jismga faqat shamol ta'sir qilganda", "Jism erkin tushayotganda (tayanch bo'lmaganda)", "Havo harorati ko'tarilganda", "Jism suvga botganda"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q7_9",
+          "text": "Kundalik hayotda tarozida o'lchaydiganimiz aslida nima?",
+          "options": ["Faqat og'irlik", "Massani og'irlik orqali bilib olamiz (Tarozilar kg ko'rsatishga sozlangan)", "Hajm", "Bosim"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q7_10",
+          "text": "Agar lift yuqoriga tezlanish bilan ko'tarilsa, odamning og'irligi qanday o'zgaradi?",
+          "options": ["O'zgarmaydi", "Kamayadi", "Nolga aylanadi", "Ortadi (O'ta yuklanish)"],
+          "correctAnswerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "phys_8",
+      "title": "8-dars: Impuls va uning saqlanish qonuni",
+      "description": "Jism impulsi va harakat miqdori.",
+      "theory": "### Impuls (Harakat miqdori)\nJism massasining uning tezligiga ko'paytmasi impuls deyiladi.\n**Formula:** `p = m * v`\n\n### Impulsning saqlanish qonuni\nYopiq tizimda jismlar o'zaro ta'sirlashganda, ularning impulslari yig'indisi doimiy bo'lib qoladi. Bu to'qnashuvlar tahlilida, bilyard o'yinida va qurol otilganda tepishi (orqaga qaytishi) jarayonlarida keng qollanadi.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "phys_q8_1",
+          "text": "Impuls formulasi qaysi?",
+          "options": ["p = m * a", "p = m * v", "p = F * t", "p = m * g * h"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q8_2",
+          "text": "Impuls yana qanday nom bilan ataladi?",
+          "options": ["Harakat miqdori", "Harakat tezligi", "Inersiya kuchi", "Mexanik ish"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "phys_q8_3",
+          "text": "Impuls qaysi harf bilan belgilanadi?",
+          "options": ["I", "p", "m", "F"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q8_4",
+          "text": "Impulsning o'lchov birligi nima?",
+          "options": ["N/s", "kg * m/s", "Joul", "Vatt"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q8_5",
+          "text": "Massasi 2 kg bo'lgan jism 5 m/s tezlik bilan harakatlanmoqda. Uning impulsi qancha?",
+          "options": ["2.5 kg*m/s", "10 kg*m/s", "7 kg*m/s", "3 kg*m/s"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q8_6",
+          "text": "Tinch turgan jismning impulsi nechaga teng bo'ladi?",
+          "options": ["Massasiga teng", "1 ga teng", "Nolga teng", "Cheksiz"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q8_7",
+          "text": "Impulsning saqlanish qonuni qanday tizimlar uchun o'rinli?",
+          "options": ["Faqat kosmik tizimlar", "Ochiq tizimlar", "Yopiq tizimlar", "Har qanday tizimlar"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q8_8",
+          "text": "Qurol otilganda orqaga tepishi qaysi qonunga asoslanadi?",
+          "options": ["Nyutonning 1-qonuni", "Termodinamika", "Impulsning saqlanish qonuni (va Nyutonning 3-qonuni)", "Guk qonuni"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q8_9",
+          "text": "Ikki jism to'qnashganda impulslar yig'indisi qanday o'zgaradi? (Yopiq tizimda)",
+          "options": ["Ko'payadi", "Nolga aylanadi", "Kamayadi", "Doimiy saqlanib qoladi"],
+          "correctAnswerIndex": 3
+        },
+        {
+          "id": "phys_q8_10",
+          "text": "Katta yuk mashinasi va yengil mashina bir xil tezlikda harakatlanyapti. Qaysi birining impulsi kattaroq?",
+          "options": ["Yengil mashinaniki", "Ikkalasida bir xil", "Yuk mashinasiniki", "Tezlikka bog'liq emas"],
+          "correctAnswerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "phys_9",
+      "title": "9-dars: Mexanik Ish va Quvvat",
+      "description": "Jismni ko'chirishda bajarilgan ish miqdori.",
+      "theory": "### Mexanik ish (A)\nJismga kuch ta'sirida u biron masofaga ko'chsa, mexanik ish bajarilgan hisoblanadi.\n**Formula:** `A = F * s` (A - ish, F - kuch, s - ko'chish). Ish Joullarda (J) o'lchanadi.\n\n### Quvvat (N)\nBajarilgan ishning shu ishni bajarishga ketgan vaqtga nisbati.\n**Formula:** `N = A / t`. Quvvat Vattlarda (W) o'lchanadi.",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "phys_q9_1",
+          "text": "Mexanik ishning o'lchov birligi nima?",
+          "options": ["Vatt (W)", "Nyuton (N)", "Joul (J)", "Paskal (Pa)"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q9_2",
+          "text": "Mexanik ish bajarilishi uchun qanday ikkita shart bajarilishi kerak?",
+          "options": ["Jism massaga ega bo'lishi va qizishi kerak", "Jismga kuch ta'sir qilishi va u ko'chishi (siljishi) kerak", "Tezlik nol bo'lishi kerak", "Vaqt to'xtashi kerak"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q9_3",
+          "text": "Mexanik ish formulasi qaysi?",
+          "options": ["A = F / s", "A = F * s", "A = m * a", "A = P * V"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q9_4",
+          "text": "Agar jismga kuch ta'sir etsa-yu, lekin u siljimasa, bajarilgan ish qancha bo'ladi?",
+          "options": ["Juda katta", "Nolga teng", "Kuchga teng", "Manfiy bo'ladi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q9_5",
+          "text": "Quvvat nima?",
+          "options": ["Ishning qancha vaqt davomida bajarilganligini ko'rsatuvchi kattalik (Ishning bajarilish tezligi)", "Jismning olgan tezlanishi", "Kuchning masofaga ko'paytmasi", "Jismning saqlagan energiyasi"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "phys_q9_6",
+          "text": "Quvvat qanday harf bilan belgilanadi?",
+          "options": ["F", "A", "N (yoki P)", "v"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q9_7",
+          "text": "Quvvatni topish formulasi qaysi?",
+          "options": ["N = A * t", "N = A / t", "N = F / A", "N = F * v"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q9_8",
+          "text": "Quvvatning o'lchov birligi nima?",
+          "options": ["Joul (J)", "Vatt (W)", "Nyuton (N)", "Volt (V)"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q9_9",
+          "text": "Dvigatel 100 J ishni 5 soniyada bajardi. Uning quvvatini toping.",
+          "options": ["500 W", "20 W", "105 W", "95 W"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q9_10",
+          "text": "N = F * v formulasi orqali nimani topsa bo'ladi?",
+          "options": ["Quvvatni (Kuch va tezlik orqali)", "Mexanik ishni", "Impulsni", "Tezlanishni"],
+          "correctAnswerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "phys_10",
+      "title": "10-dars: Mexanik energiya",
+      "description": "Kinetik va Potensial energiya.",
+      "theory": "### Kinetik energiya\nHarakatlanayotgan jismning energiyasi. Tezlik qanchalik katta bo'lsa kinetik energiya ham shuncha ko'p bo'ladi.\n**Formula:** `Ek = (m * v^2) / 2`\n\n### Potensial energiya\nJismning yer sathidan balandlikda bo'lgani uchun o'zida saqlaydigan energiyasi.\n**Formula:** `Ep = m * g * h` (Bu yerda h - balandlik).\n\nMexanikaning oltin qoidasi: To'liq mexanik energiya saqlanib qoladi (Kinetik potensialga aylanadi va aksincha).",
+      "videoUrl": "",
+      "quiz": [
+        {
+          "id": "phys_q10_1",
+          "text": "Jismning balandligi hisobiga ega bo'ladigan energiyasi qanday ataladi?",
+          "options": ["Issiqlik energiyasi", "Kinetik energiya", "Potensial energiya", "Elektr energiyasi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q10_2",
+          "text": "Harakatlanayotgan jism qanday energiyaga ega bo'ladi?",
+          "options": ["Kinetik energiya", "Potensial energiya", "Yorug'lik energiyasi", "Kimyoviy energiya"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "phys_q10_3",
+          "text": "Kinetik energiyani hisoblash formulasi qaysi?",
+          "options": ["E = mgh", "E = mc^2", "Ek = (m * v^2) / 2", "E = F * s"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q10_4",
+          "text": "Potensial energiyani hisoblash formulasi qaysi?",
+          "options": ["Ep = m * v", "Ep = (m * v^2) / 2", "Ep = m * g * h", "Ep = m / h"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q10_5",
+          "text": "Jismning tezligi 2 marta ortsa, uning kinetik energiyasi qanday o'zgaradi?",
+          "options": ["2 marta ortadi", "4 marta ortadi (chunki v^2)", "O'zgarmaydi", "2 marta kamayadi"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q10_6",
+          "text": "Jism qancha balandga ko'tarilsa, uning potensial energiyasi qanday o'zgaradi?",
+          "options": ["Kamayadi", "O'zgarmaydi", "Ortadi", "Nolga aylanadi"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q10_7",
+          "text": "Tosh tepadan pastga erkin tushyapti. Uning energiyalari qanday o'zgaradi?",
+          "options": ["Potensial energiya kinetik energiyaga aylanadi", "Kinetik energiya potensial energiyaga aylanadi", "Ikkala energiya ham yo'qoladi", "Ikkala energiya ham ortadi"],
+          "correctAnswerIndex": 0
+        },
+        {
+          "id": "phys_q10_8",
+          "text": "Mexanik energiya saqlanish qonuni nima deydi?",
+          "options": ["Energiya o'zidan o'zi yo'qoladi", "Yopiq tizimda to'liq mexanik energiya doimiy saqlanib qoladi (bir turdan ikkinchisiga o'tadi)", "Energiya massadan paydo bo'ladi", "Barcha javoblar xato"],
+          "correctAnswerIndex": 1
+        },
+        {
+          "id": "phys_q10_9",
+          "text": "To'liq mexanik energiya nimaga teng?",
+          "options": ["Kinetik va potensial energiyalar ayirmasiga", "Faqat kinetik energiyaga", "Kinetik va potensial energiyalar yig'indisiga (E = Ek + Ep)", "Faqat issiqlik energiyasiga"],
+          "correctAnswerIndex": 2
+        },
+        {
+          "id": "phys_q10_10",
+          "text": "Energiya qaysi birlikda o'lchanadi?",
+          "options": ["Nyuton", "Vatt", "Joul (J)", "Metr"],
+          "correctAnswerIndex": 2
+        }
+      ]
+    }
+  ]
+}

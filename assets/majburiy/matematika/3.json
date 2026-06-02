@@ -1,0 +1,219 @@
+{
+  "id": "mat_majburiy_3",
+  "category_id": "matematika",
+  "title": "Majburiy matematika: 3-variant",
+  "description": "Oliy o'quv yurtlariga kirish uchun majburiy fan blokiga tushadigan aralash qiyinlikdagi testlar to'plami. 3-qism.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "m3_1",
+      "category_id": "matematika",
+      "question": "2,4 / 0,6 + 1,2 * 3 = ?",
+      "options":[
+        "7,6",
+        "6,4",
+        "8,2",
+        "5,6"
+      ],
+      "correct_index": 0,
+      "explanation": "Bo'lish: 2,4 / 0,6 = 4. Ko'paytirish: 1,2 * 3 = 3,6. Qo'shish: 4 + 3,6 = 7,6.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m3_2",
+      "category_id": "matematika",
+      "question": "Do'konda 4 ta ruchka 12 000 so'm turadi. 7 ta shunday ruchka necha so'm turadi?",
+      "options":[
+        "18000",
+        "21000",
+        "24000",
+        "28000"
+      ],
+      "correct_index": 1,
+      "explanation": "1 ta ruchka narxi: 12 000 / 4 = 3 000 so'm. 7 ta ruchka: 7 * 3 000 = 21 000 so'm.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m3_3",
+      "category_id": "matematika",
+      "question": "Kvadratning perimetri 48 sm ga teng. Uning yuzini toping.",
+      "options":[
+        "144",
+        "256",
+        "124",
+        "169"
+      ],
+      "correct_index": 0,
+      "explanation": "Kvadrat tomoni a = 48 / 4 = 12 sm. Yuzi S = 12^2 = 144 sm².",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m3_4",
+      "category_id": "matematika",
+      "question": "5x + 7 = 3x + 19 tenglamani yeching.",
+      "options":[
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correct_index": 2,
+      "explanation": "5x - 3x = 19 - 7, demak 2x = 12. Bundan x = 6.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "m3_5",
+      "category_id": "matematika",
+      "question": "Tovarning narxi 200 000 so'm edi. Uning narxi 15% ga oshirildi. Tovarning yangi narxini toping.",
+      "options":[
+        "215000",
+        "230000",
+        "240000",
+        "250000"
+      ],
+      "correct_index": 1,
+      "explanation": "15% o'sish: 200 000 * 0,15 = 30 000. Yangi narx: 200 000 + 30 000 = 230 000 so'm.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m3_6",
+      "category_id": "matematika",
+      "question": "2 ta kitob va 3 ta daftar 24 000 so'm turadi. 1 ta kitob va 1 ta daftar birgalikda 10 000 so'm turadi. 1 ta kitob qancha turadi?",
+      "options":[
+        "4000",
+        "5000",
+        "6000",
+        "8000"
+      ],
+      "correct_index": 2,
+      "explanation": "k + d = 10000 (shundan d = 10000 - k). 2k + 3d = 24000. 2k + 3(10000 - k) = 24000. 2k + 30000 - 3k = 24000. -k = -6000, k = 6000.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m3_7",
+      "category_id": "matematika",
+      "question": "√75 + √12 - √27 ifodani soddalashtiring.",
+      "options":[
+        "2√3",
+        "3√3",
+        "4√3",
+        "5√3"
+      ],
+      "correct_index": 2,
+      "explanation": "√75 = 5√3, √12 = 2√3, √27 = 3√3. Shunda: 5√3 + 2√3 - 3√3 = 4√3.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m3_8",
+      "category_id": "matematika",
+      "question": "(x - 3)^2 - (x + 3)^2 ifodani soddalashtiring.",
+      "options":[
+        "12x",
+        "-12x",
+        "18",
+        "-18"
+      ],
+      "correct_index": 1,
+      "explanation": "(x^2 - 6x + 9) - (x^2 + 6x + 9) = x^2 - 6x + 9 - x^2 - 6x - 9 = -12x.",
+      "time_limit_sec": 35
+    },
+    {
+      "id": "m3_9",
+      "category_id": "matematika",
+      "question": "To'g'ri burchakli uchburchakning gipotenuzasi 13 ga, bir kateti 5 ga teng. Uchburchakning yuzini toping.",
+      "options":[
+        "30",
+        "60",
+        "32,5",
+        "45"
+      ],
+      "correct_index": 0,
+      "explanation": "Ikkinchi katet Pifagor teoremasiga ko'ra √(13^2 - 5^2) = √144 = 12. Yuzi: S = (a * b) / 2 = (5 * 12) / 2 = 30.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m3_10",
+      "category_id": "matematika",
+      "question": "Arifmetik progressiyada a3 = 10 va a7 = 26. Dastlabki hadni (a1) toping.",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "0"
+      ],
+      "correct_index": 0,
+      "explanation": "a7 - a3 = 4d = 26 - 10 = 16. Bundan d = 4. a1 = a3 - 2d = 10 - 2 * 4 = 10 - 8 = 2.",
+      "time_limit_sec": 40
+    },
+    {
+      "id": "m3_11",
+      "category_id": "matematika",
+      "question": "O'yin toshi (kubik) bir marta tashlanganda, tub son tushish ehtimolligini toping.",
+      "options":[
+        "1/3",
+        "1/2",
+        "2/3",
+        "1/6"
+      ],
+      "correct_index": 1,
+      "explanation": "Kubikdagi raqamlar: 1, 2, 3, 4, 5, 6. Tub sonlar: 2, 3, 5 (jami 3 ta). Ehtimollik: 3 / 6 = 1 / 2.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m3_12",
+      "category_id": "matematika",
+      "question": "To'rtta sonning o'rta arifmetigi 15 ga teng. Agar ularga yana bir son qo'shilsa, o'rta arifmetik 17 ga teng bo'ladi. Qo'shilgan 5-sonni toping.",
+      "options":[
+        "20",
+        "22",
+        "25",
+        "30"
+      ],
+      "correct_index": 2,
+      "explanation": "Dastlabki 4 ta sonning yig'indisi: 4 * 15 = 60. 5 ta sonning yig'indisi: 5 * 17 = 85. Yangi son: 85 - 60 = 25.",
+      "time_limit_sec": 40
+    },
+    {
+      "id": "m3_13",
+      "category_id": "matematika",
+      "question": "|2x - 5| = 7 tenglamaning ildizlari yig'indisini toping.",
+      "options":[
+        "5",
+        "6",
+        "7",
+        "-1"
+      ],
+      "correct_index": 0,
+      "explanation": "1-hol: 2x - 5 = 7 => 2x = 12 => x = 6. 2-hol: 2x - 5 = -7 => 2x = -2 => x = -1. Ildizlar yig'indisi: 6 + (-1) = 5.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m3_14",
+      "category_id": "matematika",
+      "question": "Akmal ma'lum bir ishni Boburga qaraganda 2 marta tez bajaradi. Ular birgalikda ishlab, butun ishni 6 kunda tugatishdi. Akmalning o'zi bu ishni necha kunda tugatadi?",
+      "options": [
+        "8",
+        "9",
+        "12",
+        "18"
+      ],
+      "correct_index": 1,
+      "explanation": "Akmal ishni x kunda, Bobur 2x kunda tugatadi. Birgalikda: 1/x + 1/2x = 1/6. (2+1)/2x = 1/6 => 3/2x = 1/6 => 2x = 18 => x = 9.",
+      "time_limit_sec": 50
+    },
+    {
+      "id": "m3_15",
+      "category_id": "matematika",
+      "question": "Kater daryo oqimi bo'ylab 48 km va oqimga qarshi shuncha masofani bosib o'tish uchun jami 5 soat vaqt sarfladi. Agar daryo oqimining tezligi 4 km/soat bo'lsa, katerning turg'un suvdagi tezligini toping (km/soat). (O'ta murakkab)",
+      "options":[
+        "16",
+        "18",
+        "20",
+        "24"
+      ],
+      "correct_index": 2,
+      "explanation": "Kater tezligi v. Tenglama: 48/(v+4) + 48/(v-4) = 5. Umumiy maxrajga keltirsak: 48(v-4 + v+4) = 5(v^2-16) => 96v = 5v^2 - 80 => 5v^2 - 96v - 80 = 0. Kvadrat tenglama ildizini hisoblasak v = 20 chiqadi.",
+      "time_limit_sec": 70
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "mat_majburiy_6",
+  "category_id": "matematika",
+  "title": "Majburiy matematika: 6-variant",
+  "description": "Oliy o'quv yurtlariga kirish uchun majburiy fan blokiga tushadigan aralash qiyinlikdagi testlar to'plami. 10 ta savol.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "m6_1",
+      "category_id": "matematika",
+      "question": "1,5 * 4 - 2,5 * 2 = ?",
+      "options":[
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_index": 0,
+      "explanation": "Avval ko'paytirish amallari bajariladi: 1,5 * 4 = 6 va 2,5 * 2 = 5. Keyin ayirish: 6 - 5 = 1.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m6_2",
+      "category_id": "matematika",
+      "question": "Kvadratning yuzi 81 sm² ga teng. Uning perimetrini toping.",
+      "options":[
+        "36",
+        "45",
+        "18",
+        "27"
+      ],
+      "correct_index": 0,
+      "explanation": "Kvadrat yuzi S = a² = 81 bo'lsa, tomoni a = 9 sm bo'ladi. Perimetri P = 4 * a = 4 * 9 = 36 sm.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m6_3",
+      "category_id": "matematika",
+      "question": "Sinfda 40 ta o'quvchi bor. Ularning 15 foizi a'lochi. Sinfda nechta a'lochi o'quvchi bor?",
+      "options":[
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correct_index": 2,
+      "explanation": "40 ning 15 foizini topamiz: 40 * (15 / 100) = 40 * 0,15 = 6 ta o'quvchi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m6_4",
+      "category_id": "matematika",
+      "question": "5(x - 2) = 3x + 8 tenglamani yeching.",
+      "options":[
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correct_index": 2,
+      "explanation": "Qavslarni ochamiz: 5x - 10 = 3x + 8. Noma'lumlarni bir tomonga yig'amiz: 5x - 3x = 8 + 10. Shunda 2x = 18 va x = 9.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m6_5",
+      "category_id": "matematika",
+      "question": "3 ta ruchka va 2 ta qalam 16 000 so'm turadi. Bitta ruchka 4 000 so'm bo'lsa, bitta qalam necha so'm turadi?",
+      "options":[
+        "1500",
+        "2000",
+        "2500",
+        "3000"
+      ],
+      "correct_index": 1,
+      "explanation": "3 ta ruchkaning narxi: 3 * 4000 = 12000 so'm. 2 ta qalamning umumiy narxi: 16000 - 12000 = 4000 so'm. Demak, 1 ta qalam: 4000 / 2 = 2000 so'm.",
+      "time_limit_sec": 35
+    },
+    {
+      "id": "m6_6",
+      "category_id": "matematika",
+      "question": "Ifodani soddalashtiring: √50 + √18 - √8",
+      "options":[
+        "5√2",
+        "6√2",
+        "7√2",
+        "8√2"
+      ],
+      "correct_index": 1,
+      "explanation": "Ildiz ostidan ko'paytuvchilarni chiqaramiz: √50 = 5√2, √18 = 3√2, √8 = 2√2. Ularni o'rniga qo'yamiz: 5√2 + 3√2 - 2√2 = 6√2.",
+      "time_limit_sec": 35
+    },
+    {
+      "id": "m6_7",
+      "category_id": "matematika",
+      "question": "Arifmetik progressiyaning birinchi hadi a1 = 4 va ayirmasi d = 3 ga teng. Uning dastlabki 5 ta hadining yig'indisini toping.",
+      "options":[
+        "40",
+        "45",
+        "50",
+        "55"
+      ],
+      "correct_index": 2,
+      "explanation": "Hadlari: 4, 7, 10, 13, 16. Ularning yig'indisi: 4 + 7 + 10 + 13 + 16 = 50. Yoki formula orqali: S5 = (2*4 + 4*3)/2 * 5 = (8 + 12)/2 * 5 = 10 * 5 = 50.",
+      "time_limit_sec": 40
+    },
+    {
+      "id": "m6_8",
+      "category_id": "matematika",
+      "question": "Tomoni 6 ga teng bo'lgan muntazam (teng tomonli) uchburchakning yuzini toping.",
+      "options":[
+        "9√3",
+        "12√3",
+        "18√3",
+        "36√3"
+      ],
+      "correct_index": 0,
+      "explanation": "Muntazam uchburchak yuzi S = (a²√3) / 4 formulasi orqali topiladi. S = (6²√3) / 4 = (36√3) / 4 = 9√3.",
+      "time_limit_sec": 40
+    },
+    {
+      "id": "m6_9",
+      "category_id": "matematika",
+      "question": "Velosipedchi 2 soat shamolga qarshi va 3 soat shamol yo'nalishida harakatlandi. Agar shamol tezligi 2 km/soat, velosipedchining o'z tezligi 12 km/soat bo'lsa, u jami qancha masofani bosib o'tgan?",
+      "options":[
+        "58",
+        "60",
+        "62",
+        "64"
+      ],
+      "correct_index": 2,
+      "explanation": "Shamolga qarshi harakat tezligi: 12 - 2 = 10 km/soat. Shamol yo'nalishidagi tezlik: 12 + 2 = 14 km/soat. Bosib o'tilgan masofalar: 10 * 2 = 20 km va 14 * 3 = 42 km. Jami masofa: 20 + 42 = 62 km.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m6_10",
+      "category_id": "matematika",
+      "question": "Yangi uzilgan qo'ziqorin tarkibida 90% suv bor, quritilganida esa u 12% suvga ega bo'ladi. 22 kg yangi qo'ziqorindan necha kg quritilgan qo'ziqorin olish mumkin? (O'ta murakkab)",
+      "options":[
+        "2,5",
+        "2",
+        "3",
+        "3,5"
+      ],
+      "correct_index": 0,
+      "explanation": "Yangi qo'ziqorindagi quruq modda foizi: 100% - 90% = 10%. Uning massasi: 22 * 0,1 = 2,2 kg. Quritilgan qo'ziqorindagi quruq modda foizi: 100% - 12% = 88%. Quruq modda massasi o'zgarmaydi. Uning umumiy massasi x bo'lsa: 0,88 * x = 2,2. Bundan x = 2,2 / 0,88 = 2,5 kg.",
+      "time_limit_sec": 70
+    }
+  ]
+}

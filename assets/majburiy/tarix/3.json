@@ -1,0 +1,149 @@
+{
+  "id": "tar_majburiy_3",
+  "category_id": "tarix",
+  "title": "O'zbekiston Tarixi - Majburiy blok (3-qism)",
+  "description": "Oliy o'quv yurtlariga kirish uchun 10 ta savoldan iborat yangi testlar (oson, o'rtacha va qiyin daraja qoidasi bo'yicha)",
+  "author": "Dreamstudy AI",
+  "tests":[
+    {
+      "id": "tm3_1",
+      "category_id": "tarix",
+      "question": "O'zbekiston Respublikasi qachon Birlashgan Millatlar Tashkilotiga (BMT) to'laqonli a'zo bo'ldi?",
+      "options":[
+        "1991-yil 31-avgust",
+        "1992-yil 8-dekabr",
+        "1992-yil 2-mart",
+        "1993-yil 1-yanvar"
+      ],
+      "correct_index": 2,
+      "explanation": "O'zbekiston mustaqillikka erishgach, qisqa vaqt ichida jahon hamjamiyati tomonidan e'tirof etildi va 1992-yil 2-martda BMTga a'zo bo'ldi.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm3_2",
+      "category_id": "tarix",
+      "question": "O'zbekiston Respublikasining Davlat madhiyasi to'g'risidagi qonun qachon qabul qilingan?",
+      "options":[
+        "1992-yil 10-dekabr",
+        "1991-yil 18-noyabr",
+        "1992-yil 2-iyul",
+        "1992-yil 8-dekabr"
+      ],
+      "correct_index": 0,
+      "explanation": "Davlat madhiyasi to'g'risidagi qonun 1992-yil 10-dekabrda qabul qilingan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm3_3",
+      "category_id": "tarix",
+      "question": "Buyuk mutafakkir Abu Nasr Forobiy qaysi unvon bilan ulug'langan?",
+      "options":[
+        "Hujjatul-islom",
+        "Muallimus-soniy",
+        "Shamsul-maoliy",
+        "Malikul-kalom"
+      ],
+      "correct_index": 1,
+      "explanation": "Forobiy yunon falsafasini chuqur o'rgangani va sharhlagani uchun Sharqda Arastudan keyingi 'Ikkinchi muallim' (Muallimus-soniy) nomini olgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm3_4",
+      "category_id": "tarix",
+      "question": "Qoraxoniylar davlatiga qachon va kim tomonidan asos solingan?",
+      "options":[
+        "IX asr oxirida Ismoil Somoniy",
+        "X asr o'rtalarida Sutuq Bug'roxon",
+        "XI asrda Saljuqbek",
+        "XII asrda Qoraxon"
+      ],
+      "correct_index": 1,
+      "explanation": "Qoraxoniylar davlatiga X asr o'rtalarida Qashqar va Yettisuv hududlarida Sutuq Bug'roxon tomonidan asos solingan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm3_5",
+      "category_id": "tarix",
+      "question": "Xiva xonligiga 1511-yilda qaysi sulola vakillari rahbarligida asos solingan?",
+      "options":[
+        "Shayboniylar",
+        "Ashtarxoniylar",
+        "Mang'itlar",
+        "Arabshohiylar"
+      ],
+      "correct_index": 3,
+      "explanation": "Xiva xonligiga 1511-yilda Elbarsxon boshchiligidagi ko'chmanchi o'zbeklarning Arabshohiylar (Yodgoriylar) sulolasi asos solgan va XVIII asr oxirigacha hukmronlik qilgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm3_6",
+      "category_id": "tarix",
+      "question": "Dastlabki arab manbalarida 'Movarounnahr' so'zi qanday ma'noni anglatgan?",
+      "options":[
+        "Daryoning u tomoni (naryog'i)",
+        "Ikki daryo oralig'i",
+        "Oltin tuproqli zamin",
+        "Quyosh chiqadigan o'lka"
+      ],
+      "correct_index": 0,
+      "explanation": "Arab istilochilari Amudaryodan kechib o'tib, uning o'ng qirg'og'idagi (Shimoliy) hududlarni 'Movarounnahr', ya'ni 'daryoning u tomoni' deb atashgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm3_7",
+      "category_id": "tarix",
+      "question": "1870-yilda Toshkentda chop etila boshlagan birinchi o'zbek tilidagi rasmiy ro'znoma qanday atalgan?",
+      "options":[
+        "Taraqqiy",
+        "Sadoyi Turkiston",
+        "Turkiston viloyatining gazeti",
+        "Oyna"
+      ],
+      "correct_index": 2,
+      "explanation": "Mustamlaka davrida aholiga rasmiy xabarlarni yetkazish maqsadida 1870-yil 28-apreldan boshlab 'Turkiston viloyatining gazeti' nashr etila boshladi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm3_8",
+      "category_id": "tarix",
+      "question": "Jaloliddin Manguberdining mo'g'ullarga qarshi olib borgan eng yirik to'qnashuvlaridan biri — 'Sind daryosi bo'yidagi jangi' qaysi yilda bo'lib o'tdi?",
+      "options":[
+        "1219-yil",
+        "1220-yil",
+        "1221-yil",
+        "1223-yil"
+      ],
+      "correct_index": 2,
+      "explanation": "1221-yilning noyabrida Jaloliddin Manguberdi Sind (Hind) daryosi bo'yida Chingizxonning asosiy qo'shinlari bilan qurshovda qolib, mardona jang qilgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm3_9",
+      "category_id": "tarix",
+      "question": "Miloddan avvalgi 250-yilda Salavkiylar davlatidan ajralib chiqib, qadimgi O'rta Osiyoda Yunon-Baqtriya davlatiga asos solgan shaxs kim edi?",
+      "options":[
+        "Yevtidem",
+        "Demetriy",
+        "Diodot I",
+        "Geliokl"
+      ],
+      "correct_index": 2,
+      "explanation": "Miloddan avvalgi 250-yilda Salavkiylar davlatining Baqtriyadagi noibi Diodot qo'zg'olon ko'tarib, o'zini mustaqil shoh deb e'lon qildi va Yunon-Baqtriya davlatiga asos soldi.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm3_10",
+      "category_id": "tarix",
+      "question": "Xitoy manbalarida Qadimgi Farg'ona (Dovon) davlatining poytaxti deb e'tirof etilgan Ershi shahri xarobalari hozirgi qaysi manzilgoh o'rnida joylashgan?",
+      "options":[
+        "Quva shahristoni o'rnida",
+        "Pop tumanidagi Munchoytepa o'rnida",
+        "Kosonsoy (Koson) xarobalari o'rnida",
+        "Marhamat tumanidagi Mingtepa yodgorligi o'rnida"
+      ],
+      "correct_index": 3,
+      "explanation": "Arxeologik izlanishlar natijasida Xitoy yilnomalaridagi Ershi shahri hozirgi Andijon viloyati Marhamat tumani hududidagi Mingtepa yodgorligi o'rnida ekanligi isbotlangan.",
+      "time_limit_sec": 30
+    }
+  ]
+}

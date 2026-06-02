@@ -1,0 +1,81 @@
+[{
+  "id": "math_base",
+  "title": "Matematika",
+  "description": "Algebradan tortib oliy matematikagacha bo'lgan to'liq kurs.",
+  "icon": "Calculator",
+  "color": "0xFF10B981",
+  "lessons": []
+},
+  {
+    "id": "physics",
+    "title": "Fizika ",
+    "description": "Koinot, tabiat va moddiy olamning ishlash qonuniyatlari.",
+    "icon": "Atom",
+    "color": "0xFFEC4899",
+    "lessons":[]
+  },
+  {
+    "id": "native_lang",
+    "title": "Ona Tili ",
+    "description": "O'zbek tili grammatikasi, fonetika va imlo qoidalari.",
+    "icon": "Languages",
+    "color": "0xFF06B6D4",
+    "lessons":[]
+  },
+  {
+    "id": "english_ielts",
+    "title": "Ingliz Tili ",
+    "description": "Grammatika, Vocabulary va IELTS ga tayyorgarlik.",
+    "icon": "Languages",
+    "color": "0xFFF43F5E",
+    "lessons":[]
+  },
+  {
+    "id": "history_uzb",
+    "title": "O'zbekiston Tarixi",
+    "description": "Qadimgi davrdan boshlab hozirgi kungacha bo'lgan sivilizatsiya.",
+    "icon": "Atom",
+    "color": "0xFF8B5CF6",
+    "lessons":[]
+  },
+  {
+    "id": "finance",
+    "title": "Biznes va Moliya",
+    "description": "Moliyaviy savodxonlik, investitsiya va daromadni oshirish sirlari.",
+    "icon": "Calculator",
+    "color": "0xFF14B8A6",
+    "lessons":[]
+  },
+  {
+    "id": "flutter_dev",
+    "title": "Flutter Dasturlash",
+    "description": "Dart tili va Flutter orqali mobil ilovalar yaratish kursi.",
+    "icon": "Code",
+    "color": "0xFF0284C7",
+    "lessons":[]
+  },
+  {
+    "id": "python_ai",
+    "title": "Python va Sun'iy Intellekt",
+    "description": "Python asoslari va Machine Learning imkoniyatlari.",
+    "icon": "Code",
+    "color": "0xFFEAB308",
+    "lessons":[]
+  },
+  {
+    "id": "frontend",
+    "title": "Frontend (Web)",
+    "description": "Veb saytlarning interfeysini qanday yasashni o'rganing (HTML, CSS, JS).",
+    "icon": "Code",
+    "color": "0xFFF97316",
+    "lessons":[]
+  },
+  {
+    "id": "cybersec",
+    "title": "Kiberxavfsizlik",
+    "description": "Axborot xavfsizligi, shifrlash va raqamli tahdidlardan himoyalanish.",
+    "icon": "Code",
+    "color": "0xFF6366F1",
+    "lessons": []
+  }
+]

@@ -1,0 +1,149 @@
+{
+  "id": "mat_majburiy_9",
+  "category_id": "matematika",
+  "title": "Majburiy matematika: 9-variant",
+  "description": "Oliy o'quv yurtlariga kirish uchun majburiy fan blokiga tushadigan aralash qiyinlikdagi testlar to'plami. 10 ta savol.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "m9_1",
+      "category_id": "matematika",
+      "question": "(5,4 - 2,4) * 3 + 1,5 = ?",
+      "options":[
+        "10,5",
+        "9,5",
+        "8,5",
+        "11,5"
+      ],
+      "correct_index": 0,
+      "explanation": "Qavs ichi hisoblanadi: 5,4 - 2,4 = 3. Ko'paytirish: 3 * 3 = 9. Qo'shish: 9 + 1,5 = 10,5.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m9_2",
+      "category_id": "matematika",
+      "question": "150 sonining 30% ini toping.",
+      "options":[
+        "35",
+        "40",
+        "45",
+        "50"
+      ],
+      "correct_index": 2,
+      "explanation": "150 ning 30 foizini topish uchun uni 0,3 ga ko'paytiramiz: 150 * 0,3 = 45.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m9_3",
+      "category_id": "matematika",
+      "question": "Muntazam (teng tomonli) uchburchakning perimetri 24 sm ga teng. Uning bitta tomoni uzunligini toping.",
+      "options":[
+        "6",
+        "8",
+        "12",
+        "4"
+      ],
+      "correct_index": 1,
+      "explanation": "Muntazam uchburchakning uchta tomoni teng bo'ladi: P = 3a. 3a = 24 => a = 8 sm.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "m9_4",
+      "category_id": "matematika",
+      "question": "4x - 7 = 2x + 9 tenglamani yeching.",
+      "options":[
+        "8",
+        "6",
+        "9",
+        "7"
+      ],
+      "correct_index": 0,
+      "explanation": "Noma'lumlarni bir tomonga o'tkazamiz: 4x - 2x = 9 + 7. Shunda 2x = 16, x = 8.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m9_5",
+      "category_id": "matematika",
+      "question": "Ishchi 3 soatda 150 000 so'm ishlab topadi. U xuddi shunday ish unumi bilan 8 soatda qancha pul topadi?",
+      "options":[
+        "350000",
+        "400000",
+        "450000",
+        "300000"
+      ],
+      "correct_index": 1,
+      "explanation": "1 soatlik ish haqi: 150000 / 3 = 50000 so'm. 8 soatda: 8 * 50000 = 400000 so'm.",
+      "time_limit_sec": 35
+    },
+    {
+      "id": "m9_6",
+      "category_id": "matematika",
+      "question": "(3^6 * 9) / 27^2 ifodaning qiymatini hisoblang.",
+      "options":[
+        "3",
+        "9",
+        "27",
+        "81"
+      ],
+      "correct_index": 1,
+      "explanation": "Barchasini 3 asosga keltiramiz: 9 = 3^2, 27 = 3^3. Suratda: 3^6 * 3^2 = 3^8. Maxrajda: (3^3)^2 = 3^6. Natija: 3^8 / 3^6 = 3^2 = 9.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "m9_7",
+      "category_id": "matematika",
+      "question": "Ota va o'g'ilning yoshlari yig'indisi 50 yoshga teng. 5 yildan so'ng ota o'g'lidan 3 marta katta bo'ladi. O'g'il hozir necha yoshda?",
+      "options":[
+        "10",
+        "12",
+        "15",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "O'g'il x yosh, ota 50 - x yoshda. 5 yildan so'ng o'g'il x + 5, ota 55 - x yoshda bo'ladi. Tenglama: 55 - x = 3(x + 5) => 55 - x = 3x + 15 => 40 = 4x => x = 10.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m9_8",
+      "category_id": "matematika",
+      "question": "Parallelogrammning qo'shni tomonlari 6 sm va 8 sm ga, ular orasidagi burchak 30° ga teng. Uning yuzini toping.",
+      "options":[
+        "48",
+        "24",
+        "12",
+        "36"
+      ],
+      "correct_index": 1,
+      "explanation": "Parallelogramm yuzi S = a * b * sin(α). S = 6 * 8 * sin(30°) = 48 * 0,5 = 24 sm².",
+      "time_limit_sec": 35
+    },
+    {
+      "id": "m9_9",
+      "category_id": "matematika",
+      "question": "Cheksiz kamayuvchi geometrik progressiyaning barcha hadlari yig'indisi 16 ga, birinchi hadi esa 8 ga teng. Progressiyaning ikkinchi hadini toping.",
+      "options":[
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correct_index": 1,
+      "explanation": "S = b1 / (1 - q) formulasidan q ni topamiz: 16 = 8 / (1 - q) => 1 - q = 8/16 = 1/2. Demak, q = 1/2. Ikkinchi had b2 = b1 * q = 8 * 1/2 = 4.",
+      "time_limit_sec": 45
+    },
+    {
+      "id": "m9_10",
+      "category_id": "matematika",
+      "question": "Oralaridagi masofa 30 km bo'lgan ikki qishloqdan bir-biriga qarab ikki piyoda yo'lga chiqdi va 3 soatdan so'ng uchrashdi. Agar piyodalardan birining tezligi ikkinchisinikidan 2 km/soat ga tezroq bo'lsa, sekinroq yurgan piyodaning tezligini toping (km/soat). (O'ta murakkab)",
+      "options":[
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct_index": 1,
+      "explanation": "Sekin piyoda tezligi v, tezroq piyodaniki v + 2. Ular bir-biriga qarab harakatlanayotgani uchun umumiy tezlik v + v + 2 = 2v + 2. Masofa S = V_umumiy * t => 30 = (2v + 2) * 3 => 10 = 2v + 2 => 2v = 8 => v = 4 km/soat.",
+      "time_limit_sec": 70
+    }
+  ]
+}

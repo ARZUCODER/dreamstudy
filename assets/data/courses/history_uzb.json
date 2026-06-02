@@ -1,0 +1,194 @@
+{
+  "lessons": [
+    {
+      "id": "hist_1",
+      "title": "1-dars: Qadimgi sivilizatsiyalar",
+      "description": "Xorazm, Baqtriya va So'g'diyona davlatlari.",
+      "theory": "### Qadimgi davlatlar\nMarkaziy Osiyo hududida sivilizatsiya juda qadim zamonlarda shakllangan.\n\n**1. Qadimgi Xorazm:**\nMiloddan avvalgi I ming yillikning birinchi yarmida Amudaryoning quyi oqimida paydo bo'lgan. Zardushtiylik dinining muqaddas kitobi 'Avesto' shu hududda yaratilgan deb hisoblanadi.\n\n**2. Baqtriya:**\nSurxondaryo, Janubiy Tojikiston va Shimoliy Afg'oniston hududlarini o'z ichiga olgan. Markazi Baqtra (hozirgi Balx) shahri bo'lgan.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "hist_1_q1", "text": "Zardushtiylik dinining muqaddas kitobi qanday ataladi?", "options": ["Qur'on", "Injil", "Avesto", "Veda"], "correctAnswerIndex": 2 },
+        { "id": "hist_1_q2", "text": "Qadimgi Xorazm qaysi daryo oqimida paydo bo'lgan?", "options": ["Sirdaryo", "Amudaryo", "Zarafshon", "Chirchiq"], "correctAnswerIndex": 1 },
+        { "id": "hist_1_q3", "text": "Baqtriya davlatining markazi qaysi shahar bo'lgan?", "options": ["Marokanda", "Xiva", "Baqtra (Balx)", "Buxoro"], "correctAnswerIndex": 2 },
+        { "id": "hist_1_q4", "text": "Avesto qaysi hududda yaratilgan deb hisoblanadi?", "options": ["Qadimgi Xorazm", "So'g'diyona", "Farg'ona", "Marg'iyona"], "correctAnswerIndex": 0 },
+        { "id": "hist_1_q5", "text": "Baqtriya hududiga hozirgi qaysi viloyatimiz yerlari kirgan?", "options": ["Toshkent", "Qashqadaryo", "Surxondaryo", "Navoiy"], "correctAnswerIndex": 2 },
+        { "id": "hist_1_q6", "text": "Zardushtiylik diniga e'tiqod qiluvchilar nima deb atalgan?", "options": ["Buddistlar", "Olovparastlar (Zardushtiylar)", "Xristianlar", "Musulmonlar"], "correctAnswerIndex": 1 },
+        { "id": "hist_1_q7", "text": "Markaziy Osiyodagi sivilizatsiyalar qachon paydo bo'la boshlagan?", "options": ["Milodiy I asrda", "Miloddan avvalgi I ming yillikda", "Milodiy X asrda", "Milodiy XV asrda"], "correctAnswerIndex": 1 },
+        { "id": "hist_1_q8", "text": "Qadimgi Xorazmning shimoliy hududlarida qanday qabilalar yashagan?", "options": ["Massagetlar va Saklar", "Yunonlar", "Arablar", "Turklar"], "correctAnswerIndex": 0 },
+        { "id": "hist_1_q9", "text": "Baqtra shahrining hozirgi kundagi nomi nima?", "options": ["Termiz", "Qarshi", "Balx", "Hirot"], "correctAnswerIndex": 2 },
+        { "id": "hist_1_q10", "text": "So'g'diyona davlatining markazi asosan qaysi shahar atrofida bo'lgan?", "options": ["Marokanda (Samarqand)", "Kesh", "Naxshab", "Toshkent"], "correctAnswerIndex": 0 }
+      ]
+    },
+    {
+      "id": "hist_2",
+      "title": "2-dars: Iskandar Zulqarnayn yurishlari",
+      "description": "Yunon-Makedon qo'shinlarining O'rta Osiyoga bosqini.",
+      "theory": "### Makedoniyalik Aleksandr\nMiloddan avvalgi 329-yilda Aleksandr (Iskandar Zulqarnayn) Movarounnahrga bostirib kirdi. Mahalliy xalq qattiq qarshilik ko'rsatgan. Xususan, So'g'diyonada Spitamen boshchiligida katta xalq qo'zg'oloni bo'lib o'tdi.\n\nSpitamen qariyb 3 yil davomida yunon bosqinchilariga qarshi mardonavor kurashgan, biroq xiyonat oqibatida halok bo'lgan.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "hist_2_q1", "text": "Makedoniyalik Aleksandrga qarshi So'g'diyonadagi xalq qo'zg'oloniga kim rahbarlik qilgan?", "options": ["Shiroq", "Spitamen", "To'maris", "Jaloliddin Manguberdi"], "correctAnswerIndex": 1 },
+        { "id": "hist_2_q2", "text": "Aleksandr Movarounnahrga qachon bostirib kirdi?", "options": ["Miloddan avvalgi 329-yil", "Milodiy 712-yil", "Miloddan avvalgi 500-yil", "Milodiy 1219-yil"], "correctAnswerIndex": 0 },
+        { "id": "hist_2_q3", "text": "Sharqda Makedoniyalik Aleksandr qanday nom bilan mashhur?", "options": ["Chingizxon", "Iskandar Zulqarnayn", "Amir Temur", "Bobur"], "correctAnswerIndex": 1 },
+        { "id": "hist_2_q4", "text": "Spitamen qo'zg'oloni necha yil davom etgan?", "options": ["1 oy", "11 yil", "3 yil", "10 yil"], "correctAnswerIndex": 2 },
+        { "id": "hist_2_q5", "text": "Spitamen qanday halok bo'lgan?", "options": ["Jangda qahramonlarcha", "Kasallikdan", "Xiyonat oqibatida", "Keksalikdan"], "correctAnswerIndex": 2 },
+        { "id": "hist_2_q6", "text": "Yunon qo'shinlari O'rta Osiyoga qaysi tomondan kirib kelishdi?", "options": ["Shimoldan", "Sharqdan", "Baqtriya orqali (Janubdan)", "G'arbdan"], "correctAnswerIndex": 2 },
+        { "id": "hist_2_q7", "text": "Aleksandr Movarounnahrda o'z hukmronligini mustahkamlash uchun qanday siyosat olib borgan?", "options": ["Mahalliy zodagonlar qizlariga uylanish va shaharlar qurish", "Faqat barchani qatl etish", "Dinga umuman tegmaslik", "O'z qo'shinini tarqatib yuborish"], "correctAnswerIndex": 0 },
+        { "id": "hist_2_q8", "text": "Spitamen rahbarligidagi qo'zg'olon asosan qaysi hududda bo'lib o'tdi?", "options": ["Xorazm", "So'g'diyona", "Farg'ona", "Chag'oniyon"], "correctAnswerIndex": 1 },
+        { "id": "hist_2_q9", "text": "Iskandar Zulqarnayn Sirdaryo bo'yida qanday shahar barpo etgan?", "options": ["Samarqand", "Aleksandriya Esxata (Chekka Iskandariya)", "Buxoro", "Marg'ilon"], "correctAnswerIndex": 1 },
+        { "id": "hist_2_q10", "text": "Movarounnahr atamasi nimani bildiradi?", "options": ["Ikki daryo oralig'i (Amudaryo va Sirdaryo)", "Tog'li hudud", "Cho'l mintaqasi", "Dengiz bo'yi"], "correctAnswerIndex": 0 }
+      ]
+    },
+    {
+      "id": "hist_3",
+      "title": "3-dars: Qang' davlati",
+      "description": "Buyuk Ipak Yo'li yoqasidagi qadimgi Qang' davlati.",
+      "theory": "### Qang' (Qang'yuy) davlati\nMiloddan avvalgi III asrda Sirdaryoning o'rta oqimida tashkil topgan. Xitoy yozma manbalarida u Qang'yuy deb atalgan.\n\nDavlat hududidan Buyuk Ipak Yo'li o'tgan bo'lib, u iqtisodiy va savdo-sotiq jihatdan juda kuchli saltanatga aylangan. Qang' davlatining hukmdori yoz oylarida tog'li hududlarda, qishda esa poytaxt Bityanda yashagan.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "hist_3_q1", "text": "Qang' davlatining poytaxti qaysi shahar bo'lgan?", "options": ["Bityan", "Marokanda", "Baqtra", "Sariqamish"], "correctAnswerIndex": 0 },
+        { "id": "hist_3_q2", "text": "Qang' davlati qachon tashkil topgan?", "options": ["Milodiy I asrda", "Miloddan avvalgi III asrda", "Milodiy X asrda", "Miloddan avvalgi X asrda"], "correctAnswerIndex": 1 },
+        { "id": "hist_3_q3", "text": "Qang' davlati qaysi daryo oqimida joylashgan edi?", "options": ["Amudaryo", "Zarafshon", "Sirdaryo", "Qashqadaryo"], "correctAnswerIndex": 2 },
+        { "id": "hist_3_q4", "text": "Xitoy manbalarida Qang' davlati qanday atalgan?", "options": ["Davan", "Qang'yuy", "Baqtriya", "Yuechji"], "correctAnswerIndex": 1 },
+        { "id": "hist_3_q5", "text": "Nima sababdan Qang' davlati iqtisodiy jihatdan kuchli bo'lgan?", "options": ["Dengiz porti borligi uchun", "Buyuk Ipak Yo'li o'tganligi uchun", "Faqat oltin qazib olgani uchun", "Qulchilik rivojlangani uchun"], "correctAnswerIndex": 1 },
+        { "id": "hist_3_q6", "text": "Qang' hukmdorlari yoz oylarida qayerda yashagan?", "options": ["Poytaxt Bityanda", "Tog'li hududlarda", "Cho'llarda", "Dengiz bo'yida"], "correctAnswerIndex": 1 },
+        { "id": "hist_3_q7", "text": "Qang' davlati aholisi asosan nima bilan shug'ullangan?", "options": ["Chorvachilik va dehqonchilik", "Faqat savdo", "Baliqovlash", "Kemozolik"], "correctAnswerIndex": 0 },
+        { "id": "hist_3_q8", "text": "Qang' davlati bilan bir davrda Farg'ona vodiysida qanday davlat mavjud edi?", "options": ["Davan davlati", "Kushon podsholigi", "Eftaliylar", "Xorazm"], "correctAnswerIndex": 0 },
+        { "id": "hist_3_q9", "text": "Buyuk Ipak yo'li asosan qaysi mamlakatlarni bog'lagan?", "options": ["Xitoyni O'rta Osiyo va Yevropa bilan", "Hindiston va Rossiyani", "Afrika va Osiyoni", "Faqat Xitoy ichida"], "correctAnswerIndex": 0 },
+        { "id": "hist_3_q10", "text": "Qang' hukmdorlari o'z pullarini (tangalarini) zarb qilganmi?", "options": ["Yo'q, pul bo'lmagan", "Ha, Qang' tangalari topilgan", "Faqat Xitoy puli ishlatilgan", "Faqat qog'oz pul bo'lgan"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "hist_4",
+      "title": "4-dars: Arablar bosqini",
+      "description": "O'rta Osiyoning Arab xalifaligi tomonidan fath etilishi.",
+      "theory": "### Qutayba ibn Muslim\nVIII asr boshlarida O'rta Osiyo Arab xalifaligi tomonidan fath etildi. 705-715 yillarda Qutayba ibn Muslim boshchiligidagi arab qo'shinlari Poykand, Buxoro va Samarqand shaharlarini bosib oldi.\n\nBu istilo natijasida mintaqada Islom dini tarqala boshladi va yozuv sifatida arab alifbosi joriy etildi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "hist_4_q1", "text": "O'rta Osiyoni fath etgan mashhur arab sarkardasi kim edi?", "options": ["Tariq ibn Ziyod", "Qutayba ibn Muslim", "Sa'd ibn Abu Vaqqos", "Amr ibn al-Os"], "correctAnswerIndex": 1 },
+        { "id": "hist_4_q2", "text": "Arablar O'rta Osiyoga asosan nechanchi asrda bostirib kirishgan?", "options": ["V asr", "X asr", "VIII asr", "XII asr"], "correctAnswerIndex": 2 },
+        { "id": "hist_4_q3", "text": "Qutayba ibn Muslim boshchiligidagi yurishlar asosan qaysi yillarda bo'lgan?", "options": ["632-640", "705-715", "800-810", "750-760"], "correctAnswerIndex": 1 },
+        { "id": "hist_4_q4", "text": "Arablar istilosi natijasida mintaqada qanday din tarqaldi?", "options": ["Xristianlik", "Buddizm", "Zardushtiylik", "Islom"], "correctAnswerIndex": 3 },
+        { "id": "hist_4_q5", "text": "Movarounnahrni fath etishda arablar qaysi shaharlarni qattiq qarshilik bilan egalladilar?", "options": ["Poykand, Buxoro, Samarqand", "Toshkent, Jizzax", "Termiz, Qarshi", "Andijon, Namangan"], "correctAnswerIndex": 0 },
+        { "id": "hist_4_q6", "text": "Arablar kelgach mintaqada qaysi yozuv joriy etildi?", "options": ["Kirill", "Lotin", "Arab alifbosi", "Runiy"], "correctAnswerIndex": 2 },
+        { "id": "hist_4_q7", "text": "Arablar istilosiga qarshi Buxoroda ko'tarilgan mashhur xalq qo'zg'oloni rahbari kim edi?", "options": ["Muqanna", "Mahmud Torobiy", "Spitamen", "Shiroq"], "correctAnswerIndex": 0 },
+        { "id": "hist_4_q8", "text": "Muqanna boshchiligidagi qo'zg'olon ishtirokchilari nima deb atalgan?", "options": ["Oq kiyimlilar", "Qora kiyimlilar", "Qizil boshlilar", "Yashil tug'lilar"], "correctAnswerIndex": 0 },
+        { "id": "hist_4_q9", "text": "Arab xalifaligining poytaxti Umaviylar davrida qayer bo'lgan?", "options": ["Makka", "Madina", "Damashq", "Bog'dod"], "correctAnswerIndex": 2 },
+        { "id": "hist_4_q10", "text": "Islom dini kirib kelgunga qadar Movarounnahrda asosan qaysi dinga e'tiqod qilingan?", "options": ["Islom", "Zardushtiylik", "Xristianlik", "Iudaizm"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "hist_5",
+      "title": "5-dars: Somoniylar Davlati",
+      "description": "Ismoil Somoniy hukmronligi va Oltin asr.",
+      "theory": "### Somoniylar davlati (819–999)\nBu davlatga Movarounnahrda Asad ibn Somonxudotning nevaralari asos solgan. Davlatning eng qudratli davri Ismoil Somoniy hukmronligi yillariga (892-907) to'g'ri keladi.\n\nPoytaxti Buxoro shahri bo'lgan. Somoniylar davrida ilm-fan, madaniyat (Renassans) juda kuchli rivojlangan, Abu Ali ibn Sino, Forobiy, Beruniy kabi allomalar aynan shu davrning mahsulidir.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "hist_5_q1", "text": "Somoniylar davlatining poytaxti qaysi shahar bo'lgan?", "options": ["Samarqand", "Xiva", "Buxoro", "Toshkent"], "correctAnswerIndex": 2 },
+        { "id": "hist_5_q2", "text": "Somoniylar davlatining eng qudratli hukmdori kim?", "options": ["Nuh ibn Asad", "Ismoil Somoniy", "Ahmad ibn Asad", "Mansur ibn Nuh"], "correctAnswerIndex": 1 },
+        { "id": "hist_5_q3", "text": "Ismoil Somoniy qaysi yillarda hukmronlik qilgan?", "options": ["819-850", "892-907", "950-999", "1000-1015"], "correctAnswerIndex": 1 },
+        { "id": "hist_5_q4", "text": "Somoniylar davrida Movarounnahrda yuz bergan ilmiy yuksalish qanday ataladi?", "options": ["Qora asrlar", "Sharq Renessansi (Uyg'onish davri)", "Sanoat inqilobi", "Madaniy tanazzul"], "correctAnswerIndex": 1 },
+        { "id": "hist_5_q5", "text": "Somoniylar davrida yashab ijod qilgan tibbiyot ilmi sultoni kim?", "options": ["Al-Xorazmiy", "Abu Ali ibn Sino", "Al-Farg'oniy", "Uluğbek"], "correctAnswerIndex": 1 },
+        { "id": "hist_5_q6", "text": "Somoniylar davlatiga kimlar asos solgan?", "options": ["Chingizxon avlodlari", "Temuriylar", "Asad ibn Somonxudotning nevaralari", "Qoraxoniylar"], "correctAnswerIndex": 2 },
+        { "id": "hist_5_q7", "text": "Somoniylar davlatining tili asosan qaysi til hisoblangan?", "options": ["Arab va Fors-Tojik", "Mo'g'ul", "Xitoy", "Yunon"], "correctAnswerIndex": 0 },
+        { "id": "hist_5_q8", "text": "Buxorodagi Ismoil Somoniy maqbarasi qanday me'morchilik namunasidir?", "options": ["Yog'ochdan yasalgan", "Pishig' g'ishtdan qurilgan ilk maqbara", "Toshdan o'yilgan", "Marmar bilan qoplangan"], "correctAnswerIndex": 1 },
+        { "id": "hist_5_q9", "text": "Somoniylar davlati nechanchi yilda qulagan?", "options": ["892 yil", "999 yil", "1219 yil", "1500 yil"], "correctAnswerIndex": 1 },
+        { "id": "hist_5_q10", "text": "Somoniylar davlatini qaysi sulola ag'dargan?", "options": ["Saljuqiylar", "Mo'g'ullar", "Qoraxoniylar", "G'aznaviylar"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "hist_6",
+      "title": "6-dars: Xorazmshohlar va Mo'g'ullar",
+      "description": "Mo'g'ullar istilosi va Jaloliddin Manguberdi.",
+      "theory": "### Xorazmshohlar\nXIII asr boshlarida Xorazmshohlar davlati Muhammad Xorazmshoh davrida juda qudratli edi. Biroq 1219-yilda Chingizxon boshchiligidagi mo'g'ullar O'trorga bostirib kirdi.\n\n### Jaloliddin Manguberdi\nMuhammad Xorazmshohning o'g'li Jaloliddin mo'g'ullarga qarshi 11 yil mardonavor kurashgan. Chingizxon Sind daryosi bo'yidagi jangdan so'ng Jaloliddinning jasoratiga qoyil qolib: \"Otaga shunday o'g'il kerak!\" degan edi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "hist_6_q1", "text": "Chingizxon qo'shinlariga qarshi 11 yil davomida mardonavor kurashgan Xorazm hukmdori kim?", "options": ["Temur Malik", "Jaloliddin Manguberdi", "Najmiddin Kubro", "Mahmud Torobiy"], "correctAnswerIndex": 1 },
+        { "id": "hist_6_q2", "text": "Mo'g'ullar Movarounnahrga nechanchi yilda bostirib kirdi?", "options": ["1100-yil", "1219-yil", "1336-yil", "1500-yil"], "correctAnswerIndex": 1 },
+        { "id": "hist_6_q3", "text": "Mo'g'ullar istilosi boshlanishiga sabab bo'lgan, savdogarlar o'ldirilgan shahar qaysi?", "options": ["Urganch", "Buxoro", "O'tror", "Samarqand"], "correctAnswerIndex": 2 },
+        { "id": "hist_6_q4", "text": "Jaloliddin Manguberdi kimning o'g'li edi?", "options": ["Alovuddin Muhammad Xorazmshoh", "Takash", "Ilarslon", "Xo'jand hokimi Temur Malik"], "correctAnswerIndex": 0 },
+        { "id": "hist_6_q5", "text": "Chingizxon Jaloliddinning jasoratiga qaysi daryo bo'yidagi jangda qoyil qolgan?", "options": ["Amudaryo", "Sirdaryo", "Sind (Hind)", "Kura"], "correctAnswerIndex": 2 },
+        { "id": "hist_6_q6", "text": "\"Otaga shunday o'g'il kerak!\" degan so'zlarni kim aytgan?", "options": ["Amir Temur", "Chingizxon", "Muhammad Xorazmshoh", "Najmiddin Kubro"], "correctAnswerIndex": 1 },
+        { "id": "hist_6_q7", "text": "Urganch mudofaasiga kim boshchilik qilgan (qahramonona halok bo'lgan shayx)?", "options": ["Najmiddin Kubro", "Ahmad Yassaviy", "Bahouddin Naqshband", "Al-Buxoriy"], "correctAnswerIndex": 0 },
+        { "id": "hist_6_q8", "text": "Jaloliddin qaysi jangda mo'g'ullar ustidan yirik g'alabaga erishadi (so'ngra ixtilof sabab tarqalib ketishadi)?", "options": ["Parvon jangi", "Sind jangi", "Kalka jangi", "O'tror jangi"], "correctAnswerIndex": 0 },
+        { "id": "hist_6_q9", "text": "Xo'jand shahrini mo'g'ullardan mardonavor himoya qilgan qahramon kim?", "options": ["Spitamen", "Temur Malik", "Shiroq", "To'maris"], "correctAnswerIndex": 1 },
+        { "id": "hist_6_q10", "text": "Mo'g'ullar bosqini natijasida mamlakat qanday ahvolga tushdi?", "options": ["Juda rivojlandi", "Shaharlar vayron qilinib, millionlab insonlar qirildi", "Hech narsa o'zgarmadi", "Tinchlik o'rnatildi"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "hist_7",
+      "title": "7-dars: Amir Temur va Temuriylar",
+      "description": "Buyuk sarkarda Amir Temur va uning davlati tarixi.",
+      "theory": "### Amir Temur\nAmir Temur (1336-1405) ulug' o'zbek sarkardasi va davlat arbobi, Movarounnahrni birlashtirib, buyuk saltanatga asos solgan.\n\n**Asosiy ma'lumotlar:**\n- Tug'ilgan joyi: Kesh (hozirgi Shahrisabz) yaqinidagi Xo'ja Ilg'or qishlog'i.\n- Poytaxti: Samarqand.\n- Temur o'z yurishlari orqali Usmoniylar, Oltin O'rda va Dehli sultonligi kabi kuchli davlatlarni mag'lub etgan. U 'Tuzuklar' asari orqali davlat boshqaruvi qoidalarini yozib qoldirgan.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "hist_7_q1", "text": "Amir Temur asos solgan davlatning poytaxti qaysi shahar bo'lgan?", "options": ["Toshkent", "Buxoro", "Samarqand", "Shahrisabz"], "correctAnswerIndex": 2 },
+        { "id": "hist_7_q2", "text": "Amir Temur nechanchi yilda tug'ilgan?", "options": ["1219-yil", "1336-yil", "1405-yil", "1500-yil"], "correctAnswerIndex": 1 },
+        { "id": "hist_7_q3", "text": "Amir Temur qayerda tavallud topgan?", "options": ["Samarqandda", "Kesh (Shahrisabz) yaqinidagi Xo'ja Ilg'or qishlog'ida", "Buxoroda", "Andijonda"], "correctAnswerIndex": 1 },
+        { "id": "hist_7_q4", "text": "Amir Temur davlat boshqaruvi va harbiy san'at qoidalarini qaysi asarida yozib qoldirgan?", "options": ["Boburnoma", "Zafarnoma", "Temur tuzuklari", "Qutadg'u bilig"], "correctAnswerIndex": 2 },
+        { "id": "hist_7_q5", "text": "1402-yilda Anqara jangida Amir Temur qaysi hukmdorni mag'lub etgan?", "options": ["Boyazid Yildirim (Usmoniylar)", "To'xtamish (Oltin O'rda)", "Ilyos Xo'ja", "Mahmud G'aznaviy"], "correctAnswerIndex": 0 },
+        { "id": "hist_7_q6", "text": "Oltin O'rda xoni To'xtamishga qarshi Amir Temurning hal qiluvchi g'alabasi qayerda bo'lgan?", "options": ["Qunduzcha va Terek daryosi janglarida", "Dehli jangida", "Sirdaryo bo'yida", "Urgut tog'larida"], "correctAnswerIndex": 0 },
+        { "id": "hist_7_q7", "text": "Amir Temur vafot etgan joy qayer?", "options": ["Samarqand", "Hirot", "O'tror", "Anqara"], "correctAnswerIndex": 2 },
+        { "id": "hist_7_q8", "text": "Temuriylar davrida Samarqandda rasadxona qildirgan va yulduzlar jadvalini yaratgan olim kim?", "options": ["Al-Xorazmiy", "Mirzo Ulug'bek", "Alisher Navoiy", "Husayn Boyqaro"], "correctAnswerIndex": 1 },
+        { "id": "hist_7_q9", "text": "Hirotda Temuriylar saltanatini boshqargan va madaniyatni yuksaltirgan hukmdor kim?", "options": ["Mirzo Ulug'bek", "Husayn Boyqaro", "Shohrux Mirzo", "Zahiriddin Muhammad Bobur"], "correctAnswerIndex": 2 },
+        { "id": "hist_7_q10", "text": "Amir Temurning davlat gerbida nima tasvirlangan edi?", "options": ["Burgut", "Uchta halqa", "Arslon va Quyosh", "Qilich"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "hist_8",
+      "title": "8-dars: Shayboniylar va Ashtarxoniylar",
+      "description": "Movarounnahrda ko'chmanchi o'zbeklar hukmronligi.",
+      "theory": "### Shayboniylar davlati\n1500-yilda Movarounnahrga Muhammad Shayboniyxon boshchiligidagi ko'chmanchi o'zbeklar kirib kelib, Temuriylar hukmronligiga chek qo'ydi.\n\nShayboniylar va ulardan so'ng kelgan Ashtarxoniylar (Joniylar) hukmronligi davrida davlat asta-sekin parchalanib, Buxoro, Xiva va keyinchalik Qo'qon kabi uchta mustaqil xonliklarga bo'linib ketdi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "hist_8_q1", "text": "1500-yilda Temuriylar davlatiga chek qo'ygan hukmdor kim?", "options": ["Ubaydullaxon", "Bobur", "Muhammad Shayboniyxon", "Abdullaxon II"], "correctAnswerIndex": 2 },
+        { "id": "hist_8_q2", "text": "Muhammad Shayboniyxon boshchiligidagi qabilalar qayerdan kirib kelgan?", "options": ["Hindistondan", "Dashti Qipchoqdan (Shimoldan)", "Erondan", "Xitoydan"], "correctAnswerIndex": 1 },
+        { "id": "hist_8_q3", "text": "Shayboniylardan keyin Buxoro taxtiga qaysi sulola keldi?", "options": ["Mang'itlar", "Ashtarxoniylar (Joniylar)", "Qo'ng'irotlar", "Temuriylar"], "correctAnswerIndex": 1 },
+        { "id": "hist_8_q4", "text": "Shayboniylar va Ashtarxoniylar davrida Movarounnahr qanday holatga keldi?", "options": ["Kuchli yagona imperiyaga aylandi", "Juda rivojlanib ketdi", "Parchalanib xonliklarga bo'linib ketdi", "Boshqa davlatga qo'shildi"], "correctAnswerIndex": 2 },
+        { "id": "hist_8_q5", "text": "O'zbek xonliklari nechta edi?", "options": ["2 ta", "3 ta (Buxoro, Xiva, Qo'qon)", "4 ta", "1 ta yagona xonlik"], "correctAnswerIndex": 1 },
+        { "id": "hist_8_q6", "text": "Zahiriddin Muhammad Bobur Movarounnahrni Shayboniyxondan qaytarib olishga uringanmi?", "options": ["Ha, bir necha marta urunib, oxiri Hindistonga ketgan", "Yo'q, u Eronni tanlagan", "U Shayboniyxon bilan do'stlashgan", "U Movarounnahrga umuman qiziqmagan"], "correctAnswerIndex": 0 },
+        { "id": "hist_8_q7", "text": "Buxoro xonligida Ashtarxoniylar sulolasi qachon boshlandi?", "options": ["1500-yil", "1599-1601 yillar", "1709-yil", "1868-yil"], "correctAnswerIndex": 1 },
+        { "id": "hist_8_q8", "text": "Qaysi Shayboniy hukmdor davrida Buxoro xonligi eng kuchaygan va hududlar birlashtirilgan edi?", "options": ["Abdullaxon II", "Ubaydullaxon", "Abdulazizxon", "Subhonqulixon"], "correctAnswerIndex": 0 },
+        { "id": "hist_8_q9", "text": "Xiva xonligini qaysi o'zbek urug'i (sulolasi) boshqargan (eng oxirgi davrda)?", "options": ["Minglar", "Mang'itlar", "Qo'ng'irotlar", "Yuzlar"], "correctAnswerIndex": 2 },
+        { "id": "hist_8_q10", "text": "Buxoro amirligida qaysi sulola oxirgi bo'lib hukmronlik qilgan (1920-yilgacha)?", "options": ["Shayboniylar", "Ashtarxoniylar", "Mang'itlar", "Minglar"], "correctAnswerIndex": 2 }
+      ]
+    },
+    {
+      "id": "hist_9",
+      "title": "9-dars: Chor Rossiyasi istilosi",
+      "description": "Turkiston general-gubernatorligi tashkil etilishi.",
+      "theory": "### Rossiya imperiyasining bosqini\nXIX asrning ikkinchi yarmida (1865-1876 yillar oralig'ida) Chor Rossiyasi O'rta Osiyoga yurish boshladi va Qo'qon, Buxoro va Xiva xonliklarini bo'ysundirdi.\n\n1867-yilda egallangan yerlarda poytaxti Toshkent bo'lgan Turkiston general-gubernatorligi tashkil etildi. Bu bilan O'rta Osiyo Rossiya imperiyasining xomashyo (paxta) bazasiga aylanib qoldi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "hist_9_q1", "text": "Turkiston general-gubernatorligi qachon tashkil topgan?", "options": ["1865-yil", "1867-yil", "1876-yil", "1917-yil"], "correctAnswerIndex": 1 },
+        { "id": "hist_9_q2", "text": "Chor Rossiyasi O'rta Osiyoni bosib olishni asosan qachon boshladi?", "options": ["XVIII asr boshida", "XIX asr o'rtalarida", "XX asr boshida", "XVII asrda"], "correctAnswerIndex": 1 },
+        { "id": "hist_9_q3", "text": "Turkiston general-gubernatorligining poytaxti qilib qaysi shahar belgilandi?", "options": ["Samarqand", "Toshkent", "Buxoro", "Qo'qon"], "correctAnswerIndex": 1 },
+        { "id": "hist_9_q4", "text": "Birinchi Turkiston general-gubernatori kim bo'lgan?", "options": ["K.Kaufman", "M.Skobelev", "N.Ivanov", "A.Kuropatkin"], "correctAnswerIndex": 0 },
+        { "id": "hist_9_q5", "text": "Qaysi xonlik 1876-yilda butunlay tugatilib, Rossiya imperiyasi tarkibiga viloyat sifatida qo'shib olindi?", "options": ["Xiva xonligi", "Buxoro amirligi", "Qo'qon xonligi", "Qashqar xonligi"], "correctAnswerIndex": 2 },
+        { "id": "hist_9_q6", "text": "Buxoro va Xiva qanday maqomda qoldi?", "options": ["Butunlay yo'q qilindi", "Mustaqil bo'lib qoldi", "Rossiya protektorati (qaram davlati) ga aylandi", "Xitoyga qo'shildi"], "correctAnswerIndex": 2 },
+        { "id": "hist_9_q7", "text": "Chor Rossiyasi Turkistonni nima maqsadda bosib olgan edi?", "options": ["Aholini savodxon qilish uchun", "Arzon xomashyo (paxta) va yangi bozorlar topish uchun", "Islom dinini tarqatish uchun", "Yevropaga yo'l ochish uchun"], "correctAnswerIndex": 1 },
+        { "id": "hist_9_q8", "text": "Toshkent shahri rus qo'shinlari tomonidan qaysi yili egallandi?", "options": ["1865 yil", "1867 yil", "1850 yil", "1880 yil"], "correctAnswerIndex": 0 },
+        { "id": "hist_9_q9", "text": "Toshkent mudofaasiga qaysi jasur sarkarda boshchilik qilgan va halok bo'lgan?", "options": ["Xudoyorxon", "Alimqul", "Dukchi Eshon", "Namoz pirim"], "correctAnswerIndex": 1 },
+        { "id": "hist_9_q10", "text": "1898-yilda rus mustamlakachiligiga qarshi Andijonda ko'tarilgan qo'zg'olonga kim rahbarlik qildi?", "options": ["Mahmud Torobiy", "Dukchi Eshon (Muhammadali xalfat)", "Madaminbek", "Junaidxon"], "correctAnswerIndex": 1 }
+      ]
+    },
+    {
+      "id": "hist_10",
+      "title": "10-dars: Mustaqil O'zbekiston",
+      "description": "O'zbekistonning davlat mustaqilligini qo'lga kiritishi.",
+      "theory": "### Mustaqillik (1991-yil 1-sentyabr)\n1991-yil 31-avgust kuni Toshkentda bo'lib o'tgan Oliy Kengashning navbatdan tashqari sessiyasida O'zbekistonning davlat mustaqilligi e'lon qilindi va 1-sentyabr Mustaqillik kuni deb belgilandi.\n\nMustaqil O'zbekistonning birinchi Prezidenti Islom Karimov bo'ldi. 1992-yil 2-mart kuni O'zbekiston BMTga a'zo bo'ldi.",
+      "videoUrl": "",
+      "quiz": [
+        { "id": "hist_10_q1", "text": "O'zbekiston Respublikasi qachon BMT (Birlashgan Millatlar Tashkiloti) ga a'zo bo'ldi?", "options": ["1991-yil 31-avgust", "1991-yil 1-sentyabr", "1992-yil 2-mart", "1992-yil 8-dekabr"], "correctAnswerIndex": 2 },
+        { "id": "hist_10_q2", "text": "O'zbekistonning davlat mustaqilligi qachon e'lon qilindi?", "options": ["1990-yil 24-mart", "1991-yil 31-avgust", "1991-yil 1-sentyabr", "1992-yil 8-dekabr"], "correctAnswerIndex": 1 },
+        { "id": "hist_10_q3", "text": "O'zbekistonning birinchi Prezidenti kim?", "options": ["Shavkat Mirziyoyev", "Sharof Rashidov", "Islom Karimov", "Usmon Yusupov"], "correctAnswerIndex": 2 },
+        { "id": "hist_10_q4", "text": "O'zbekiston Respublikasining Konstitutsiyasi qachon qabul qilingan?", "options": ["1991-yil 1-sentyabr", "1992-yil 8-dekabr", "1993-yil 1-iyul", "1990-yil 20-iyun"], "correctAnswerIndex": 1 },
+        { "id": "hist_10_q5", "text": "Mustaqillik bayrami sifatida qaysi sana belgilandi?", "options": ["31-avgust", "1-sentyabr", "21-mart", "8-dekabr"], "correctAnswerIndex": 1 },
+        { "id": "hist_10_q6", "text": "O'zbekistonning milliy valyutasi - So'm qachon joriy etildi?", "options": ["1991-yil", "1992-yil", "1994-yil 1-iyul", "1996-yil"], "correctAnswerIndex": 2 },
+        { "id": "hist_10_q7", "text": "O'zbekiston Respublikasining Davlat bayrog'i qachon tasdiqlangan?", "options": ["1991-yil 18-noyabr", "1992-yil 2-iyul", "1992-yil 8-dekabr", "1991-yil 1-sentyabr"], "correctAnswerIndex": 0 },
+        { "id": "hist_10_q8", "text": "O'zbekiston qaysi tashkilotdan ajralib chiqib mustaqil bo'ldi?", "options": ["BMT", "SSSR (Sovet Ittifoqi)", "MDH", "ShHT"], "correctAnswerIndex": 1 },
+        { "id": "hist_10_q9", "text": "Davlat madhiyasi she'ri muallifi kim?", "options": ["Alisher Navoiy", "Erkin Vohidov", "Abdulla Oripov", "Muhammad Yusuf"], "correctAnswerIndex": 2 },
+        { "id": "hist_10_q10", "text": "Davlat gerbi qachon qabul qilingan?", "options": ["1991-yil 18-noyabr", "1992-yil 2-iyul", "1992-yil 10-dekabr", "1993-yil"], "correctAnswerIndex": 1 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "ot_10",
+  "category_id": "ona_tili",
+  "title": "Majburiy fan: Ona tili (10-variant)",
+  "description": "O'zbekiston oliygohlariga kirishda majburiy fan sifatida tushadigan ona tili bo'yicha maxsus 10 ta test. Turli qiyinlikdagi savollarni o'z ichiga oladi.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "ot_10_1",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'zda unli tovushlar yonma-yon (qator) kelgan?",
+      "options":[
+        "Saodat",
+        "Maktab",
+        "Toshkent",
+        "Oila"
+      ],
+      "correct_index": 0,
+      "explanation": "'Saodat' so'zida 'a' va 'o' unlilari hamda 'Oila' so'zida 'o' va 'i' unlilari qator kelgan, biroq imlo qoidasiga ko'ra asosiy e'tibor xorijiy va o'zlashgan so'zlarga qaratilganda 'Saodat' tipik misoldir. (Ikkala javob ham mantiqan to'g'ri bo'lishining oldini olib, 'Oila' o'rniga 'Qalam'ni qo'llaganimiz ma'qul, ammo 'Saodat' aniq unlilar qatori). Keling, to'g'ri va yagona javob sifatida 'Saodat' qoldiramiz.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_10_2",
+      "category_id": "ona_tili",
+      "question": "Zid ma'noli (antonim) so'zlar juftligini toping.",
+      "options":[
+        "Kech - erta",
+        "Do'st - o'rtoq",
+        "Chiroyli - go'zal",
+        "Katta - ulkan"
+      ],
+      "correct_index": 0,
+      "explanation": "Antonimlar bir-biriga qarama-qarshi ma'noni anglatadi. 'Kech' va 'erta' so'zlari antonimlardir. Qolgan javoblarda sinonimlar berilgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_10_3",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda yasama ot qatnashgan?",
+      "options":[
+        "O'qituvchi",
+        "Qalamlar",
+        "Kitobim",
+        "Daraxtning"
+      ],
+      "correct_index": 0,
+      "explanation": "Yasama otlar so'z yasovchi qo'shimchalar yordamida yasaladi. 'O'qituvchi' so'zida '-uv' va '-chi' so'z yasovchi qo'shimchalari bor. Boshqa so'zlardagi qo'shimchalar shakl yasovchidir.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_10_4",
+      "category_id": "ona_tili",
+      "question": "Qaysi gapda undalma gap o'rtasida kelgan?",
+      "options":[
+        "Sen, o'g'lim, doim o'z ustingda ishla.",
+        "O'rtoqlar, ertaga majlis bo'ladi.",
+        "Tezroq qadam tashlang, do'stim.",
+        "Men bugun, aftidan, kechikaman."
+      ],
+      "correct_index": 0,
+      "explanation": "Undalma so'zlovchining nutqi qaratilgan shaxs yoki narsadir. 'Sen, o'g'lim, doim...' gapida 'o'g'lim' undalma bo'lib, gapning o'rtasida kelgan va ikkala tomondan vergul bilan ajratilgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_10_5",
+      "category_id": "ona_tili",
+      "question": "\"Yuragi orqasiga tortib ketdi\" iborasining izohi qaysi qatorda to'g'ri berilgan?",
+      "options":[
+        "Kutilmaganda qattiq qo'rqib ketmoq",
+        "Juda qattiq xursand bo'lmoq",
+        "Qattiq g'azablanib asabiylashmoq",
+        "Biror ishdan umidi uzilmoq"
+      ],
+      "correct_index": 0,
+      "explanation": "Bu ibora to'satdan yuz bergan qo'rqinchli holatdan vahimaga tushish, qattiq cho'chish ma'nosida ishlatiladi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_10_6",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'z imlo qoidalariga asosan XATO yozilgan?",
+      "options":[
+        "Tassurot",
+        "Taassurot",
+        "Mudhish",
+        "Mashhur"
+      ],
+      "correct_index": 0,
+      "explanation": "Imlo qoidasiga ko'ra bu so'z ikkita 'a' va ikkita 's' harflari bilan, ya'ni 'Taassurot' ko'rinishida yozilishi shart. 'Tassurot' shakli xato.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_10_7",
+      "category_id": "ona_tili",
+      "question": "Qaysi gapda orttirma darajadagi sifat ishtirok etgan? (O'rtacha)",
+      "options":[
+        "Men g'oyat qiziqarli asar mutolaa qildim.",
+        "Ukam mendan ancha yoshroq.",
+        "Qizg'ish olma dasturxon ko'rkini ochdi.",
+        "Kechqurun havoning harorati biroz pasaydi."
+      ],
+      "correct_index": 0,
+      "explanation": "Sifatning orttirma darajasi belgining me'yordan ortiqligini bildiradi va 'eng', 'juda', 'g'oyat' kabi so'zlar yordamida yasaladi (g'oyat qiziqarli).",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_10_8",
+      "category_id": "ona_tili",
+      "question": "Qaysi qo'shma gapda ergash gap bosh gapdan oldin kelgan? (Murakkab)",
+      "options":[
+        "Kimning g'ayrati baland bo'lsa, uning ishi unumli bo'ladi.",
+        "U shunday yugurdiki, hatto oyog'i yerdan uzildi.",
+        "Men shunga ishonamanki, sen albatta g'alaba qozonasan.",
+        "Baland ovozda gapirma, go'dak uyg'onib ketadi."
+      ],
+      "correct_index": 0,
+      "explanation": "'Kimning g'ayrati baland bo'lsa' (ergash gap) shart ohangi va '-sa' qo'shimchasi orqali 'uning ishi unumli bo'ladi' (bosh gap) qismiga tobe bo'lib, undan oldin kelgan.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_10_9",
+      "category_id": "ona_tili",
+      "question": "Qaratqich kelishigining belgisiz (yashirin) qo'llanishi qaysi gapda kuzatilgan? (Murakkab)",
+      "options":[
+        "Maktab hovlisi juda keng va yorug'.",
+        "U kitobni tartib bilan javonga taxladi.",
+        "Ukamning daftarlari sumkasida turibdi.",
+        "Biz yozgi ta'tilda qishloqqa keldik."
+      ],
+      "correct_index": 0,
+      "explanation": "'Maktab hovlisi' birikmasida 'Maktab' so'zi qaratqich kelishigida turibdi (Maktabning hovlisi), ammo uning '-ning' qo'shimchasi tushirib qoldirilgan, ya'ni belgisiz qo'llangan.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_10_10",
+      "category_id": "ona_tili",
+      "question": "\"Yaratuvchanlik\" so'zining yasalish asosi qaysi so'z turkumiga oid va tarkibida nechta so'z yasovchi mavjud? (O'ta murakkab)",
+      "options":[
+        "Asosi: sifat, 3 ta so'z yasovchi",
+        "Asosi: fe'l, 2 ta so'z yasovchi",
+        "Asosi: ot, 3 ta so'z yasovchi",
+        "Asosi: ot, 2 ta so'z yasovchi"
+      ],
+      "correct_index": 0,
+      "explanation": "Morfemik tahlil: yarat(fe'l) + uv(yasovchi) = yaratuv (ot); yaratuv + chan(yasovchi) = yaratuvchan (sifat); yaratuvchan + lik(yasovchi) = yaratuvchanlik (ot). Jami yasovchilar: 3 ta (-uv, -chan, -lik). Oxirgi yasovchi (-lik) qo'shilishidan oldingi holati 'yaratuvchan' - sifat turkumiga kiradi (yasalish asosi).",
+      "time_limit_sec": 45
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "tar_majburiy_9",
+  "category_id": "tarix",
+  "title": "O'zbekiston Tarixi - Majburiy blok (9-qism)",
+  "description": "O'zbekiston OTMlariga kirish sinovlari uchun maxsus (oson, o'rtacha va qiyin darajalarni o'z ichiga olgan 10 ta test)",
+  "author": "Dreamstudy AI",
+  "tests":[
+    {
+      "id": "tm9_1",
+      "category_id": "tarix",
+      "question": "O'zbekistonda ilk bor Prezidentlik lavozimi qachon joriy etilgan?",
+      "options":[
+        "1990-yil 24-mart",
+        "1991-yil 31-avgust",
+        "1989-yil 21-oktyabr",
+        "1991-yil 29-dekabr"
+      ],
+      "correct_index": 0,
+      "explanation": "1990-yil 24-martda O'zbekiston SSR Oliy Kengashining sessiyasida O'zbekistonda Prezidentlik lavozimi ta'sis etildi va Islom Karimov birinchi Prezident etib saylandi.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm9_2",
+      "category_id": "tarix",
+      "question": "O'zbekiston Respublikasida «Ta'lim to'g'risida»gi qonun va «Kadrlar tayyorlash milliy dasturi» qachon qabul qilingan?",
+      "options":[
+        "1997-yil 29-avgust",
+        "1992-yil 8-dekabr",
+        "1998-yil 1-sentyabr",
+        "1991-yil 1-sentyabr"
+      ],
+      "correct_index": 0,
+      "explanation": "O'zbekiston Respublikasi Oliy Majlisining 1997-yil 29-avgustdagi sessiyasida yangi tahrirdagi «Ta'lim to'g'risida»gi qonun va «Kadrlar tayyorlash milliy dasturi» qabul qilingan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm9_3",
+      "category_id": "tarix",
+      "question": "Sohibqiron Amir Temurning ota-onasi kimlar bo'lgan?",
+      "options":[
+        "Tarag'ay bahodir va Takinaxotun",
+        "Amir Husayn va Xonzodabegim",
+        "Qozag'on va Saroymulkxonim",
+        "Shayx Sayfiddin va Dilshod og'o"
+      ],
+      "correct_index": 0,
+      "explanation": "Amir Temur 1336-yilda Kesh (Shahrisabz) yaqinidagi Xo'ja Ilg'or qishlog'ida barlos urug'i beklaridan bo'lgan Tarag'ay bahodir va Takinaxotun oilasida tug'ilgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm9_4",
+      "category_id": "tarix",
+      "question": "O'zbekistonning Surxondaryo viloyatidagi Sherobod tumani hududidan topilgan o'rta tosh (mezolit) davriga oid qoyatosh rasmlari qanday ataladi?",
+      "options":[
+        "Zarautsoy rasmlari",
+        "Sarmishsoy rasmlari",
+        "Ko'hi as-savr rasmlari",
+        "Teshiktosh topilmalari"
+      ],
+      "correct_index": 0,
+      "explanation": "Zarautsoy darasidan o'rta tosh (mezolit) davriga oid odamlarning yovvoyi ho'kizlarni ovlash manzarasini aks ettiruvchi qadimgi qoyatosh rasmlari topilgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm9_5",
+      "category_id": "tarix",
+      "question": "1004-yilda Xorazmning poytaxti Gurganj (Urganch) shahrida tashkil etilib, ko'plab yirik allomalarni o'z atrofida birlashtirgan ilm-fan markazi qanday nomlangan?",
+      "options":[
+        "Ma'mun akademiyasi (Dor ul-hikma va ma'rifa)",
+        "Bayt ul-hikma",
+        "Ulug'bek rasadxonasi",
+        "Nizomiya madrasasi"
+      ],
+      "correct_index": 0,
+      "explanation": "Xorazmshoh Ali ibn Ma'mun va uning ukasi Ma'mun ibn Ma'mun homiyligida 1004-yilda «Dor ul-hikma va ma'rifa» (Ma'mun akademiyasi) tashkil etilgan bo'lib, unda Beruniy va Ibn Sino kabi yuzlab olimlar faoliyat yuritgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm9_6",
+      "category_id": "tarix",
+      "question": "Chingizxon qo'shinlari Xorazmshohlar davlatining muhim savdo va strategik shaharlaridan biri bo'lgan O'trorni qancha vaqt qamal qilganlar?",
+      "options":[
+        "5 oy",
+        "1 oy",
+        "7 oy",
+        "3 oy"
+      ],
+      "correct_index": 0,
+      "explanation": "1219-yil kuzida boshlangan O'tror qamali G'oyirxon (Inolchuq) boshchiligidagi shahar himoyachilarining qahramonligi sababli 5 oy davom etgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm9_7",
+      "category_id": "tarix",
+      "question": "1876-yilda Qo'qon xonligi tugatilib, uning o'rnida Farg'ona viloyati tashkil etilgach, ushbu viloyatning birinchi harbiy gubernatori etib kim tayinlangan?",
+      "options":[
+        "M. Skobelev",
+        "K. Kaufman",
+        "M. Chernyayev",
+        "N. Ivanov"
+      ],
+      "correct_index": 0,
+      "explanation": "Qo'qon xonligini batamom bostirgan va Farg'ona viloyatini tashkil etishda asosiy rolni o'ynagan general M.D. Skobelev viloyatning birinchi harbiy gubernatori etib tayinlangan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm9_8",
+      "category_id": "tarix",
+      "question": "Turk xoqonligi siyosiy inqirozlar va ichki nizolar, shuningdek Eron va Xitoyning aralashuvi natijasida qachon rasman G'arbiy va Sharqiy xoqonliklarga bo'linib ketdi?",
+      "options":[
+        "603-yilda",
+        "552-yilda",
+        "744-yilda",
+        "588-yilda"
+      ],
+      "correct_index": 0,
+      "explanation": "Keng hududlarni egallagan Turk xoqonligi o'zaro taxt talashishlari va Xitoy (Suy sulolasi) fitnalari oqibatida 603-yilda Sharqiy va G'arbiy Turk xoqonliklariga bo'linib ketgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm9_9",
+      "category_id": "tarix",
+      "question": "Muhammad Xorazmshoh qaysi yili Movarounnahrni to'liq o'ziga bo'ysundirib, Qoraxoniylar hokimiyatiga uzil-kesil barham berdi va poytaxtni Gurganjdan Samarqandga ko'chirdi?",
+      "options":[
+        "1212-yil",
+        "1206-yil",
+        "1210-yil",
+        "1215-yil"
+      ],
+      "correct_index": 0,
+      "explanation": "1212-yilda Samarqandda qoraxoniylar hukmdori Usmon ibn Ibrohim qo'zg'olon ko'targanda, Muhammad Xorazmshoh uni bostirib, Qoraxoniylar sulolasiga barham beradi va davlat poytaxtini Samarqandga ko'chiradi.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm9_10",
+      "category_id": "tarix",
+      "question": "1868-yil 2-mayda bo'lib o'tgan qaysi qonli jangda rus qo'shinlari Buxoro amirligi kuchlarini mag'lub etib, ertasi kuni Samarqand shahrini jangsiz egallashiga yo'l ochdi?",
+      "options":[
+        "Cho'ponota tepaligidagi jang",
+        "Zirabuloq jangi",
+        "Irdan jangi",
+        "Miyonqol jangi"
+      ],
+      "correct_index": 0,
+      "explanation": "1868-yil 2-may kuni Samarqand yonidagi Cho'ponota tepaligida K. Kaufman qo'shinlari Buxoro amiri qo'shinlariga qaqshatqich zarba beradi, oqibatda 3-may kuni Samarqand jangsiz taslim etiladi (Zirabuloq jangi keyinroq, iyun oyida bo'lgan).",
+      "time_limit_sec": 30
+    }
+  ]
+}

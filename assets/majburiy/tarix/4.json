@@ -1,0 +1,149 @@
+{
+  "id": "tar_majburiy_4",
+  "category_id": "tarix",
+  "title": "O'zbekiston Tarixi - Majburiy blok (4-qism)",
+  "description": "Oliy ta'lim muassasalariga kirish sinovlari darajasiga moslashtirilgan 10 ta maxsus test",
+  "author": "Dreamstudy AI",
+  "tests":[
+    {
+      "id": "tm4_1",
+      "category_id": "tarix",
+      "question": "O'zbekiston milliy valyutasi - so'm qachon rasman muomalaga kiritilgan?",
+      "options":[
+        "1993-yil 15-noyabr",
+        "1994-yil 1-iyul",
+        "1992-yil 1-yanvar",
+        "1995-yil 1-sentyabr"
+      ],
+      "correct_index": 1,
+      "explanation": "O'zbekiston Respublikasi Prezidentining farmoniga asosan 1994-yil 1-iyuldan boshlab milliy valyuta – so'm mamlakat bo'ylab yagona to'lov vositasi sifatida muomalaga kiritilgan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm4_2",
+      "category_id": "tarix",
+      "question": "Amir Temur davlatining poytaxti qaysi shahar bo'lgan?",
+      "options":[
+        "Buxoro",
+        "Samarqand",
+        "Xiva",
+        "Shahrisabz"
+      ],
+      "correct_index": 1,
+      "explanation": "1370-yilda Amir Temur Movarounnahrni birlashtirib, Samarqand shahrini o'z saltanatining poytaxti etib belgilagan.",
+      "time_limit_sec": 10
+    },
+    {
+      "id": "tm4_3",
+      "category_id": "tarix",
+      "question": "Massagetlar malikasi To'maris va Axomaniylar shohi Kir II o'rtasidagi tarixiy jang qaysi yunon tarixchisining asarida bayon etilgan?",
+      "options":[
+        "Gerodot",
+        "Strabon",
+        "Ptolomey",
+        "Ktesiy"
+      ],
+      "correct_index": 0,
+      "explanation": "Massagetlar malikasi To'marisning eronliklar shohi Kir II ga qarshi g'alabasi mil. avv. V asrda yashagan \"tarix otasi\" Gerodotning \"Tarix\" asarida yozib qoldirilgan.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "tm4_4",
+      "category_id": "tarix",
+      "question": "Buxoro davlatini idora qilgan sulolalar xronologik jihatdan to'g'ri ketma-ketlikda berilgan qatorni toping.",
+      "options":[
+        "Ashtarxoniylar, Shayboniylar, Mang'itlar",
+        "Shayboniylar, Mang'itlar, Ashtarxoniylar",
+        "Shayboniylar, Ashtarxoniylar, Mang'itlar",
+        "Temuriylar, Shayboniylar, Mang'itlar"
+      ],
+      "correct_index": 2,
+      "explanation": "Buxoro xonligida dastlab Shayboniylar (1500-1601), so'ngra Ashtarxoniylar (1601-1756), eng oxirida Mang'itlar amirligi (1756-1920) hukmronlik qilgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm4_5",
+      "category_id": "tarix",
+      "question": "1868-yildagi Zirabuloq jangidan keyin qaysi davlat Rossiya imperiyasining qaram davlatiga (protektoratiga) aylandi?",
+      "options":[
+        "Xiva xonligi",
+        "Qo'qon xonligi",
+        "Buxoro amirligi",
+        "Qashqar amirligi"
+      ],
+      "correct_index": 2,
+      "explanation": "1868-yil iyun oyidagi Zirabuloq jangida mag'lubiyatga uchragan Buxoro amiri Muzaffar Rossiya imperiyasi bilan asoratli sulh shartnomasini imzolashga majbur bo'ladi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm4_6",
+      "category_id": "tarix",
+      "question": "\"Qutadg'u bilig\" asarining muallifi Yusuf Xos Hojib bu asarni qaysi hukmdorga bag'ishlagan?",
+      "options":[
+        "Qoraxoniylar hukmdori Tovg'ach Bug'roxonga",
+        "G'aznaviylar hukmdori Mahmud G'aznaviyga",
+        "Saljuqiylar sultoni Malikshohga",
+        "Xorazmshoh Takashga"
+      ],
+      "correct_index": 0,
+      "explanation": "Yusuf Xos Hojib bu asarini 1069-1070 yillarda Qashqarda yozib tugatib, uni Qoraxoniylar hukmdori Tovg'ach (Tavg'ach) Bug'roxonga taqdim etgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm4_7",
+      "category_id": "tarix",
+      "question": "Mo'g'ullar istilosi davrida ko'tarilgan Mahmud Tarobiy qo'zg'oloni qachon va qayerda bo'lib o'tgan?",
+      "options":[
+        "1220-yilda Xorazmda",
+        "1238-yilda Buxoroda",
+        "1365-yilda Samarqandda",
+        "1402-yilda Anqarada"
+      ],
+      "correct_index": 1,
+      "explanation": "Mo'g'ullar zulmiga va mahalliy amaldorlarga qarshi Mahmud Tarobiy boshchiligidagi xalq qo'zg'oloni 1238-yilda Buxoroda va uning atrofida bo'lib o'tgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm4_8",
+      "category_id": "tarix",
+      "question": "Turkiston Muxtoriyati qachon bolsheviklar qo'shini tomonidan qonga botirilib, tugatilgan?",
+      "options":[
+        "1917-yil noyabr",
+        "1918-yil fevral",
+        "1920-yil sentyabr",
+        "1924-yil oktyabr"
+      ],
+      "correct_index": 1,
+      "explanation": "1917-yil noyabrida tashkil topgan dastlabki demokratik hukumat - Turkiston Muxtoriyati atigi 72 kun yashab, 1918-yil fevral oyida bolsheviklar tomonidan shafqatsizlarcha bostirildi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "tm4_9",
+      "category_id": "tarix",
+      "question": "Miloddan avvalgi 329-yilda Aleksandr Makedonskiy qo'shinlariga qarshi So'g'diyona va Baqtriyada ko'tarilgan xalq harakatiga kim rahbarlik qildi?",
+      "options":[
+        "Spitamen",
+        "Shiroq",
+        "To'maris",
+        "Frada"
+      ],
+      "correct_index": 0,
+      "explanation": "Spitamen – Makedoniyalik Aleksandr istilosiga qarshi miloddan avvalgi 329-328 yillarda ko'tarilgan eng shiddatli va qonli xalq qo'zg'olonining mard rahbari bo'lgan.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "tm4_10",
+      "category_id": "tarix",
+      "question": "Ilk o'rta asrlarda (V-VIII asrlarda) Choch (Toshkent) vohasi hukmdorlari qanday unvon bilan atalgan?",
+      "options":[
+        "Ixshid",
+        "Afshin",
+        "Tudun",
+        "Buxorxudot"
+      ],
+      "correct_index": 2,
+      "explanation": "Tarixiy manbalarga ko'ra, ilk o'rta asrlarda Choch vohasi hukmdorlari \"tudun\" unvoni bilan atalgan. (So'g'dda ixshid, Ustrushonada afshin unvonlari qo'llanilgan).",
+      "time_limit_sec": 30
+    }
+  ]
+}

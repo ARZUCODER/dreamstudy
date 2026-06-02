@@ -1,0 +1,64 @@
+{
+  "videos": [
+    {
+      "id": "tar_v1",
+      "title": "Amir Temur saltanati",
+      "author": "Tarixga nazar",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "tar_v2",
+      "title": "Jaloliddin Manguberdi jasorati",
+      "author": "Buyuklar",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "tar_v3",
+      "title": "Qadimgi Xorazm va So'g'diyona",
+      "author": "O'zbekiston tarixi",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "tar_v4",
+      "title": "Buxoro amirligi: Mang'itlar sulolasi",
+      "author": "Ma'rifat Ziyo",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "tar_v5",
+      "title": "Shayboniylar va Ashtarxoniylar",
+      "author": "Tarix sadosi",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "tar_v6",
+      "title": "Mo'g'ullar istilosi",
+      "author": "Jahon tarixi",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "tar_v7",
+      "title": "Turkiston Muxtoriyati va uning taqdiri",
+      "author": "Yangi Tarix",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "tar_v8",
+      "title": "O'zbekistonning mustaqillikka erishishi",
+      "author": "Mustaqillik yillari",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "tar_v9",
+      "title": "Qo'qon xonligi va uning hukmdorlari",
+      "author": "Farg'ona tarixi",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    },
+    {
+      "id": "tar_v10",
+      "title": "Somoniylar davlati",
+      "author": "Movarounnahr tarixi",
+      "youtube_url": "https://youtu.be/_XZk6dg8j0s"
+    }
+  ]
+}

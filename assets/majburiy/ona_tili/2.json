@@ -1,0 +1,144 @@
+{
+  "id": "ot_2",
+  "category_id": "ona_tili",
+  "title": "Majburiy fan: Ona tili (2-variant)",
+  "description": "Oliygohlarga kirish imtihonlari darajasidagi majburiy ona tili testlari. Qiyinlik darajalari bo'lingan maxsus to'plam.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "ot_2_1",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda sinonim so'zlar berilgan?",
+      "options":["Katta - kichik", "Chiroyli - go'zal", "Oq - qora", "Baland - past"],
+      "correct_index": 1,
+      "explanation": "Sinonimlar - ma'nosi bir-biriga yaqin, ammo yozilishi har xil bo'lgan so'zlar. 'Chiroyli' va 'go'zal' sinonim hisoblanadi. Qolganlari antonim.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_2_2",
+      "category_id": "ona_tili",
+      "question": "Qaysi qo'shimcha ot yasovchi hisoblanadi?",
+      "options": ["-chi", "-roq", "-lar", "-ning"],
+      "correct_index": 0,
+      "explanation": "'-chi' qo'shimchasi kasb-hunar bildiruvchi shaxs otlarini yasaydi (masalan: ishchi, o'qituvchi). Qolganlari shakl yasovchi qo'shimchalar.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_2_3",
+      "category_id": "ona_tili",
+      "question": "Faqat jarangsiz undoshlardan tashkil topgan qatorni toping.",
+      "options":["b, d, z", "p, t, s", "m, n, ng", "v, j, g"],
+      "correct_index": 1,
+      "explanation": "p, t, s tovushlari jarangsiz undoshlardir. Ularning jarangli juftlari tegishlicha b, d, z hisoblanadi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_2_4",
+      "category_id": "ona_tili",
+      "question": "Darak gapning oxiriga qanday tinish belgisi qo'yiladi?",
+      "options":["So'roq", "Undov", "Nuqta", "Vergul"],
+      "correct_index": 2,
+      "explanation": "Darak gaplar ma'lum bir voqea, hodisa yoki fikrni xabar qilish uchun ishlatiladi va oxiriga nuqta qo'yiladi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_2_5",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'z imlo qoidalariga ko'ra to'g'ri yozilgan?",
+      "options":["Muxandis", "Muhandis", "Moxandis", "Mo'xandis"],
+      "correct_index": 1,
+      "explanation": "Imlo lug'atiga ko'ra 'muhandis' so'zi yumshoq 'h' harfi bilan yoziladi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_2_6",
+      "category_id": "ona_tili",
+      "question": "\"O'quvchilar maktabga keldilar\" gapida ega qaysi so'z bilan ifodalangan?",
+      "options":["O'quvchilar", "Maktabga", "Keldilar", "Gapda ega qatnashmagan"],
+      "correct_index": 0,
+      "explanation": "Ega - kim? nima? so'roqlariga javob bo'lib keluvchi bosh bo'lak. Bu yerda 'O'quvchilar' (kimlar?) ega vazifasini bajarmoqda.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_2_7",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda orttirma darajadagi sifat berilgan?",
+      "options":["Yaxshi", "Yaxshiroq", "Eng yaxshi", "Yaxshigina"],
+      "correct_index": 2,
+      "explanation": "Orttirma daraja 'eng', 'juda', 'g'oyat' kabi so'zlar yoki to'liqsiz takrorlash (masalan, qip-qizil) orqali yasaladi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_2_8",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda paronim so'zlar qatnashgan?",
+      "options":["Asr - asir", "Tun - kecha", "Yoz - qish", "Tog' - tosh"],
+      "correct_index": 0,
+      "explanation": "Paronimlar — aytilishi va yozilishi jihatdan bir-biriga yaqin, ammo ma'nolari farq qiladigan so'zlar (Asr - 100 yil, asir - tutqun).",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_2_9",
+      "category_id": "ona_tili",
+      "question": "Quyidagilardan qaysi biri sodda yoyiq gap hisoblanadi?",
+      "options":["Qish keldi.", "Oltin kuz boshlandi.", "Kunlar sovidi.", "Qor yog'di."],
+      "correct_index": 1,
+      "explanation": "Sodda yoyiq gapda bosh bo'laklardan tashqari kamida bitta ikkinchi darajali bo'lak bo'lishi kerak. 'Oltin' so'zi aniqlovchi vazifasida kelgan.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_2_10",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda o'zlik nisbatidagi fe'l qatnashgan?",
+      "options":["Yuvindi", "Yuvdirdi", "Yuvishdi", "Yuvildi"],
+      "correct_index": 0,
+      "explanation": "O'zlik nisbati harakatning bajaruvchining o'zida bajarilganligini bildiradi (Yuv+in+di).",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_2_11",
+      "category_id": "ona_tili",
+      "question": "\"Shamol esdi-yu, barglar to'kildi.\" Ushbu gap qo'shma gapning qaysi turiga mansub?",
+      "options":["Bog'langan qo'shma gap", "Ergashgan qo'shma gap", "Bog'lovchisiz qo'shma gap", "Aralash qo'shma gap"],
+      "correct_index": 0,
+      "explanation": "'-yu' biriktiruvchi (yoki zidlovchi) yuklamasi teng bog'lovchilar kabi xizmat qilib, bog'langan qo'shma gap hosil qiladi.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_2_12",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda harakat nomi qatnashgan?",
+      "options":["O'qigan bola", "Yozuvchi keldi", "O'qish foydali", "Yozayotgan o'quvchi"],
+      "correct_index": 2,
+      "explanation": "Harakat nomi fe'lga -sh, -ish, -v, -uv, -moq qo'shimchalarini qo'shish orqali yasaladi. 'O'qish' so'zi harakat nomidir.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_2_13",
+      "category_id": "ona_tili",
+      "question": "\"Tarvuzi qo'ltig'idan tushmoq\" iborasining izohi qaysi javobda to'g'ri berilgan?",
+      "options":["Qattiq sevinmoq", "Hafsalasi pir bo'lmoq", "Qattiq g'azablanmoq", "O'zini yo'qotib qo'ymoq"],
+      "correct_index": 1,
+      "explanation": "Bu ibora maqsadiga yetolmay, shashti qaytgan, hafsalasi pir bo'lgan holatni tasvirlash uchun ishlatiladi.",
+      "time_limit_sec": 25
+    },
+    {
+      "id": "ot_2_14",
+      "category_id": "ona_tili",
+      "question": "Uyushiq bo'lakli gaplarda umumlashtiruvchi so'z uyushiq bo'laklardan oldin kelsa, u qanday tinish belgisi bilan ajratiladi?",
+      "options":["Tire", "Ikki nuqta", "Nuqtali vergul", "Vergul"],
+      "correct_index": 1,
+      "explanation": "Agar umumlashtiruvchi so'z uyushiq bo'laklardan oldin kelsa, undan keyin ikki nuqta qo'yiladi (masalan: Bozorlarda hammasi bor: olma, anor, nok).",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_2_15",
+      "category_id": "ona_tili",
+      "question": "Qaysi gapda otlashgan sifat QATNASHMAGAN? (O'ta murakkab)",
+      "options":["Yaxshilarning oshi - uligacha.", "Kattalarga hurmatda bo'l.", "Oqillardan ibrat ol.", "Yaxshilik yerdan qolmas."],
+      "correct_index": 3,
+      "explanation": "D javobdagi 'Yaxshilik' so'zi otlashgan sifat emas, balki sifatdan yasalgan yasama otdir (-lik ot yasovchi qo'shimcha). Qolgan javoblarda sifatlarga otlarga xos bo'lgan qo'shimchalar (-lar, -ning, -ga, -dan) qo'shilib, ular gapda ot vazifasida kelgan (otlashgan).",
+      "time_limit_sec": 45
+    }
+  ]
+}

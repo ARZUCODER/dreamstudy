@@ -1,0 +1,149 @@
+{
+  "id": "ot_7",
+  "category_id": "ona_tili",
+  "title": "Majburiy fan: Ona tili (7-variant)",
+  "description": "O'zbekiston oliygohlariga kirish imtihonlari uchun majburiy ona tili blokidan 10 ta oson, o'rta va o'ta murakkab darajali testlar to'plami.",
+  "author": "Dreamstudy",
+  "tests":[
+    {
+      "id": "ot_7_1",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda faqat lablangan unlilar berilgan?",
+      "options":[
+        "o, u, o'",
+        "a, i, e",
+        "o, a, i",
+        "u, i, e"
+      ],
+      "correct_index": 0,
+      "explanation": "O'zbek tilida 'o', 'u', 'o'' tovushlarini talaffuz qilishda lablar oldinga cho'chchayib (cho'zilib) keladi. Shuning uchun ular lablangan unlilar hisoblanadi.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_7_2",
+      "category_id": "ona_tili",
+      "question": "Qaysi so'zni bo'g'in ko'chirish qoidasiga ko'ra qatordan qatorga ko'chirib bo'lmaydi?",
+      "options":[
+        "Qish",
+        "Buloq",
+        "Daftar",
+        "Yozgi"
+      ],
+      "correct_index": 0,
+      "explanation": "Bir bo'g'inli so'zlarni va tarkibida faqat bitta unli bo'lgan so'zlarni qatordan qatorga ko'chirib o'tkazish mumkin emas. 'Qish' so'zi bir bo'g'inli.",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_7_3",
+      "category_id": "ona_tili",
+      "question": "Qaysi qo'shimcha ot yasovchi hisoblanmaydi?",
+      "options":[
+        "-roq",
+        "-kor",
+        "-dosh",
+        "-zor"
+      ],
+      "correct_index": 0,
+      "explanation": "'-roq' qo'shimchasi sifatning qiyosiy darajasini yasaydi va u shakl yasovchi hisoblanadi. Qolganlari yangi ma'nodagi ot yasaydi (paxtakor, sinfdosh, gulzor).",
+      "time_limit_sec": 15
+    },
+    {
+      "id": "ot_7_4",
+      "category_id": "ona_tili",
+      "question": "\"Hech kim bu sirni bilmasligi kerak.\" Gapdagi \"hech kim\" so'zi olmoshning qaysi turiga kiradi?",
+      "options":[
+        "Bo'lishsizlik olmoshi",
+        "Gumon olmoshi",
+        "Belgilash olmoshi",
+        "Ko'rsatish olmoshi"
+      ],
+      "correct_index": 0,
+      "explanation": "'Hech kim', 'hech nima', 'hech qayer' kabi so'zlar inkor yoki bo'lishsizlikni ifodalab, bo'lishsizlik olmoshlari sanaladi.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_7_5",
+      "category_id": "ona_tili",
+      "question": "Qaysi qatorda jamlovchi son berilgan?",
+      "options":[
+        "Ikkov",
+        "O'nlab",
+        "Besh-olti",
+        "Yuzta"
+      ],
+      "correct_index": 0,
+      "explanation": "Jamlovchi sonlar narsalarning jamini, yig'indisini bildiradi va -ov, -ala qo'shimchalari yordamida yasaladi (masalan: ikkov, o'nala).",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_7_6",
+      "category_id": "ona_tili",
+      "question": "\"Qiziqarli kitob\" so'z birikmasida hokim so'z qaysi qatorda to'g'ri ko'rsatilgan?",
+      "options":[
+        "Kitob",
+        "Qiziqarli",
+        "Ikkala so'z ham",
+        "Hokim so'z qatnashmagan"
+      ],
+      "correct_index": 0,
+      "explanation": "So'z birikmasida izohlanayotgan, asosiy ma'noni tashiydigan so'z hokim, uni izohlayotgan so'z esa tobe so'z bo'ladi. 'Kitob' - hokim, uning qandayligi (qiziqarli) tobe so'z orqali ochib berilgan.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_7_7",
+      "category_id": "ona_tili",
+      "question": "\"Salomlashish, hol-ahvol so'rash, tabriklash\" ko'proq qaysi nutq uslubining asosini tashkil qiladi?",
+      "options":[
+        "So'zlashuv uslubi",
+        "Rasmiy-idoraviy uslub",
+        "Ilmiy uslub",
+        "Badiiy uslub"
+      ],
+      "correct_index": 0,
+      "explanation": "Kundalik hayotdagi oddiy muloqot, salom-alik va o'zaro erkin suhbatlar ko'proq so'zlashuv uslubiga xosdir.",
+      "time_limit_sec": 20
+    },
+    {
+      "id": "ot_7_8",
+      "category_id": "ona_tili",
+      "question": "\"Goh qattiq shamol esadi, goh yomg'ir shivalaydi.\" Ushbu gap qo'shma gapning qaysi turiga kiradi? (Murakkab)",
+      "options":[
+        "Bog'langan qo'shma gap",
+        "Ergashgan qo'shma gap",
+        "Bog'lovchisiz qo'shma gap",
+        "Aralash qo'shma gap"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Goh... goh...\" ayiruvchi teng bog'lovchisi yordamida ikkita sodda gap bir-biriga teng huquqli qilib bog'langan, shuning uchun u bog'langan qo'shma gap hisoblanadi.",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_7_9",
+      "category_id": "ona_tili",
+      "question": "Qaysi gapda tushum kelishigi belgisiz (yashirin) qo'llangan? (Murakkab)",
+      "options":[
+        "U kitob o'qishni yaxshi ko'radi.",
+        "Kitobni o'qib bo'lgach, javonga qo'ydi.",
+        "Akam do'kondan qalam olib keldi.",
+        "Daftarga chiroyli yozgin."
+      ],
+      "correct_index": 2,
+      "explanation": "\"Akam do'kondan qalam olib keldi\" gapida \"qalam(ni)\" so'zi tushum kelishigida kelgan va to'g'ridan-to'g'ri obyektdir, lekin qo'shimchasi tushirib qoldirilgan (belgisiz tushum kelishigi).",
+      "time_limit_sec": 30
+    },
+    {
+      "id": "ot_7_10",
+      "category_id": "ona_tili",
+      "question": "\"Terimchilarimiz\" so'zining yasalish asosi va yasovchi qo'shimchasini aniqlang. (O'ta murakkab)",
+      "options":[
+        "Yasalish asosi: terim. Yasovchi: -chi",
+        "Yasalish asosi: ter. Yasovchi: -im",
+        "Yasalish asosi: terimchi. Yasovchi: -lar",
+        "Yasalish asosi: ter. Yasovchi: -chi"
+      ],
+      "correct_index": 0,
+      "explanation": "Yasalish asosi so'zga oxirgi so'z yasovchi qo'shilishidan oldingi holatdir. \"Terimchilarimiz\" so'zi \"terim\" otiga \"-chi\" qo'shimchasi qo'shilib yasalgan (terim+chi). Qolgan -lar va -imiz shakl yasovchi qo'shimchalardir.",
+      "time_limit_sec": 45
+    }
+  ]
+}
